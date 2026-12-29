@@ -1,0 +1,31 @@
+{
+  "id": "card-handoff-relay",
+  "name": "卡片同向接力",
+  "enName": "Card Handoff Relay",
+  "category": "camera",
+  "status": "ready",
+  "tagline": "卡片交叠甩切/推镜/移焦承接，告别 PPT 硬切",
+  "summary": "当相邻动效卡片首尾相接时，自动建立 0.35s–0.45s 交叠接力窗：前卡带着动态速度或散景退场的同时，后卡从同向势能或景深中丝滑承接落定，并抑制普通淡入淡出冲突。",
+  "applicableTo": [
+    "mg",
+    "transition"
+  ],
+  "motionPrompt": "【卡片同向接力执行规范】1.交叠检测：相邻内容卡间隔在 [-0.1s, 0.35s] 内且时长 >=1.1s 时自动建立交叠接力窗（bridgeNext 默认开启）。2.方向配对：支持 whip-left/right（同向甩镜+动态模糊）、match-cut（前卡放大穿出+后卡缩入接住）、rack-focus（失焦与对焦叠化），且相邻两对自动轮换不重复。3.避忌：须配合 EffectTransitionProvider 关闭组件内置干淡出。",
+  "recipe": "overlap 0.38s · whip / match-cut / rack-focus · auto-pair · 3.0s",
+  "triggers": [
+    "连续多张卡片衔接",
+    "消除 PPT 翻页停顿感",
+    "节奏加速推演",
+    "信息密集段落承接"
+  ],
+  "tags": [
+    "卡片转场",
+    "接力交叠",
+    "去PPT感"
+  ],
+  "defaultDurationSec": 3,
+  "supportedRatios": [
+    "16:9",
+    "9:16"
+  ]
+}

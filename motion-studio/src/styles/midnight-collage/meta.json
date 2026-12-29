@@ -1,0 +1,98 @@
+{
+  "id": "midnight-collage",
+  "name": "暗夜纸艺拼贴叙事风",
+  "tagline": "深海拼布夜幕 · 厚白模切贴纸 · 2.5D 撕纸视差",
+  "status": "ready",
+  "summary": "以深海军蓝拼布/牛仔纹理为夜幕舞台，主体人物与道具采用油画写实插画加 6–10px 纸白模切描边，配撕纸毛边前景层与黄铜金/酒红点缀，适合历史事件回溯、商业传奇故事、人物命运与沉浸式比喻叙事。",
+  "stylePrompt": "【暗夜纸艺拼贴叙事风执行规范】1.底板与色调：深海军蓝(#111B2E)拼接布纹与暗缝线海图夜幕打底，占画面约 70%；冰蓝白作为亮面反差，黄铜金(#C9963B)与暗酒红(#9F2B2E)作焦点点缀；严禁扁平科技蓝、霓虹紫光与纯黑纯白硬块。2.贴纸与材质：人物与关键道具必须呈现油画写实质感叠加 6–10px 暖纸白(#EFECE6)模切描边与轻投影(surfaceVariant: collage)，前景配撕纸纤维毛边层营造 2.5D 剧场景深。3.运动与两层帧率：舞台镜头 30fps 平滑微推拉，前景贴纸与海浪波纹强制 12fps 一拍二步进，营造手工定格纸艺触感。4.人物与画中画：真人口播画中画采用厚纸白模切边(cutout-white)融入暗夜拼贴舞台。5.AI 素材协同：本风格高度依赖手绘拼贴素材，叙事镜头优先按 assetPrompt 通过 Flow 生成模切插画素材再由 Remotion 分层视差驱动。",
+  "signature": [
+    "深海军蓝拼布/牛仔布纹理夜幕 + 暗缝线与罗盘海图线",
+    "油画写实感人物/物件 + 6–10px 纸白(#EFECE6)模切描边贴纸",
+    "撕纸纤维白边层叠前景（海浪/山峦/人群）",
+    "夜蓝底 + 黄铜金/暗酒红克制点缀 + 12fps 一拍二 2.5D 视差"
+  ],
+  "referenceWorks": [
+    "泰坦尼克暗夜纸艺拼贴叙事样片（用户提供参考图）",
+    "手工定格拼贴剧场（2.5D Paper Cutout Diorama）"
+  ],
+  "avoid": [
+    "不要当成标准 Vox 调查桌面风（两者根基不同，Vox 为真实档案与报刊桌面）",
+    "严禁扁平矢量 SaaS 卡片、磨砂毛玻璃或高饱和赛博霓虹光",
+    "严禁所有前景贴纸 60fps 丝滑乱飘导致塑料网页感"
+  ],
+  "assetPrompt": "Tactile 2.5D editorial paper-cutout diorama illustration, deep midnight navy patchwork denim and textured canvas sky backdrop with faint stitched nautical chart lines, painterly vintage realistic figures and props each framed with a crisp 8px warm off-white die-cut paper sticker border and soft drop shadow, layered torn-paper foreground waves with fibrous white edges, palette of deep indigo navy, glacier ice blue, antique brass gold, and muted crimson red, dramatic storytelling depth, zero neon glow, zero on-screen text.",
+  "suitableTopics": [
+    "历史事件回溯",
+    "商业传奇故事",
+    "人物传记",
+    "深度比喻叙事",
+    "危机/灾难复盘"
+  ],
+  "tags": [
+    "纸艺拼贴",
+    "模切白边",
+    "2.5D视差",
+    "故事叙事",
+    "深色",
+    "Vox系拼贴"
+  ],
+  "sfxTone": "纸张翻动与低沉剧场感 (whoosh-soft / hit-soft / chime)",
+  "densityRange": "8–12 张/分钟",
+  "recommendedEffects": [
+    "depth-scatter-cards",
+    "quote-evidence",
+    "stat-counter",
+    "blur-word-reveal",
+    "hud-headline",
+    "chapter-bar"
+  ],
+  "recommendedMotions": [
+    "parallax-orbit",
+    "push-in-focus",
+    "dolly-zoom",
+    "rack-focus",
+    "easing-curves"
+  ],
+  "compatibleEffects": [
+    "*"
+  ],
+  "showcaseEffects": [
+    "hud-headline",
+    "depth-scatter-cards",
+    "quote-evidence"
+  ],
+  "tokens": {
+    "id": "midnight-collage",
+    "name": "暗夜纸艺拼贴叙事风",
+    "description": "深海拼布夜幕、纸白模切描边贴纸与 2.5D 撕纸视差",
+    "bg": "#111B2E",
+    "surface": "#16243B",
+    "surface2": "#1D304D",
+    "glassBg": "rgba(17, 27, 46, 0.94)",
+    "border": "rgba(239, 236, 230, 0.24)",
+    "borderStrong": "#EFECE6",
+    "ink": "#F4EFE6",
+    "sub": "#AEBCD0",
+    "accent": "#C9963B",
+    "cyan": "#89B7CE",
+    "sky": "#9DC6DA",
+    "amber": "#C9963B",
+    "coral": "#9F2B2E",
+    "green": "#4D9A78",
+    "red": "#B4373A",
+    "isDark": true,
+    "watermarkColor": "rgba(239, 236, 230, 0.05)",
+    "gridColor": "rgba(239, 236, 230, 0.06)",
+    "surfaceVariant": "collage",
+    "borderRadius": 6,
+    "fontDisplay": "\"Source Han Serif SC\", \"Noto Serif SC\", \"Songti SC\", Georgia, serif",
+    "motionFeel": "smooth",
+    "floatingEnabled": false,
+    "floatingAmpScale": 0,
+    "captionStyle": "collage-cutout",
+    "pipBorderStyle": "cutout-white",
+    "defaultTransition": "sweep",
+    "backdropKind": "collage",
+    "grainOpacity": 0.025
+  }
+}

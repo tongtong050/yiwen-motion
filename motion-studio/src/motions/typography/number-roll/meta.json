@@ -1,0 +1,16 @@
+{
+  "id": "number-roll",
+  "name": "数字跳动与滚动计数",
+  "enName": "Number Roll / Odometer",
+  "category": "typography",
+  "status": "ready",
+  "tagline": "等宽不抖动 · 急刹计数或机械滚轮落定",
+  "summary": "展示收入、观看量、耗时倍率或额度变化时，强制使用等宽字体（tabular-nums）防止数字跳变时横向左右抖动；支持「急刹计数」和「机械滚轮槽」双模式并在落定瞬间点亮光晕。",
+  "applicableTo": ["mg"],
+  "motionPrompt": "【数字跳动执行规范】1.等宽铁律：数字容器必须设置 `fontVariantNumeric: 'tabular-nums'` + `FONT_MONO` 或等宽数字字体，严禁位数变化导致整行左右晃动。2.缓动曲线：前半程高速冲高、最后 25% 显著减速对准精准小数位（严禁篡改小数或四舍五入失真）。3.落定反馈：数值达到目标值的瞬间，触发一次轻盈缩放脉冲（1.0 -> 1.06 -> 1.0）与强调色徽章亮起。4.严禁用于 Flow AI 视频生字。",
+  "recipe": "tabular-nums · Expo-Out 急刹定格 · 落定 1.06× 脉冲 · 2.8s",
+  "triggers": ["数据实证", "提速倍率", "收入/播放量里程碑", "额度消耗对比"],
+  "tags": ["数据硬核", "等宽防抖", "纯MG"],
+  "defaultDurationSec": 2.8,
+  "supportedRatios": ["16:9", "9:16"]
+}

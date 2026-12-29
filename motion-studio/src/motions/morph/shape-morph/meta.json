@@ -1,0 +1,16 @@
+{
+  "id": "shape-morph",
+  "name": "形状变形",
+  "enName": "Shape Morphing",
+  "category": "morph",
+  "status": "ready",
+  "tagline": "等点数轮廓插值 · 形态流畅蜕变",
+  "summary": "同一视觉容器或图标在圆形、圆角方框、菱形、星芒等多形态之间通过等点数 SVG 轮廓插值平滑过渡，用于表达“工具升级蜕变”、“同一本质的多种形态”。",
+  "applicableTo": ["mg"],
+  "motionPrompt": "【形状变形执行规范】1.等点数采样铁律：所有参与变形的 SVG 图形必须采样为完全一致的顶点数量（如 32 或 48 个按相同角度方向排列的坐标点），通过 `interpolateShapePoints` 逐点过渡，严禁直接替换不同路径点数导致撕裂闪烁。2.过渡缓动：形态切换期用 `Back-Out` 或 `Smooth S-Curve`，每段形态停留至少 0.4s 让观众看清轮廓。3.避忌：避免过于复杂的多孔镂空图形强行跨拓扑变形。",
+  "recipe": "32点等长轮廓插值 · 圆形⇄圆角框⇄菱形⇄星芒 · Back-Out · 3.4s",
+  "triggers": ["产品能力蜕变", "同一核心多种形态", "状态升级切换", "发布会极简图形"],
+  "tags": ["SVG形变", "发布会质感", "纯MG"],
+  "defaultDurationSec": 3.4,
+  "supportedRatios": ["16:9", "9:16"]
+}

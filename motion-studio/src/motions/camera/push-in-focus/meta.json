@@ -1,0 +1,17 @@
+{
+  "id": "push-in-focus",
+  "name": "推进聚焦",
+  "enName": "Push-In / Ken Burns",
+  "category": "camera",
+  "status": "ready",
+  "tagline": "稳态缓推 · 焦点坐标锁定特写",
+  "summary": "镜头以低加速度持续向界面关键区域或人物眼神平稳推进，配合四角暗角微收与取景锚点，自然引导观众视线聚焦核心证据。",
+  "applicableTo": ["mg", "broll"],
+  "motionPrompt": "【推进聚焦执行规范】1.运动曲线：采用慢起稳收或线性+轻缓收（zoom 1.00 -> 1.18~1.35，配合 transformOrigin 锁定焦点百分比坐标 focusX/focusY），全程禁止突兀急停或抖动。2.焦点保护：推进过程中须同步在焦点区域边缘亮起简洁取景框或高光脉冲（1–2 个周期），确保观众知道“镜头在看哪里”。3.避忌：静帧截图推进时长不超过 4.5s，避免沦为无聊 PPT。",
+  "flowPrompt": "smooth slow push-in dolly shot toward the focal subject, subtle shallow depth of field, clean cinematic lighting, locked focus point, steady gimbal movement, no camera shake",
+  "recipe": "zoom 1.0→1.28 · transformOrigin(focusX,focusY) · Smooth · 3.5s",
+  "triggers": ["展示界面证据", "条文细节聚焦", "情绪沉浸递进", "静帧截图活化"],
+  "tags": ["稳重", "取景聚焦", "双轨通用"],
+  "defaultDurationSec": 3.5,
+  "supportedRatios": ["16:9", "9:16"]
+}

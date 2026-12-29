@@ -1,0 +1,16 @@
+{
+  "id": "squash-stretch",
+  "name": "挤压与伸缩",
+  "enName": "Squash & Stretch",
+  "category": "physics",
+  "status": "ready",
+  "tagline": "体积守恒弹跳 · 撞击触地高弹质感",
+  "summary": "迪士尼十二动画法则之首：物体高速下落时沿运动方向拉伸，触底瞬间横向压扁并保持面积体积守恒（scaleX * scaleY = 1），再伴随衰减弹性回正。",
+  "applicableTo": ["mg"],
+  "motionPrompt": "【挤压与伸缩执行规范】1.体积守恒铁律：在任意帧必须满足 `scaleX * scaleY ≈ 1`（如触底压扁 `scaleY: 0.72` 时 `scaleX: 1.39`），禁止单轴强行压扁造成比例失真。2.支点设定：触地弹跳时必须把 `transformOrigin` 设为 `'center bottom'`，确保底部紧贴基准线不会穿模或悬空。3.适用边界：适合潮牌/强观点图标/药丸标签砸落；严禁用于大段正文文字或严肃财经表格。",
+  "recipe": "scaleX * scaleY = 1 · transformOrigin: bottom · 阻尼衰减 cos · 2.4s",
+  "triggers": ["图标砸落入场", "潮牌弹窗弹跳", "关键结论重击", "实体手感强调"],
+  "tags": ["迪士尼法则", "弹性物理", "纯MG"],
+  "defaultDurationSec": 2.4,
+  "supportedRatios": ["16:9", "9:16"]
+}

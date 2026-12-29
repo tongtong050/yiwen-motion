@@ -1,0 +1,17 @@
+{
+  "id": "parallax-orbit",
+  "name": "多景深视差环绕",
+  "enName": "Parallax & 2.5D Orbit",
+  "category": "camera",
+  "status": "ready",
+  "tagline": "前中后三层错速位移 · 正交防闪烁纵深",
+  "summary": "将画面拆分为远景底纹、中景主卡片与前景悬浮徽章三层，以不同视差速率进行正交平移与轻微缩放，无需复杂 3D 旋转即可呈现高级空间纵深。",
+  "applicableTo": ["mg", "broll"],
+  "motionPrompt": "【多景深视差环绕执行规范】1.分层速率：远景层按 0.35× 速率移动、中景主体卡按 1.0×、前景角标/芯片按 1.65× 速率移动，形成清晰前中后景差。2.防闪烁铁律（Ep26 验证）：薄边框卡片严禁使用逐帧变化的小角度 rotateX/rotateY 透视旋转（会导致锯齿闪边），统一用纯正交 translate3d(x, y, 0) + 轻微 scale 表达空间漂移。3.避忌：幅度克制，避免干扰正文字幕阅读。",
+  "flowPrompt": "smooth 2.5D parallax camera orbit around layered floating studio elements, distinct foreground midground and background depth separation, silky motorized slider movement, soft studio rim light",
+  "recipe": "远景 0.35× · 中景 1.0× · 前景 1.65× 纯正交错位 · 3.6s",
+  "triggers": ["功能矩阵展示", "产品特性巡礼", "空间层级拆解", "工具生态总览"],
+  "tags": ["2.5D纵深", "无闪烁", "双轨通用"],
+  "defaultDurationSec": 3.6,
+  "supportedRatios": ["16:9", "9:16"]
+}

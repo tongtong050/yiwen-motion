@@ -1,0 +1,31 @@
+{
+  "id": "brand-perks-showcase",
+  "name": "全家桶三大品牌矢量破框舞台",
+  "category": "showcase",
+  "layer": "front",
+  "status": "ready",
+  "summary": "为 Google One 全家桶配齐 Google Drive、YouTube Premium 与 Google Home 精美矢量品牌图标，随口播破框弹出并亮出 $40 合计价签",
+  "triggers": [
+    "全家桶",
+    "YouTube会员",
+    "Google Home",
+    "5TB云盘",
+    "brand perks"
+  ],
+  "tags": [
+    "yiwen-dark",
+    "brand-icons",
+    "bundle",
+    "showcase"
+  ],
+  "defaultDurationSec": 12.9,
+  "minDurationSec": 5,
+  "maxDurationSec": 20,
+  "defaultSfx": "pop-cluster",
+  "supportedRatios": [
+    "16:9",
+    "9:16"
+  ],
+  "requiredMedia": [],
+  "notes": "配合 pip-br 避让右下圆框，在 264-277s 逐个点亮 5TB 云盘 / YouTube / Google Home 矢量图标。"
+}

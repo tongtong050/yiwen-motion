@@ -1,0 +1,29 @@
+{
+  "id": "cylinder-gallery-carousel",
+  "name": "3D 弧形环幕画廊转盘",
+  "category": "showcase",
+  "layer": "front",
+  "status": "ready",
+  "summary": "1 至 2 层圆柱弧面 3D 环幕画廊转盘，卡片沿曲面柱面极坐标旋转滑入刹停并带边缘景深渐隐，支持内置视觉样本与自定义图片列表。",
+  "triggers": [
+    "大量视觉风格图鉴轮播展示",
+    "环形画廊空间陈列",
+    "片头快速切换风格样本",
+    "多图对比环幕展台"
+  ],
+  "tags": [
+    "3D环幕",
+    "弧形转盘",
+    "画廊展台",
+    "柱面投影",
+    "片头高能"
+  ],
+  "defaultDurationSec": 4.5,
+  "minDurationSec": 2,
+  "maxDurationSec": 12,
+  "defaultSfx": "whoosh-soft",
+  "supportedRatios": [
+    "16:9",
+    "9:16"
+  ]
+}

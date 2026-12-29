@@ -1,0 +1,29 @@
+{
+  "id": "corner-chapter-slate",
+  "name": "四角取景框撞色章节卡",
+  "category": "title",
+  "layer": "front",
+  "status": "ready",
+  "summary": "高饱和撞色渐变大卡片配四角 L 型取景器角标、左上分节编号与清焦大字标题，用于明确大章节切换与开篇定调。",
+  "triggers": [
+    "进入第一/二/三部分",
+    "章节大转折定调",
+    "核心模块切换",
+    "专题分幕打板"
+  ],
+  "tags": [
+    "章节封面",
+    "撞色打板",
+    "取景角标",
+    "清焦标题",
+    "大卡片"
+  ],
+  "defaultDurationSec": 3.4,
+  "minDurationSec": 1.8,
+  "maxDurationSec": 8,
+  "defaultSfx": "shutter",
+  "supportedRatios": [
+    "16:9",
+    "9:16"
+  ]
+}

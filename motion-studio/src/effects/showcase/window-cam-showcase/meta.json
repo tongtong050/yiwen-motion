@@ -1,0 +1,16 @@
+{
+  "id": "window-cam-showcase",
+  "name": "动态运镜素材展示窗",
+  "category": "showcase",
+  "layer": "front",
+  "status": "ready",
+  "summary": "Ep26 同款深色浏览器顶栏窗框 + 内部截图/录屏平滑推近与焦距平移 + 底部注解条。",
+  "triggers": ["真实截图展示", "网页界面推近", "软件操作局部特写"],
+  "tags": ["Ep26招牌", "运镜窗", "截图展示"],
+  "defaultDurationSec": 5.5,
+  "minDurationSec": 2.4,
+  "maxDurationSec": 15.0,
+  "defaultSfx": "shutter",
+  "supportedRatios": ["16:9", "9:16"],
+  "requiredMedia": []
+}

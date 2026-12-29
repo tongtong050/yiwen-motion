@@ -1,0 +1,29 @@
+{
+  "id": "bilingual-glossary-list",
+  "name": "发光双语术语对照表",
+  "category": "structure",
+  "layer": "front",
+  "status": "ready",
+  "summary": "左上角带统计数值徽章，中间对称双栏中英术语对照轴按节奏依次点亮，适合专业名词解释、视听技法词典与标准化表达教学。",
+  "triggers": [
+    "专业术语中英对照",
+    "标准概念名录列举",
+    "提示词标准词汇科普",
+    "行业黑话与英文原词"
+  ],
+  "tags": [
+    "双语对照",
+    "术语表",
+    "词典列表",
+    "霓虹发光",
+    "结构化"
+  ],
+  "defaultDurationSec": 5.5,
+  "minDurationSec": 2.5,
+  "maxDurationSec": 12,
+  "defaultSfx": "pop",
+  "supportedRatios": [
+    "16:9",
+    "9:16"
+  ]
+}

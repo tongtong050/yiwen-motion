@@ -1,0 +1,29 @@
+{
+  "id": "numbered-dual-track",
+  "name": "编号工作台双路径进度对比",
+  "category": "data",
+  "layer": "front",
+  "status": "ready",
+  "summary": "顶部带栏目索引与卡片编号的黑板容器，内嵌顶部核心输入胶囊、上方正弦起伏慢路径与下方分段高能直达快路径，直观对比效率差距。",
+  "triggers": [
+    "传统摸索与工具加速对比",
+    "沉淀周期缩短对比",
+    "效率提升前后反差",
+    "方法论路径对比"
+  ],
+  "tags": [
+    "编号黑板",
+    "双路径对比",
+    "曲线vs直线",
+    "效率对比",
+    "工作台"
+  ],
+  "defaultDurationSec": 5.2,
+  "minDurationSec": 2.5,
+  "maxDurationSec": 12,
+  "defaultSfx": "whoosh-soft",
+  "supportedRatios": [
+    "16:9",
+    "9:16"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "mask-reveal-wipe",
+  "name": "遮罩切片揭示",
+  "enName": "Mask Reveal / Track Matte",
+  "category": "typography",
+  "status": "ready",
+  "tagline": "隐藏裁切线滑出 · 极净编辑级利落感",
+  "summary": "文字或视觉模块仿佛从空气中的一条隐形轴线后面滑出（overflow: hidden + 反向位移或 clipPath 展开），没有任何多余弹跳或糊边，是高级科技与杂志风格的首选字卡进场法。",
+  "applicableTo": ["mg"],
+  "motionPrompt": "【遮罩切片揭示执行规范】1.真实裁切：使用外层 `overflow: hidden` 或 `clipPath: inset(...)` 配合内层元素逆向滑入（如内层 translateY 110% -> 0%），必要时在中轴放置一条 2px 发光参考线先行扫开。2.曲线选择：使用 Expo-Out (0.16, 1, 0.3, 1) 实现零拖泥带水的利落落位。3.避忌：严禁对同一组文字同时叠加 blur 与过冲弹跳，以免破坏干净的切片几何感。",
+  "recipe": "overflow:hidden + translate 105%→0 · 中轴线先行 · Expo-Out · 2.6s",
+  "triggers": ["章节标题引入", "极简观点出场", "引用原文揭示", "杂志/科技感字卡"],
+  "tags": ["高级克制", "切片裁切", "纯MG"],
+  "defaultDurationSec": 2.6,
+  "supportedRatios": ["16:9", "9:16"]
+}

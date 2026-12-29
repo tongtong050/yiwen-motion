@@ -1,0 +1,15 @@
+{
+  "id": "wipe-flash-transition",
+  "name": "镜头切场转场",
+  "category": "transition",
+  "layer": "transition",
+  "status": "ready",
+  "summary": "用于章节切换与话题转换之间的短促转场：极光横扫 / 暖白闪 / 百叶切片 3 式可选。",
+  "triggers": ["章节切换", "话题大转折", "录屏切回口播"],
+  "tags": ["转场", "横扫", "百叶", "闪白"],
+  "defaultDurationSec": 0.9,
+  "minDurationSec": 0.5,
+  "maxDurationSec": 2.0,
+  "defaultSfx": "whoosh",
+  "supportedRatios": ["16:9", "9:16"]
+}

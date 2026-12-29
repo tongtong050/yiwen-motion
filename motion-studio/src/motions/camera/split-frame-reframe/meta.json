@@ -1,0 +1,31 @@
+{
+  "id": "split-frame-reframe",
+  "name": "分屏景别切镜",
+  "enName": "Split-Frame Reframe",
+  "category": "camera",
+  "status": "ready",
+  "tagline": "全屏中景 ↔ 40%人物分屏 ↔ 近景特写",
+  "summary": "打破人物只能在“全屏”和“角落小圆球”之间二选一的局限，支持平滑推拉、弹性快切或瞬间硬切景别，将人物稳妥收至左/右 40% 分屏窗为大块动效与录屏让出主舞台，再切回近景特写收束金句。",
+  "applicableTo": [
+    "mg",
+    "transition"
+  ],
+  "motionPrompt": "【分屏景别切镜执行规范】1.三态调度：fullscreen(1.00× 中景) ↔ split-left / split-right(40% 人物窗，横屏宽约 40%，竖屏高约 40%) ↔ closeup(1.18–1.28× 近景特写)。2.过渡曲线：smooth(0.40s 贝塞尔连续移动缩放)、punch(0.24s backOut 弹性快切) 或 cut(0s 瞬间硬切景别)。3.锚点防裁头：分屏与特写切换时严格绑定 (faceCx, faceCy) 锚点并保持主视频源时间连续不断档。",
+  "recipe": "fullscreen(1.0×) ↔ split-40%(1.18×) ↔ closeup(1.22×) · 3.6s",
+  "triggers": [
+    "左右双翼对比讲解",
+    "保留大人物同框看录屏",
+    "打破角落小圆球单调感",
+    "重点句景别切换"
+  ],
+  "tags": [
+    "分屏",
+    "景别切换",
+    "构图让位"
+  ],
+  "defaultDurationSec": 3.6,
+  "supportedRatios": [
+    "16:9",
+    "9:16"
+  ]
+}

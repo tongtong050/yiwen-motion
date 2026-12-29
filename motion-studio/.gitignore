@@ -1,0 +1,8 @@
+node_modules
+dist
+exports
+.render-public
+.render-public*
+.motion-studio-state.json
+.remotion
+*.log

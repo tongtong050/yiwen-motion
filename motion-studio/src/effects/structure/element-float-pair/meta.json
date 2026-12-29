@@ -1,0 +1,15 @@
+{
+  "id": "element-float-pair",
+  "name": "元素周期发光浮卡",
+  "category": "structure",
+  "layer": "front",
+  "status": "ready",
+  "summary": "Ep26 同款化学元素周期表发光小浮卡（序号 + 大符号 + 中文名 + 副标），双卡正交漂浮对比模型或能力特性。",
+  "triggers": ["双模型/工具对比", "核心特性卡片", "元素符号隐喻"],
+  "tags": ["Ep26招牌", "元素周期卡", "发光浮卡"],
+  "defaultDurationSec": 4.8,
+  "minDurationSec": 2.2,
+  "maxDurationSec": 10.0,
+  "defaultSfx": "sparkle",
+  "supportedRatios": ["16:9", "9:16"]
+}

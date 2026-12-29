@@ -1,0 +1,29 @@
+{
+  "id": "floating-badge-orbit",
+  "name": "四周环绕悬浮文件卡阵",
+  "category": "structure",
+  "layer": "front",
+  "status": "ready",
+  "summary": "在人像四周或左右两侧错落悬浮多张带彩色图标与状态标签的文件/能力胶囊，并可选顶部滚数汇总徽章，用于展示积累量或工具箱规模。",
+  "triggers": [
+    "收集了大量文件与脚本",
+    "工具箱或能力项汇总",
+    "人像居中口播四周加筹码",
+    "从几十份积累引出痛点"
+  ],
+  "tags": [
+    "悬浮文件卡",
+    "围绕人像",
+    "计数徽章",
+    "能力清单",
+    "片头钩子"
+  ],
+  "defaultDurationSec": 4.2,
+  "minDurationSec": 2,
+  "maxDurationSec": 10,
+  "defaultSfx": "pop",
+  "supportedRatios": [
+    "16:9",
+    "9:16"
+  ]
+}

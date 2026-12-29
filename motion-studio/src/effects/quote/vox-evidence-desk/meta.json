@@ -1,0 +1,30 @@
+{
+  "id": "vox-evidence-desk",
+  "name": "Vox 调查桌面剪报高亮台",
+  "category": "quote",
+  "layer": "front",
+  "status": "ready",
+  "summary": "严格还原 Vox 调查新闻语法：泛黄撕边剪报、橄榄荧光笔 multiply 扫读、手绘不闭合红圈、45° 灰度网点冲印证据卡、黑底打字标签与红线连证，相机平滑推进而元素 12fps 一拍二步进。",
+  "triggers": [
+    "引述新闻原文",
+    "证据链对比",
+    "划重点原话",
+    "调查报告数字实锤",
+    "历史档案时间线"
+  ],
+  "tags": [
+    "Vox调查桌面",
+    "荧光笔扫读",
+    "红圈红线",
+    "灰度网点照",
+    "一拍二"
+  ],
+  "defaultDurationSec": 5.5,
+  "minDurationSec": 2.4,
+  "maxDurationSec": 12,
+  "defaultSfx": "shutter",
+  "supportedRatios": [
+    "16:9",
+    "9:16"
+  ]
+}

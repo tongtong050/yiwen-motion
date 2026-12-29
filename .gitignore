@@ -1,0 +1,15 @@
+node_modules/
+dist/
+exports/
+projects/
+flow-out/
+.tmp/
+.render-public/
+.render-public*/
+.remotion/
+.motion-studio-state.json
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+Thumbs.db

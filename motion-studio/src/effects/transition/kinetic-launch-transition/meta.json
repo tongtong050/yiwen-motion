@@ -1,0 +1,27 @@
+{
+  "id": "kinetic-launch-transition",
+  "name": "高能斜刃破幕开干转场",
+  "category": "transition",
+  "layer": "transition",
+  "status": "ready",
+  "summary": "宽银幕压黑聚能 + 双色斜刃切屏 + 倾斜巨字印章爆出并双幕撕裂展开，专为「直接开干」等高燃进正片节点设计。",
+  "triggers": [
+    "话不多说直接开干",
+    "开场导入切正片实操",
+    "高燃节奏加速转折"
+  ],
+  "tags": [
+    "转场",
+    "斜刃破幕",
+    "宽银幕",
+    "高燃开干"
+  ],
+  "defaultDurationSec": 1.8,
+  "minDurationSec": 0.9,
+  "maxDurationSec": 3.2,
+  "defaultSfx": "impact",
+  "supportedRatios": [
+    "16:9",
+    "9:16"
+  ]
+}

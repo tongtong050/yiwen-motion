@@ -1,0 +1,15 @@
+{
+  "id": "punch-pill",
+  "name": "观点药丸定格",
+  "category": "title",
+  "layer": "front",
+  "status": "ready",
+  "summary": "高对比结论胶囊随弹性落定弹出，适合反转总结、设问金句或关键提醒。",
+  "triggers": ["短金句", "反转结论", "关键提醒", "CTA收束"],
+  "tags": ["金句", "胶囊", "轻量强调"],
+  "defaultDurationSec": 3.4,
+  "minDurationSec": 1.4,
+  "maxDurationSec": 7.0,
+  "defaultSfx": "pop",
+  "supportedRatios": ["16:9", "9:16"]
+}

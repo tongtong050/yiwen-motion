@@ -1,0 +1,27 @@
+{
+  "id": "ui-toggle-morph",
+  "name": "界面开关能量蜕变",
+  "category": "showcase",
+  "layer": "front",
+  "status": "ready",
+  "summary": "展示开关开启前的原界面 → 推镜光标点击开关 → 能量波斜扫全屏蜕变为升级后界面（支持前后两张截图或内置对比演示）+ 收益标语卡。",
+  "triggers": [
+    "安装前后对比",
+    "一键开启美化",
+    "开启插件开关",
+    "工作流效率升级"
+  ],
+  "tags": [
+    "前后对比",
+    "开关蜕变",
+    "界面高潮"
+  ],
+  "defaultDurationSec": 5.5,
+  "minDurationSec": 2.4,
+  "maxDurationSec": 11,
+  "defaultSfx": "sparkle",
+  "supportedRatios": [
+    "16:9",
+    "9:16"
+  ]
+}

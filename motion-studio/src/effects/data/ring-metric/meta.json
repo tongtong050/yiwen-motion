@@ -1,0 +1,15 @@
+{
+  "id": "ring-metric",
+  "name": "占比圆环指标",
+  "category": "data",
+  "layer": "front",
+  "status": "ready",
+  "summary": "SVG 弧形进度圆环平滑绘制 + 中心数字计数 + 口径标注，适合百分比、完成度与占比拆解。",
+  "triggers": ["百分比占比", "达成率", "转化率", "省时比例"],
+  "tags": ["图表", "圆环", "百分比"],
+  "defaultDurationSec": 4.2,
+  "minDurationSec": 2.0,
+  "maxDurationSec": 9.0,
+  "defaultSfx": "chime",
+  "supportedRatios": ["16:9", "9:16"]
+}

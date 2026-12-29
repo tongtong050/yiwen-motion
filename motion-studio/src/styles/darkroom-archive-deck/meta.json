@@ -1,0 +1,98 @@
+{
+  "id": "darkroom-archive-deck",
+  "name": "冲印暗房底片档案风",
+  "tagline": "安全灯暗红 · 35mm 胶片齿孔 · 接触印样标号",
+  "status": "ready",
+  "summary": "还原真实胶片冲印暗房美学：极暗胶片黑搭配安全灯暗红微光、左右 35mm 齿孔胶片轨与接触印样编号框架，暖银纸白承载高可读文字，适合深度揭秘、案例复盘、幕后拆解与摄影/创作方法论。",
+  "stylePrompt": "【冲印暗房底片档案风执行规范】1.底板与色调：极暗暗房黑(#0C0809)为底，安全灯红(#EF4444/#DC2626)作为主照明与核心编号强调，正文用高可读显影银纸白(#F5EFEA)，仅用胶片琥珀(#D97706)作极小曝光刻度；彻底区别于华尔街黑金，严禁大面积琥珀金网格。2.暗房标志元素：画面保留左右 35mm 胶片齿孔轨、SAFELIGHT 状态红点、ISO/EXP 接触印样编号与四角放大机校准标。3.版式与卡片：卡片采用暗房显影面板材质(surfaceVariant: darkroom)，章节切换优先用撞色打板或胶片快门切场。4.人物与画中画：真人口播画中画用安全灯红细框(film-frame)裁切头肩。5.运动质感：利落克制的快门/显影步进节奏，关键帧同步亮灯。",
+  "signature": [
+    "安全灯暗红(#EF4444)微光晕染 + 极暗暗房底(#0C0809)",
+    "左右 35mm 胶片齿孔暗轨 + 接触印样 EXP/ISO 曝光编号",
+    "显影银纸白(#F5EFEA)高可读正文 + 红点录制/安全灯指示",
+    "四角放大机校准 L 标 + 轻胶片颗粒(0.03)"
+  ],
+  "referenceWorks": [
+    "传统银盐暗房接触印样（Silver Gelatin Contact Sheet）",
+    "调查纪录片底片档案室视觉系统"
+  ],
+  "avoid": [
+    "严禁复用华尔街黑金的大面积琥珀金网格与交易终端外观",
+    "严禁赛博霓虹青紫渐变与纯装饰性发光糊框",
+    "不要把大段正文全刷成纯红导致文字糊眼不可读"
+  ],
+  "assetPrompt": "Analog photography darkroom contact sheet aesthetic, deep obsidian charcoal black background illuminated by moody crimson red safelight ambient glow, 35mm film strip sprocket borders, monochrome silver gelatin archival prints with red grease-pencil crop marks, subtle authentic film grain, crisp warm ivory typography contrast, zero gold financial grids, zero cyberpunk purple neon.",
+  "suitableTopics": [
+    "幕后拆解",
+    "深度复盘",
+    "设计方法论",
+    "案例解剖",
+    "创作工作流"
+  ],
+  "tags": [
+    "冲印暗房",
+    "安全灯红",
+    "35mm胶片",
+    "接触印样",
+    "深色"
+  ],
+  "sfxTone": "机械快门与胶片卷片声 (shutter / click / tick / whoosh-soft)",
+  "densityRange": "10–14 张/分钟",
+  "recommendedEffects": [
+    "numbered-dual-track",
+    "corner-chapter-slate",
+    "monitor-timecode-bar",
+    "card-wall-whip-transition",
+    "quote-evidence",
+    "metric-tag-cloud",
+    "bilingual-glossary-list",
+    "window-cam-showcase"
+  ],
+  "recommendedMotions": [
+    "whip-pan",
+    "stagger-cascade",
+    "push-in-focus",
+    "match-cut-zoom",
+    "rack-focus"
+  ],
+  "compatibleEffects": [
+    "*"
+  ],
+  "showcaseEffects": [
+    "corner-chapter-slate",
+    "numbered-dual-track",
+    "quote-evidence"
+  ],
+  "tokens": {
+    "id": "darkroom-archive-deck",
+    "name": "冲印暗房底片档案风",
+    "description": "安全灯暗红微光、35mm 胶片齿孔轨与接触印样编号美学",
+    "bg": "#0C0809",
+    "surface": "#161012",
+    "surface2": "#21171A",
+    "glassBg": "rgba(18, 12, 14, 0.94)",
+    "border": "rgba(239, 68, 68, 0.24)",
+    "borderStrong": "rgba(239, 68, 68, 0.52)",
+    "ink": "#F5EFEA",
+    "sub": "#A89A9D",
+    "accent": "#EF4444",
+    "cyan": "#D6C5B3",
+    "sky": "#94A3B8",
+    "amber": "#D97706",
+    "coral": "#EF4444",
+    "green": "#34D399",
+    "red": "#DC2626",
+    "isDark": true,
+    "watermarkColor": "rgba(239, 68, 68, 0.05)",
+    "gridColor": "rgba(239, 68, 68, 0.055)",
+    "surfaceVariant": "darkroom",
+    "borderRadius": 6,
+    "motionFeel": "crisp",
+    "floatingEnabled": false,
+    "floatingAmpScale": 0,
+    "captionStyle": "darkroom-strip",
+    "pipBorderStyle": "film-frame",
+    "defaultTransition": "flash",
+    "backdropKind": "darkroom",
+    "grainOpacity": 0.03
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "hero-hook-stage",
+  "name": "高张力开场钩子舞台",
+  "category": "showcase",
+  "layer": "front",
+  "status": "ready",
+  "summary": "顶部 RVM 背后巨字 + 底部安全区四卡闪现 + 4.8s 亮红光刃划叉警告重锤，彻底消除第3秒遮蔽感",
+  "triggers": [
+    "开场钩子",
+    "价格反差",
+    "划叉痛点",
+    "hero hook"
+  ],
+  "tags": [
+    "yiwen-dark",
+    "rvm-depth",
+    "opener",
+    "hook"
+  ],
+  "defaultDurationSec": 7.5,
+  "minDurationSec": 4,
+  "maxDurationSec": 12,
+  "defaultSfx": "impact",
+  "supportedRatios": [
+    "16:9",
+    "9:16"
+  ],
+  "requiredMedia": [],
+  "notes": "配合 RVM 人像使用 behind + front 双层，top/bottom 垂直间距 >300px 完全零遮蔽。"
+}

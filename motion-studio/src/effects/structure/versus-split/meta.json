@@ -1,0 +1,15 @@
+{
+  "id": "versus-split",
+  "name": "二选一 VS 对撞卡",
+  "category": "structure",
+  "layer": "front",
+  "status": "ready",
+  "summary": "A/B 两种方案左右对撞入场并高亮胜出侧，适合新旧工作流、两种方案或避坑取舍对比。",
+  "triggers": ["二选一对比", "新旧方案PK", "优劣对比", "避坑取舍"],
+  "tags": ["对比", "VS", "左右布局"],
+  "defaultDurationSec": 5.5,
+  "minDurationSec": 2.5,
+  "maxDurationSec": 12.0,
+  "defaultSfx": "impact",
+  "supportedRatios": ["16:9", "9:16"]
+}

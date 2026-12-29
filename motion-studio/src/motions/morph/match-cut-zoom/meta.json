@@ -1,0 +1,17 @@
+{
+  "id": "match-cut-zoom",
+  "name": "匹配剪辑穿梭",
+  "enName": "Match Cut / Seamless Zoom",
+  "category": "morph",
+  "status": "ready",
+  "tagline": "几何锚点同位放大 · 无缝穿过画面",
+  "summary": "利用前后两个场景中心相同的几何框架（取景窗、卡片框或屏幕框），将场景 A 急剧放大至充满全屏并精准对齐场景 B 的初始轮廓，实现一镜到底般的穿梭转场。",
+  "applicableTo": ["mg", "broll", "transition"],
+  "motionPrompt": "【匹配剪辑穿梭执行规范】1.同位锚点：转场前 50% 将场景 A 中心视窗从 scale(1.0) 按 Expo-In 急剧放大至 scale(3.4)，同时在 46%–54% 处完成与场景 B 轮廓的透明度无缝交叠。2.接力减速：场景 B 从 scale(0.32) 或 scale(1.6) 顺承同一速度矢量按 Expo-Out 落定至 scale(1.0)，保持连续速度感。3.避忌：前后场景共享中心矩形/圆形几何锚点，否则会像普通淡入淡出。",
+  "flowPrompt": "seamless match cut zoom transition pushing smoothly through a centered geometric screen frame into a brand new scene with identical centered framing, continuous forward momentum, hyper-clean commercial edit",
+  "recipe": "同心锚点 scale(1→3.4) 交叠接力 → scale(0.42→1.0) · 2.4s",
+  "triggers": ["进入实操演示", "从概念穿入界面", "一镜到底章节转场", "工作流连贯推进"],
+  "tags": ["一镜到底", "几何对齐", "双轨通用"],
+  "defaultDurationSec": 2.4,
+  "supportedRatios": ["16:9", "9:16"]
+}

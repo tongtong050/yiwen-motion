@@ -1,0 +1,15 @@
+{
+  "id": "stat-counter",
+  "name": "巨号滚动数字实证",
+  "category": "data",
+  "layer": "front",
+  "status": "ready",
+  "summary": "大号等宽滚动数字 + 前后缀单位 + 等宽来源出处行，适合里程碑成绩、金额与提速倍率实证。",
+  "triggers": ["关键数字", "提速倍率", "粉丝/收入里程碑", "金额对比"],
+  "tags": ["数据实证", "滚动计数", "来源行"],
+  "defaultDurationSec": 4.4,
+  "minDurationSec": 2.0,
+  "maxDurationSec": 10.0,
+  "defaultSfx": "ding",
+  "supportedRatios": ["16:9", "9:16"]
+}

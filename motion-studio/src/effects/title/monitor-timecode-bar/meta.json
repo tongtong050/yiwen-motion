@@ -1,0 +1,29 @@
+{
+  "id": "monitor-timecode-bar",
+  "name": "导演监视器时间码章节条",
+  "category": "title",
+  "layer": "front",
+  "status": "ready",
+  "summary": "贴顶暗黑监视器槽条，左侧展示主题标头，中部多章节分段实时高亮与游标推进，右侧带呼吸红点 REC 与 30fps SMPTE 时间码。",
+  "triggers": [
+    "全片常驻章节导航",
+    "多段目录进度提示",
+    "方法论分步讲解",
+    "长视频结构锚定"
+  ],
+  "tags": [
+    "监视器",
+    "时间码",
+    "章节条",
+    "深色工作台",
+    "REC呼吸灯"
+  ],
+  "defaultDurationSec": 12,
+  "minDurationSec": 3,
+  "maxDurationSec": 180,
+  "defaultSfx": "tick",
+  "supportedRatios": [
+    "16:9",
+    "9:16"
+  ]
+}

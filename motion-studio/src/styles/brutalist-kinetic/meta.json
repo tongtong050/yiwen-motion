@@ -1,0 +1,92 @@
+{
+  "id": "brutalist-kinetic",
+  "name": "粗野动能高对比风",
+  "tagline": "电橙硬边 · 10px 实色硬影 · 零柔光强冲击",
+  "status": "ready",
+  "summary": "纯正新粗野主义（Neo-Brutalism）高对比碰撞：硬黑底板、3.5–4px 电橙粗实线边框与 10px 零模糊偏移硬影，搭配跑马灯准星与强弹射节奏，适合观点短视频、强反转与快节奏钩子。",
+  "stylePrompt": "【粗野动能高对比风执行规范】1.视觉与材质：硬黑(#111111)配高饱和电橙(#FF5A1F)/明黄(#FFE600)强撞色，所有卡片必须保留粗实线边框(3.5–4px)与 8–10px 零模糊实色偏移投影(surfaceVariant: brutalist)，严禁柔光阴影、圆角毛玻璃或温吞渐变。2.排版与大字：强观点用短词巨字冲击与硬边反白块，每屏只砸一个核心，文字精炼有力。3.运动与音效：零拖泥带水的强弹射与 slamScale 过冲砸落节奏，关闭温和悬浮漂浮(floatingEnabled: false)，搭配重击(impact/pop)音效与快闪切场。4.人物与画中画：保持人物清晰可见，画中画用硬黑边+电橙实影(hard-black)紧凑裁切头肩。5.模板原则：严禁让局部模板覆写掉 brutalist 的粗边与硬影。",
+  "signature": [
+    "3.5–4px 高饱和电橙(#FF5A1F)粗实线边框 + 10px 零模糊偏移硬影",
+    "硬黑底(#111111) + 大字跑马灯标语 + 四角硬核准星框",
+    "纯直角/极小圆角(2–4px)实色反白标签与字幕块",
+    "零温和漂浮，强弹射/砸落(slamScale)高对比节奏"
+  ],
+  "referenceWorks": [
+    "新粗野主义视觉海报（Neo-Brutalism / Swiss Punk）",
+    "高密度强观点动能排版短视频"
+  ],
+  "avoid": [
+    "严禁 1px 细边框、大圆角、柔和弥散阴影与毛玻璃模糊",
+    "严禁缓慢飘动或低对比灰蒙配色",
+    "不要与泛泛的潮流插画混为一谈，核心是粗野排版与硬影对比"
+  ],
+  "assetPrompt": "Neo-brutalist high-contrast graphic motion aesthetic, matte jet black background (#111111), bold electric orange (#FF5A1F) and stark white geometric blocks, thick 4px solid borders with crisp hard offset drop shadows (zero blur), oversized bold industrial typography energy, raw poster print punch, zero soft gradients, zero glassmorphism, zero on-screen text.",
+  "suitableTopics": ["强观点口播", "行业吐槽反转", "快节奏短视频", "爆款开场钩子"],
+  "tags": ["新粗野主义", "高对比", "硬影粗边", "强弹射", "深色"],
+  "sfxTone": "强冲击打击感 (impact / pop / whoosh)",
+  "densityRange": "14–20 张/分钟",
+  "recommendedEffects": [
+    "behind-kinetic-title",
+    "versus-split",
+    "punch-pill",
+    "blur-word-reveal",
+    "stat-counter",
+    "bar-compare",
+    "wipe-flash-transition"
+  ],
+  "recommendedMotions": [
+    "kinetic-typography",
+    "squash-stretch",
+    "whip-pan",
+    "anticipation-overshoot",
+    "dolly-zoom"
+  ],
+  "compatibleEffects": [
+    "behind-kinetic-title",
+    "hud-headline",
+    "blur-word-reveal",
+    "punch-pill",
+    "chapter-bar",
+    "stat-counter",
+    "bar-compare",
+    "versus-split",
+    "signal-rows",
+    "step-checklist",
+    "quote-evidence",
+    "wipe-flash-transition"
+  ],
+  "showcaseEffects": ["behind-kinetic-title", "versus-split", "punch-pill"],
+  "tokens": {
+    "id": "brutalist-kinetic",
+    "name": "粗野动能高对比风",
+    "description": "电橙撞色、4px 粗边框与 10px 零模糊硬影",
+    "bg": "#111111",
+    "surface": "#181818",
+    "surface2": "#242424",
+    "glassBg": "rgba(20, 20, 20, 0.98)",
+    "border": "#424242",
+    "borderStrong": "#FF5A1F",
+    "ink": "#FFFFFF",
+    "sub": "#BDBDBD",
+    "accent": "#FF5A1F",
+    "cyan": "#00F5D4",
+    "sky": "#38BDF8",
+    "amber": "#FFE600",
+    "coral": "#FF5A1F",
+    "green": "#22C55E",
+    "red": "#FF2E54",
+    "isDark": true,
+    "watermarkColor": "rgba(255, 255, 255, 0.06)",
+    "gridColor": "rgba(255, 90, 31, 0.08)",
+    "surfaceVariant": "brutalist",
+    "borderRadius": 2,
+    "motionFeel": "punchy",
+    "floatingEnabled": false,
+    "floatingAmpScale": 0,
+    "captionStyle": "brutalist-block",
+    "pipBorderStyle": "hard-black",
+    "defaultTransition": "blinds",
+    "backdropKind": "brutalist",
+    "grainOpacity": 0.03
+  }
+}

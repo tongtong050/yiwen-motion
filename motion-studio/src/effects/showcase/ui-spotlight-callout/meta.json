@@ -1,0 +1,15 @@
+{
+  "id": "ui-spotlight-callout",
+  "name": "界面局部圈注聚焦",
+  "category": "showcase",
+  "layer": "front",
+  "status": "ready",
+  "summary": "用于录屏主画面之上的脉冲高亮框 + 引导线 + 标注文案，精准圈出按钮、输入框或关键数值区域。",
+  "triggers": ["圈出界面按钮", "录屏局部标注", "操作入口提示", "账单重点核对"],
+  "tags": ["录屏标注", "取景框", "引导线"],
+  "defaultDurationSec": 3.8,
+  "minDurationSec": 1.4,
+  "maxDurationSec": 10.0,
+  "defaultSfx": "pop",
+  "supportedRatios": ["16:9", "9:16"]
+}

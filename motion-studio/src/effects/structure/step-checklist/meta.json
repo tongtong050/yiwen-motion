@@ -1,0 +1,15 @@
+{
+  "id": "step-checklist",
+  "name": "流程步骤打勾",
+  "category": "structure",
+  "layer": "front",
+  "status": "ready",
+  "summary": "教程与 SOP 清单卡片，按时长节奏逐项点亮并完成打勾确认，适合实操演示和行动清单。",
+  "triggers": ["实操步骤", "核对清单", "教程流程", "行动指南"],
+  "tags": ["步骤", "打勾", "教程"],
+  "defaultDurationSec": 5.5,
+  "minDurationSec": 2.4,
+  "maxDurationSec": 15.0,
+  "defaultSfx": "click",
+  "supportedRatios": ["16:9", "9:16"]
+}

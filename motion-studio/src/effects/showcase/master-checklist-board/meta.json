@@ -1,0 +1,30 @@
+{
+  "id": "master-checklist-board",
+  "name": "7项核心权益总清单速查板",
+  "category": "showcase",
+  "layer": "front",
+  "status": "ready",
+  "summary": "三列高对比编辑室风速查看板，依次点亮 7 项核心权益与对应价值，并自动避让右下角画中画",
+  "triggers": [
+    "权益清单",
+    "完整清单",
+    "checklist",
+    "总览列表"
+  ],
+  "tags": [
+    "yiwen-dark",
+    "checklist",
+    "overview",
+    "cta"
+  ],
+  "defaultDurationSec": 5.2,
+  "minDurationSec": 2.8,
+  "maxDurationSec": 12,
+  "defaultSfx": "pop-cluster",
+  "supportedRatios": [
+    "16:9",
+    "9:16"
+  ],
+  "requiredMedia": [],
+  "notes": "适合置于 31-36s 承接三大宝藏库总览并提示完整版放片尾。"
+}

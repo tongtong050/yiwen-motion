@@ -1,0 +1,17 @@
+{
+  "id": "rack-focus",
+  "name": "焦移虚实切换",
+  "enName": "Rack Focus",
+  "category": "morph",
+  "status": "ready",
+  "tagline": "前虚后实 ⇄ 前实后虚 · 电影级景深换焦",
+  "summary": "模仿电影大光圈镜头呼吸感：当视线需要从人物/表象转移到背景证据或另一张卡片时，前景平滑虚化退让（blur + 微缩），后景瞬间清晰锐利浮出。",
+  "applicableTo": ["mg", "broll"],
+  "motionPrompt": "【焦移虚实切换执行规范】1.对称景深曲线：焦点切换周期（0.45s–0.75s）内，失焦层 `filter: blur(0px -> 10px)`、opacity 降至 `0.42`、scale 微缩 `0.94`；合焦层反向从 `blur(10px -> 0px)`、opacity 升至 `1.0`、scale 升至 `1.04`。2.层级保护：清晰的一方 `zIndex` 必须高于虚化方，避免模糊边缘遮住锐利文字。3.避忌：全片只用于焦点转移瞬间，切勿让主体长期处于模糊态。",
+  "flowPrompt": "cinematic rack focus shot shifting shallow depth of field cleanly from foreground object to background screen/subject, creamy bokeh blur transition, anamorphic lens aesthetic, smooth pull focus",
+  "recipe": "前景 blur(0→10px) + 背景 blur(10→0px) · Smooth S-Curve · 3.0s",
+  "triggers": ["表象切入本质", "前后证据交替", "弹出补充说明", "主副视角切换"],
+  "tags": ["大光圈景深", "电影换焦", "双轨通用"],
+  "defaultDurationSec": 3.0,
+  "supportedRatios": ["16:9", "9:16"]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "depth-scatter-cards",
+  "name": "多景深随机散落卡片阵",
+  "category": "showcase",
+  "layer": "front",
+  "status": "ready",
+  "summary": "由确定性种子生成近中远三层非规则散落卡片阵，远景微虚缩暗、近景锐利突出，带分层视差高速横向冲刺刹停与快门残影甩出，默认灰白 UI 骨架白模质感。",
+  "triggers": [
+    "运动白模与动作骨架展示",
+    "零散灵感到结构聚集",
+    "多组件散落景深演示",
+    "分镜卡片与界面群组快闪"
+  ],
+  "tags": [
+    "景深散落",
+    "UI白模",
+    "视差残影",
+    "非规则阵",
+    "片头高能"
+  ],
+  "defaultDurationSec": 4.5,
+  "minDurationSec": 2,
+  "maxDurationSec": 12,
+  "defaultSfx": "whoosh-soft",
+  "supportedRatios": [
+    "16:9",
+    "9:16"
+  ]
+}

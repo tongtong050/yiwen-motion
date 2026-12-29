@@ -1,0 +1,1834 @@
+{
+  "version": 1,
+  "generatedAt": "deterministic-sync",
+  "total": 46,
+  "readyIds": [
+    "behind-kinetic-title",
+    "brand-watermark-bg",
+    "hand-burst-commands",
+    "bar-compare",
+    "growth-curve",
+    "metric-tag-cloud",
+    "numbered-dual-track",
+    "quota-drain-meter",
+    "ring-metric",
+    "stat-counter",
+    "policy-callout-card",
+    "quote-evidence",
+    "rule-code-terminal",
+    "vox-evidence-desk",
+    "brand-perks-showcase",
+    "cinema-strip-opener",
+    "cylinder-gallery-carousel",
+    "depth-scatter-cards",
+    "glass-icon-stage",
+    "hero-hook-stage",
+    "isometric-grid-scroll",
+    "marquee-card-wall",
+    "master-checklist-board",
+    "orbit-preview-showcase",
+    "power-vault-opener",
+    "ui-limit-break",
+    "ui-metric-surge",
+    "ui-spotlight-callout",
+    "ui-toggle-morph",
+    "window-cam-showcase",
+    "bilingual-glossary-list",
+    "element-float-pair",
+    "floating-badge-orbit",
+    "side-vertical-rail",
+    "signal-rows",
+    "step-checklist",
+    "versus-split",
+    "blur-word-reveal",
+    "chapter-bar",
+    "corner-chapter-slate",
+    "hud-headline",
+    "monitor-timecode-bar",
+    "punch-pill",
+    "card-wall-whip-transition",
+    "kinetic-launch-transition",
+    "wipe-flash-transition"
+  ],
+  "draftIds": [],
+  "effects": [
+    {
+      "id": "behind-kinetic-title",
+      "name": "背后环绕大字",
+      "category": "behind",
+      "layer": "behind",
+      "status": "ready",
+      "summary": "左右分列环绕人物头肩的巨型动态大字，绝不遮挡人脸中心，适合开场、转折与高光总结。",
+      "triggers": [
+        "开场钩子",
+        "核心转折",
+        "总结升华",
+        "情绪重音"
+      ],
+      "tags": [
+        "背后层",
+        "大字",
+        "Ep26招牌",
+        "高光转折"
+      ],
+      "defaultDurationSec": 4.2,
+      "minDurationSec": 2,
+      "maxDurationSec": 8,
+      "defaultSfx": "impact",
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "notes": "与主口播配合时需为该时段配置 RVM 透明人像前景层；左右字自动错落避开居中人脸。",
+      "controlKeys": [
+        "leftWord",
+        "rightWord",
+        "subLabel",
+        "accentLeft",
+        "accentRight",
+        "fontSize",
+        "shake"
+      ],
+      "hasPoster": true
+    },
+    {
+      "id": "brand-watermark-bg",
+      "name": "动态品牌暗纹底板",
+      "category": "behind",
+      "layer": "behind",
+      "status": "ready",
+      "summary": "Ep26 同款奇偶行反向错速滚动的品牌暗纹底板，叠加轻微环境聚光与 64px 细网格。",
+      "triggers": [
+        "无口播纯动效底",
+        "RVM人物全屏底板",
+        "品牌视觉基调"
+      ],
+      "tags": [
+        "底板",
+        "品牌暗纹",
+        "Ep26招牌",
+        "无缝滚动"
+      ],
+      "defaultDurationSec": 8,
+      "minDurationSec": 2,
+      "maxDurationSec": 60,
+      "defaultSfx": "none",
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "brandText",
+        "tagText",
+        "speed",
+        "watermarkOpacity",
+        "showGrid"
+      ],
+      "hasPoster": false
+    },
+    {
+      "id": "hand-burst-commands",
+      "name": "摊手命令 3D 爆散（背后穿插）",
+      "category": "behind",
+      "layer": "behind",
+      "status": "ready",
+      "summary": "配合真人摊手动作，从中心掌心向四周及人物背后抛射散落高危命令卡片，伴随冲击波与斜向红叉警示。",
+      "triggers": [
+        "双手摊开强调别用某命令",
+        "多条高危配置集中散落",
+        "动作卡点震撼爆发"
+      ],
+      "tags": [
+        "背后层",
+        "动作卡点",
+        "命令散落",
+        "冲击波"
+      ],
+      "defaultDurationSec": 5.6,
+      "minDurationSec": 2.4,
+      "maxDurationSec": 12,
+      "defaultSfx": "impact",
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "burstAtSec",
+        "items",
+        "accent",
+        "secondaryAccent"
+      ],
+      "hasPoster": true
+    },
+    {
+      "id": "bar-compare",
+      "name": "前后对比柱状图",
+      "category": "data",
+      "layer": "front",
+      "status": "ready",
+      "summary": "灰柱（旧状态）对比高亮柱（新状态）+ 顶部涨幅贴纸，适合前后翻倍、耗时骤降或成本对比。",
+      "triggers": [
+        "前后变化",
+        "涨幅翻倍",
+        "降本增效",
+        "新旧指标对比"
+      ],
+      "tags": [
+        "柱状图",
+        "涨幅贴纸",
+        "前后对比"
+      ],
+      "defaultDurationSec": 4.8,
+      "minDurationSec": 2.4,
+      "maxDurationSec": 10,
+      "defaultSfx": "pop-cluster",
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "kicker",
+        "title",
+        "aLabel",
+        "aValue",
+        "bLabel",
+        "bValue",
+        "unit",
+        "sticker",
+        "position",
+        "accent"
+      ],
+      "hasPoster": false
+    },
+    {
+      "id": "growth-curve",
+      "name": "增长趋势曲线",
+      "category": "data",
+      "layer": "front",
+      "status": "ready",
+      "summary": "SVG 平滑增长折线与渐变面积从左向右绘制，末端节点高亮，适合复利增长与趋势走势。",
+      "triggers": [
+        "增长趋势",
+        "复利积累",
+        "曲线上涨",
+        "多阶段数值走势"
+      ],
+      "tags": [
+        "趋势图",
+        "曲线描画",
+        "复利"
+      ],
+      "defaultDurationSec": 5.2,
+      "minDurationSec": 2.5,
+      "maxDurationSec": 12,
+      "defaultSfx": "rise",
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "kicker",
+        "title",
+        "points",
+        "unit",
+        "caption",
+        "position",
+        "accent"
+      ],
+      "hasPoster": true
+    },
+    {
+      "id": "metric-tag-cloud",
+      "name": "巨字指标环绕标签云",
+      "category": "data",
+      "layer": "front",
+      "status": "ready",
+      "summary": "中央超大滚数指标配清晰说明副标，四周由确定性随机椭圆轨道排布的发光胶囊标签云分批浮现，用于展示风格总数、能力集合与样本规模。",
+      "triggers": [
+        "上百种风格/模型数量冲击",
+        "能力集合规模展示",
+        "分类图鉴总览",
+        "大基数与子标签同时呈现"
+      ],
+      "tags": [
+        "巨字数字",
+        "标签云",
+        "发光胶囊",
+        "数据冲击",
+        "图鉴汇总"
+      ],
+      "defaultDurationSec": 4.8,
+      "minDurationSec": 2.2,
+      "maxDurationSec": 10,
+      "defaultSfx": "sparkle",
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "targetNumber",
+        "unit",
+        "subtitle",
+        "tags",
+        "seed",
+        "position",
+        "accent"
+      ],
+      "hasPoster": true
+    },
+    {
+      "id": "numbered-dual-track",
+      "name": "编号工作台双路径进度对比",
+      "category": "data",
+      "layer": "front",
+      "status": "ready",
+      "summary": "顶部带栏目索引与卡片编号的黑板容器，内嵌顶部核心输入胶囊、上方正弦起伏慢路径与下方分段高能直达快路径，直观对比效率差距。",
+      "triggers": [
+        "传统摸索与工具加速对比",
+        "沉淀周期缩短对比",
+        "效率提升前后反差",
+        "方法论路径对比"
+      ],
+      "tags": [
+        "编号黑板",
+        "双路径对比",
+        "曲线vs直线",
+        "效率对比",
+        "工作台"
+      ],
+      "defaultDurationSec": 5.2,
+      "minDurationSec": 2.5,
+      "maxDurationSec": 12,
+      "defaultSfx": "whoosh-soft",
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "kicker",
+        "cardNo",
+        "badgeText",
+        "slowLabel",
+        "slowTicks",
+        "fastLabel",
+        "position",
+        "accent"
+      ],
+      "hasPoster": true
+    },
+    {
+      "id": "quota-drain-meter",
+      "name": "4× 额度漏水极速燃耗仪",
+      "category": "data",
+      "layer": "front",
+      "status": "ready",
+      "summary": "带脉冲倍率警报徽章的实时额度燃耗对比仪，直观展现 1× 稳健消耗与 4× 断崖式见底的反差。",
+      "triggers": [
+        "额度按4倍扣除",
+        "十几分钟见底",
+        "算力或额度漏水警告",
+        "速率对比警示"
+      ],
+      "tags": [
+        "燃耗仪",
+        "进度条对比",
+        "警报倍率",
+        "数据可视化"
+      ],
+      "defaultDurationSec": 5.5,
+      "minDurationSec": 2.4,
+      "maxDurationSec": 12,
+      "defaultSfx": "glitch",
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "kicker",
+        "title",
+        "normalLabel",
+        "normalTime",
+        "burnLabel",
+        "burnTime",
+        "multiplier",
+        "position",
+        "accent"
+      ],
+      "hasPoster": true
+    },
+    {
+      "id": "ring-metric",
+      "name": "占比圆环指标",
+      "category": "data",
+      "layer": "front",
+      "status": "ready",
+      "summary": "SVG 弧形进度圆环平滑绘制 + 中心数字计数 + 口径标注，适合百分比、完成度与占比拆解。",
+      "triggers": [
+        "百分比占比",
+        "达成率",
+        "转化率",
+        "省时比例"
+      ],
+      "tags": [
+        "图表",
+        "圆环",
+        "百分比"
+      ],
+      "defaultDurationSec": 4.2,
+      "minDurationSec": 2,
+      "maxDurationSec": 9,
+      "defaultSfx": "chime",
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "kicker",
+        "value",
+        "max",
+        "unit",
+        "label",
+        "note",
+        "position",
+        "accent"
+      ],
+      "hasPoster": false
+    },
+    {
+      "id": "stat-counter",
+      "name": "巨号滚动数字实证",
+      "category": "data",
+      "layer": "front",
+      "status": "ready",
+      "summary": "大号等宽滚动数字 + 前后缀单位 + 等宽来源出处行，适合里程碑成绩、金额与提速倍率实证。",
+      "triggers": [
+        "关键数字",
+        "提速倍率",
+        "粉丝/收入里程碑",
+        "金额对比"
+      ],
+      "tags": [
+        "数据实证",
+        "滚动计数",
+        "来源行"
+      ],
+      "defaultDurationSec": 4.4,
+      "minDurationSec": 2,
+      "maxDurationSec": 10,
+      "defaultSfx": "ding",
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "kicker",
+        "value",
+        "decimals",
+        "prefix",
+        "suffix",
+        "label",
+        "source",
+        "position",
+        "accent"
+      ],
+      "hasPoster": true
+    },
+    {
+      "id": "policy-callout-card",
+      "name": "官方条款高亮补充卡",
+      "category": "quote",
+      "layer": "front",
+      "status": "ready",
+      "summary": "用于在口播未逐字念出时补充展示官方条款原文，支持内联代码高亮、关键词强调与底部范围标签。",
+      "triggers": [
+        "字幕未提及的官方原话",
+        "计费与封号条款补充说明",
+        "适用范围与路径明细"
+      ],
+      "tags": [
+        "官方原文",
+        "条款补充",
+        "代码标签",
+        "高亮卡"
+      ],
+      "defaultDurationSec": 8,
+      "minDurationSec": 2.4,
+      "maxDurationSec": 18,
+      "defaultSfx": "shutter",
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "kicker",
+        "badgeText",
+        "body",
+        "tags",
+        "position",
+        "accent"
+      ],
+      "hasPoster": true
+    },
+    {
+      "id": "quote-evidence",
+      "name": "毛玻璃金句引用卡",
+      "category": "quote",
+      "layer": "front",
+      "status": "ready",
+      "summary": "多行引用金句逐行揭示 + 等宽出处署名行，适合引用官方原文、行业报告或个人强观点。",
+      "triggers": [
+        "引用官方原文",
+        "嘉宾原话",
+        "报告结论引用",
+        "结尾核心金句"
+      ],
+      "tags": [
+        "引用",
+        "毛玻璃",
+        "出处署名"
+      ],
+      "defaultDurationSec": 4.6,
+      "minDurationSec": 2,
+      "maxDurationSec": 10,
+      "defaultSfx": "whoosh-soft",
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "quote",
+        "author",
+        "position",
+        "accent"
+      ],
+      "hasPoster": false
+    },
+    {
+      "id": "rule-code-terminal",
+      "name": "暗色代码规则终端打字卡",
+      "category": "quote",
+      "layer": "front",
+      "status": "ready",
+      "summary": "macOS 暗色代码终端窗口 + 逐行打字机输出 + 带行号与高亮注释，适合展示全局规则代码与一键自查提示词。",
+      "triggers": [
+        "写进全局规则",
+        "提示词模板展示",
+        "配置代码复制保存",
+        "终端指令说明"
+      ],
+      "tags": [
+        "终端代码",
+        "打字机",
+        "全局规则",
+        "提示词卡片"
+      ],
+      "defaultDurationSec": 8,
+      "minDurationSec": 2.8,
+      "maxDurationSec": 18,
+      "defaultSfx": "type",
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "filename",
+        "badgeText",
+        "codeLines",
+        "footerStatus",
+        "position",
+        "accent"
+      ],
+      "hasPoster": true
+    },
+    {
+      "id": "vox-evidence-desk",
+      "name": "Vox 调查桌面剪报高亮台",
+      "category": "quote",
+      "layer": "front",
+      "status": "ready",
+      "summary": "严格还原 Vox 调查新闻语法：泛黄撕边剪报、橄榄荧光笔 multiply 扫读、手绘不闭合红圈、45° 灰度网点冲印证据卡、黑底打字标签与红线连证，相机平滑推进而元素 12fps 一拍二步进。",
+      "triggers": [
+        "引述新闻原文",
+        "证据链对比",
+        "划重点原话",
+        "调查报告数字实锤",
+        "历史档案时间线"
+      ],
+      "tags": [
+        "Vox调查桌面",
+        "荧光笔扫读",
+        "红圈红线",
+        "灰度网点照",
+        "一拍二"
+      ],
+      "defaultDurationSec": 5.5,
+      "minDurationSec": 2.4,
+      "maxDurationSec": 12,
+      "defaultSfx": "shutter",
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "tagLabel",
+        "headline",
+        "beforeText",
+        "highlightPhrase",
+        "afterText",
+        "circledMetric",
+        "metricCaption",
+        "source",
+        "photoSrc",
+        "photoCaption"
+      ],
+      "hasPoster": true
+    },
+    {
+      "id": "brand-perks-showcase",
+      "name": "全家桶三大品牌矢量破框舞台",
+      "category": "showcase",
+      "layer": "front",
+      "status": "ready",
+      "summary": "为 Google One 全家桶配齐 Google Drive、YouTube Premium 与 Google Home 精美矢量品牌图标，随口播破框弹出并亮出 $40 合计价签",
+      "triggers": [
+        "全家桶",
+        "YouTube会员",
+        "Google Home",
+        "5TB云盘",
+        "brand perks"
+      ],
+      "tags": [
+        "yiwen-dark",
+        "brand-icons",
+        "bundle",
+        "showcase"
+      ],
+      "defaultDurationSec": 12.9,
+      "minDurationSec": 5,
+      "maxDurationSec": 20,
+      "defaultSfx": "pop-cluster",
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "requiredMedia": [],
+      "notes": "配合 pip-br 避让右下圆框，在 264-277s 逐个点亮 5TB 云盘 / YouTube / Google Home 矢量图标。",
+      "controlKeys": [
+        "headerTitle",
+        "perk1AtSec",
+        "perk2AtSec",
+        "perk3AtSec",
+        "totalAtSec",
+        "totalLabel",
+        "accent"
+      ],
+      "hasPoster": true
+    },
+    {
+      "id": "cinema-strip-opener",
+      "name": "第二库电影胶片三轨展开开头",
+      "category": "showcase",
+      "layer": "front",
+      "status": "ready",
+      "summary": "宽银幕电影胶片轨道结构：先亮每月稳值10刀，再跟随口播依次展开激活封面、视频、配乐三条水平创作轨",
+      "triggers": [
+        "全能创作间",
+        "第二库开头",
+        "三合一工作流",
+        "cinema strip"
+      ],
+      "tags": [
+        "yiwen-dark",
+        "opener",
+        "part2",
+        "creative-suite"
+      ],
+      "defaultDurationSec": 18.8,
+      "minDurationSec": 8,
+      "maxDurationSec": 25,
+      "defaultSfx": "whoosh",
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "requiredMedia": [],
+      "notes": "与第一库竖卡彻底区隔，专用于第二库全能创作间 126.0-144.8s。",
+      "controlKeys": [
+        "partTitle",
+        "monthlyValue",
+        "track1AtSec",
+        "track2AtSec",
+        "track3AtSec",
+        "unifyAtSec",
+        "accent"
+      ],
+      "hasPoster": true
+    },
+    {
+      "id": "cylinder-gallery-carousel",
+      "name": "3D 弧形环幕画廊转盘",
+      "category": "showcase",
+      "layer": "front",
+      "status": "ready",
+      "summary": "1 至 2 层圆柱弧面 3D 环幕画廊转盘，卡片沿曲面柱面极坐标旋转滑入刹停并带边缘景深渐隐，支持内置视觉样本与自定义图片列表。",
+      "triggers": [
+        "大量视觉风格图鉴轮播展示",
+        "环形画廊空间陈列",
+        "片头快速切换风格样本",
+        "多图对比环幕展台"
+      ],
+      "tags": [
+        "3D环幕",
+        "弧形转盘",
+        "画廊展台",
+        "柱面投影",
+        "片头高能"
+      ],
+      "defaultDurationSec": 4.5,
+      "minDurationSec": 2,
+      "maxDurationSec": 12,
+      "defaultSfx": "whoosh-soft",
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "rows",
+        "cardCount",
+        "speed",
+        "motionTrails",
+        "cardTitles",
+        "cardImages",
+        "overlayKicker",
+        "overlayTitle",
+        "overlaySubtitle",
+        "accent"
+      ],
+      "hasPoster": true
+    },
+    {
+      "id": "depth-scatter-cards",
+      "name": "多景深随机散落卡片阵",
+      "category": "showcase",
+      "layer": "front",
+      "status": "ready",
+      "summary": "由确定性种子生成近中远三层非规则散落卡片阵，远景微虚缩暗、近景锐利突出，带分层视差高速横向冲刺刹停与快门残影甩出，默认灰白 UI 骨架白模质感。",
+      "triggers": [
+        "运动白模与动作骨架展示",
+        "零散灵感到结构聚集",
+        "多组件散落景深演示",
+        "分镜卡片与界面群组快闪"
+      ],
+      "tags": [
+        "景深散落",
+        "UI白模",
+        "视差残影",
+        "非规则阵",
+        "片头高能"
+      ],
+      "defaultDurationSec": 4.5,
+      "minDurationSec": 2,
+      "maxDurationSec": 12,
+      "defaultSfx": "whoosh-soft",
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "cardStyle",
+        "cardCount",
+        "seed",
+        "parallaxIntensity",
+        "motionTrails",
+        "cardTitles",
+        "cardImages",
+        "overlayKicker",
+        "overlayTitle",
+        "overlaySubtitle",
+        "accent"
+      ],
+      "hasPoster": true
+    },
+    {
+      "id": "glass-icon-stage",
+      "name": "3D 玻璃双图标破框跃出",
+      "category": "showcase",
+      "layer": "front",
+      "status": "ready",
+      "summary": "Ep26 DualIconStageC 同款：透视桌面托台 + 两枚 3D 磨砂玻璃图标跃出 + 模拟光标依次点击扩散涟漪。",
+      "triggers": [
+        "软件双入口对比",
+        "安装/汉化快捷方式强调",
+        "应用图标特写"
+      ],
+      "tags": [
+        "Ep26招牌",
+        "3D玻璃图标",
+        "光标点击"
+      ],
+      "defaultDurationSec": 6,
+      "minDurationSec": 3,
+      "maxDurationSec": 12,
+      "defaultSfx": "sparkle",
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "leftBadge",
+        "leftGlyph",
+        "leftTitle",
+        "leftSub",
+        "rightBadge",
+        "rightGlyph",
+        "rightTitle",
+        "rightSub",
+        "position"
+      ],
+      "hasPoster": true
+    },
+    {
+      "id": "hero-hook-stage",
+      "name": "高张力开场钩子舞台",
+      "category": "showcase",
+      "layer": "front",
+      "status": "ready",
+      "summary": "顶部 RVM 背后巨字 + 底部安全区四卡闪现 + 4.8s 亮红光刃划叉警告重锤，彻底消除第3秒遮蔽感",
+      "triggers": [
+        "开场钩子",
+        "价格反差",
+        "划叉痛点",
+        "hero hook"
+      ],
+      "tags": [
+        "yiwen-dark",
+        "rvm-depth",
+        "opener",
+        "hook"
+      ],
+      "defaultDurationSec": 7.5,
+      "minDurationSec": 4,
+      "maxDurationSec": 12,
+      "defaultSfx": "impact",
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "requiredMedia": [],
+      "notes": "配合 RVM 人像使用 behind + front 双层，top/bottom 垂直间距 >300px 完全零遮蔽。",
+      "controlKeys": [
+        "renderPass",
+        "topLeftWord",
+        "topRightWord",
+        "subKicker",
+        "strikeAtSec",
+        "strikeLeftText",
+        "warningRightText",
+        "accent"
+      ],
+      "hasPoster": true
+    },
+    {
+      "id": "isometric-grid-scroll",
+      "name": "斜向 3D 俯视网格滚动",
+      "category": "showcase",
+      "layer": "front",
+      "status": "ready",
+      "summary": "固定大斜角 3D 俯视平面内的多行高对比 UI 动效展示矩阵，卡片沿倾斜网格轴线高速冲刺滑入并交错巡航，适合高频动效模块、界面合集与转场技能展示。",
+      "triggers": [
+        "斜向 3D 透视界面合集",
+        "动效能力模块墙展示",
+        "运镜与动态图形集锦",
+        "片头高能斜角滑屏开场"
+      ],
+      "tags": [
+        "3D俯视",
+        "斜向网格",
+        "UI合集",
+        "交叉滑动",
+        "片头高能"
+      ],
+      "defaultDurationSec": 4.5,
+      "minDurationSec": 2,
+      "maxDurationSec": 12,
+      "defaultSfx": "whoosh-soft",
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "tiltPreset",
+        "rows",
+        "speed",
+        "alternateDir",
+        "motionTrails",
+        "cardTitles",
+        "cardImages",
+        "rowVideoSrcs",
+        "wallVideoSrc",
+        "compactOverlay",
+        "overlayKicker",
+        "overlayTitle",
+        "overlaySubtitle",
+        "accent"
+      ],
+      "hasPoster": true
+    },
+    {
+      "id": "marquee-card-wall",
+      "name": "多行交错卡片滚动墙",
+      "category": "showcase",
+      "layer": "front",
+      "status": "ready",
+      "summary": "片头高冲击视觉矩阵：支持 4 行横向交错滚动墙与固定斜向 3D 透视网格滚动两种模式，内建矢量作品卡面、加速冲刺与残影层次，可叠加分节标题。",
+      "triggers": [
+        "片头快速建立作品集信任",
+        "多套风格/案例集中陈列",
+        "视觉能力矩阵冲击开场",
+        "动效与界面示例连续滚动展示"
+      ],
+      "tags": [
+        "卡片滚动墙",
+        "片头高能",
+        "交错跑马灯",
+        "透视网格",
+        "运动残影"
+      ],
+      "defaultDurationSec": 4.5,
+      "minDurationSec": 2,
+      "maxDurationSec": 12,
+      "defaultSfx": "whoosh-soft",
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "layoutMode",
+        "rows",
+        "speed",
+        "alternateDir",
+        "motionTrails",
+        "cardTitles",
+        "cardImages",
+        "overlayKicker",
+        "overlayTitle",
+        "overlaySubtitle",
+        "accent"
+      ],
+      "hasPoster": true
+    },
+    {
+      "id": "master-checklist-board",
+      "name": "7项核心权益总清单速查板",
+      "category": "showcase",
+      "layer": "front",
+      "status": "ready",
+      "summary": "三列高对比编辑室风速查看板，依次点亮 7 项核心权益与对应价值，并自动避让右下角画中画",
+      "triggers": [
+        "权益清单",
+        "完整清单",
+        "checklist",
+        "总览列表"
+      ],
+      "tags": [
+        "yiwen-dark",
+        "checklist",
+        "overview",
+        "cta"
+      ],
+      "defaultDurationSec": 5.2,
+      "minDurationSec": 2.8,
+      "maxDurationSec": 12,
+      "defaultSfx": "pop-cluster",
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "requiredMedia": [],
+      "notes": "适合置于 31-36s 承接三大宝藏库总览并提示完整版放片尾。",
+      "controlKeys": [
+        "headerTitle",
+        "headerBadge",
+        "footerText",
+        "accent"
+      ],
+      "hasPoster": true
+    },
+    {
+      "id": "orbit-preview-showcase",
+      "name": "3D 环绕人物剧透轨道",
+      "category": "showcase",
+      "layer": "front",
+      "status": "ready",
+      "summary": "复刻爆款开场前 20 秒环绕人物公转卡片与星尘粒子聚散飞出特写，支持 behind/front 双层渲染配合 RVM 人像纵深穿插",
+      "triggers": [
+        "环绕剧透",
+        "开场预告",
+        "环绕卡片",
+        "orbit preview",
+        "木子开场"
+      ],
+      "tags": [
+        "yiwen-dark",
+        "3d-orbit",
+        "rvm-depth",
+        "spotlight",
+        "teaser"
+      ],
+      "defaultDurationSec": 8,
+      "minDurationSec": 3,
+      "maxDurationSec": 25,
+      "defaultSfx": "sparkle",
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "requiredMedia": [],
+      "notes": "在同一时段同时挂载 renderPass=behind 与 renderPass=front 两个实例（均配相同卡片列表），即可实现 RVM 真人前景穿插于后圈与前圈卡片之间的真 3D 环绕纵深。",
+      "controlKeys": [
+        "renderPass",
+        "cardImages",
+        "cardLabels",
+        "cardPrices",
+        "spotlightCues",
+        "orbitSpeed",
+        "radiusX",
+        "radiusY",
+        "cardWidth",
+        "particleDensity",
+        "accent"
+      ],
+      "hasPoster": false
+    },
+    {
+      "id": "power-vault-opener",
+      "name": "第三库黑金算力仪表盘开头",
+      "category": "showcase",
+      "layer": "front",
+      "status": "ready",
+      "summary": "半圆算力能量仪表指针急速拉满并锁定 $50+ 刀估值，同时三枚算力芯片胶囊亮出并爆光放大第一枚 Colab A100 显卡",
+      "triggers": [
+        "第三库开头",
+        "算力仪表盘",
+        "Colab A100",
+        "power vault"
+      ],
+      "tags": [
+        "yiwen-dark",
+        "opener",
+        "part3",
+        "gauge"
+      ],
+      "defaultDurationSec": 13,
+      "minDurationSec": 6,
+      "maxDurationSec": 20,
+      "defaultSfx": "rise",
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "requiredMedia": [],
+      "notes": "与前两库彻底区隔，专用于第三库压轴算力与大礼包 186.8-199.8s。",
+      "controlKeys": [
+        "partTitle",
+        "targetDollars",
+        "chip1AtSec",
+        "accent"
+      ],
+      "hasPoster": true
+    },
+    {
+      "id": "ui-limit-break",
+      "name": "界面滑块爆框超限",
+      "category": "showcase",
+      "layer": "front",
+      "status": "ready",
+      "summary": "复刻对标开场爆款节奏：推镜聚焦滑块/等级条 → 光标拉满蓄力发红微震 → 电光冲破边框冲出屏幕 + 突破上限标语卡 + 斜向扫光。",
+      "triggers": [
+        "推理等级拉满",
+        "性能突破上限",
+        "插件能力解锁",
+        "体验直接上台阶"
+      ],
+      "tags": [
+        "开场钩子",
+        "爆框超限",
+        "界面高潮"
+      ],
+      "defaultDurationSec": 7,
+      "minDurationSec": 3,
+      "maxDurationSec": 12,
+      "defaultSfx": "impact",
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "topPill",
+        "mediaSrc",
+        "mediaKind",
+        "kicker",
+        "headline",
+        "sliderLabel",
+        "focusX",
+        "focusY",
+        "zoomEnd",
+        "uiColor",
+        "energyColor",
+        "showCursor",
+        "showSweepExit"
+      ],
+      "hasPoster": true
+    },
+    {
+      "id": "ui-metric-surge",
+      "name": "界面数值超频暴涨",
+      "category": "showcase",
+      "layer": "front",
+      "status": "ready",
+      "summary": "推镜锁定界面关键数据面板 → 发光边框锁定 → 数值从旧值超频暴涨到新值并伴随能量条冲顶与倍率贴纸砸入。",
+      "triggers": [
+        "提速倍率对比",
+        "节省额度或耗时",
+        "吞吐量暴涨",
+        "性能指标翻倍"
+      ],
+      "tags": [
+        "数值暴涨",
+        "提速省额度",
+        "界面高潮"
+      ],
+      "defaultDurationSec": 5,
+      "minDurationSec": 2.2,
+      "maxDurationSec": 10,
+      "defaultSfx": "rise",
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "topPill",
+        "mediaSrc",
+        "mediaKind",
+        "kicker",
+        "metricLabel",
+        "startValue",
+        "endValue",
+        "decimals",
+        "prefix",
+        "suffix",
+        "deltaBadge",
+        "focusX",
+        "focusY",
+        "zoomEnd",
+        "uiColor",
+        "energyColor",
+        "showSweepExit"
+      ],
+      "hasPoster": true
+    },
+    {
+      "id": "ui-spotlight-callout",
+      "name": "界面局部圈注聚焦",
+      "category": "showcase",
+      "layer": "front",
+      "status": "ready",
+      "summary": "用于录屏主画面之上的脉冲高亮框 + 引导线 + 标注文案，精准圈出按钮、输入框或关键数值区域。",
+      "triggers": [
+        "圈出界面按钮",
+        "录屏局部标注",
+        "操作入口提示",
+        "账单重点核对"
+      ],
+      "tags": [
+        "录屏标注",
+        "取景框",
+        "引导线"
+      ],
+      "defaultDurationSec": 3.8,
+      "minDurationSec": 1.4,
+      "maxDurationSec": 10,
+      "defaultSfx": "pop",
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "tag",
+        "label",
+        "boxWidth",
+        "boxHeight",
+        "labelSide",
+        "accent"
+      ],
+      "hasPoster": false
+    },
+    {
+      "id": "ui-toggle-morph",
+      "name": "界面开关能量蜕变",
+      "category": "showcase",
+      "layer": "front",
+      "status": "ready",
+      "summary": "展示开关开启前的原界面 → 推镜光标点击开关 → 能量波斜扫全屏蜕变为升级后界面（支持前后两张截图或内置对比演示）+ 收益标语卡。",
+      "triggers": [
+        "安装前后对比",
+        "一键开启美化",
+        "开启插件开关",
+        "工作流效率升级"
+      ],
+      "tags": [
+        "前后对比",
+        "开关蜕变",
+        "界面高潮"
+      ],
+      "defaultDurationSec": 5.5,
+      "minDurationSec": 2.4,
+      "maxDurationSec": 11,
+      "defaultSfx": "sparkle",
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "topPill",
+        "mediaSrc",
+        "afterMediaSrc",
+        "mediaKind",
+        "toggleLabel",
+        "kicker",
+        "headline",
+        "focusX",
+        "focusY",
+        "zoomEnd",
+        "uiColor",
+        "energyColor",
+        "showCursor",
+        "showSweepExit"
+      ],
+      "hasPoster": true
+    },
+    {
+      "id": "window-cam-showcase",
+      "name": "动态运镜素材展示窗",
+      "category": "showcase",
+      "layer": "front",
+      "status": "ready",
+      "summary": "Ep26 同款深色浏览器顶栏窗框 + 内部截图/录屏平滑推近与焦距平移 + 底部注解条。",
+      "triggers": [
+        "真实截图展示",
+        "网页界面推近",
+        "软件操作局部特写"
+      ],
+      "tags": [
+        "Ep26招牌",
+        "运镜窗",
+        "截图展示"
+      ],
+      "defaultDurationSec": 5.5,
+      "minDurationSec": 2.4,
+      "maxDurationSec": 15,
+      "defaultSfx": "shutter",
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "requiredMedia": [],
+      "controlKeys": [
+        "windowTitle",
+        "mediaSrc",
+        "mediaKind",
+        "zoomStart",
+        "zoomEnd",
+        "panX",
+        "panY",
+        "caption",
+        "position",
+        "accent"
+      ],
+      "hasPoster": true
+    },
+    {
+      "id": "bilingual-glossary-list",
+      "name": "发光双语术语对照表",
+      "category": "structure",
+      "layer": "front",
+      "status": "ready",
+      "summary": "左上角带统计数值徽章，中间对称双栏中英术语对照轴按节奏依次点亮，适合专业名词解释、视听技法词典与标准化表达教学。",
+      "triggers": [
+        "专业术语中英对照",
+        "标准概念名录列举",
+        "提示词标准词汇科普",
+        "行业黑话与英文原词"
+      ],
+      "tags": [
+        "双语对照",
+        "术语表",
+        "词典列表",
+        "霓虹发光",
+        "结构化"
+      ],
+      "defaultDurationSec": 5.5,
+      "minDurationSec": 2.5,
+      "maxDurationSec": 12,
+      "defaultSfx": "pop",
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "countBadge",
+        "countUnit",
+        "heading",
+        "rows",
+        "staggerSec",
+        "position",
+        "accent"
+      ],
+      "hasPoster": true
+    },
+    {
+      "id": "element-float-pair",
+      "name": "元素周期发光浮卡",
+      "category": "structure",
+      "layer": "front",
+      "status": "ready",
+      "summary": "Ep26 同款化学元素周期表发光小浮卡（序号 + 大符号 + 中文名 + 副标），双卡正交漂浮对比模型或能力特性。",
+      "triggers": [
+        "双模型/工具对比",
+        "核心特性卡片",
+        "元素符号隐喻"
+      ],
+      "tags": [
+        "Ep26招牌",
+        "元素周期卡",
+        "发光浮卡"
+      ],
+      "defaultDurationSec": 4.8,
+      "minDurationSec": 2.2,
+      "maxDurationSec": 10,
+      "defaultSfx": "sparkle",
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "aAtomic",
+        "aSymbol",
+        "aTitle",
+        "aSub",
+        "aColor",
+        "bAtomic",
+        "bSymbol",
+        "bTitle",
+        "bSub",
+        "bColor",
+        "position"
+      ],
+      "hasPoster": true
+    },
+    {
+      "id": "floating-badge-orbit",
+      "name": "四周环绕悬浮文件卡阵",
+      "category": "structure",
+      "layer": "front",
+      "status": "ready",
+      "summary": "在人像四周或左右两侧错落悬浮多张带彩色图标与状态标签的文件/能力胶囊，并可选顶部滚数汇总徽章，用于展示积累量或工具箱规模。",
+      "triggers": [
+        "收集了大量文件与脚本",
+        "工具箱或能力项汇总",
+        "人像居中口播四周加筹码",
+        "从几十份积累引出痛点"
+      ],
+      "tags": [
+        "悬浮文件卡",
+        "围绕人像",
+        "计数徽章",
+        "能力清单",
+        "片头钩子"
+      ],
+      "defaultDurationSec": 4.2,
+      "minDurationSec": 2,
+      "maxDurationSec": 10,
+      "defaultSfx": "pop",
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "arrangement",
+        "countPrefix",
+        "countTarget",
+        "countLabel",
+        "items",
+        "accent"
+      ],
+      "hasPoster": true
+    },
+    {
+      "id": "side-vertical-rail",
+      "name": "右侧竖向刻度进度尺",
+      "category": "structure",
+      "layer": "front",
+      "status": "ready",
+      "summary": "Ep26 同款轻量竖向步骤刻度尺，伴随讲解进度实时点亮当前节点并带动荧光进度条。",
+      "triggers": [
+        "多步骤讲解定位",
+        "配合录屏展示进度",
+        "教程大纲侧边条"
+      ],
+      "tags": [
+        "Ep26招牌",
+        "刻度尺",
+        "进度指示"
+      ],
+      "defaultDurationSec": 8,
+      "minDurationSec": 3,
+      "maxDurationSec": 30,
+      "defaultSfx": "click",
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "steps",
+        "autoAdvance",
+        "activeIndex",
+        "position",
+        "accent"
+      ],
+      "hasPoster": false
+    },
+    {
+      "id": "signal-rows",
+      "name": "信号要点行",
+      "category": "structure",
+      "layer": "front",
+      "status": "ready",
+      "summary": "无笨重边框的左发光细线信号条，按台词节奏逐条错峰滑入，取代千篇一律的圆角列表大框。",
+      "triggers": [
+        "并列要点",
+        "三点感悟",
+        "核心原因拆解",
+        "轻量列举"
+      ],
+      "tags": [
+        "HUD",
+        "逐条揭示",
+        "无框轻量化"
+      ],
+      "defaultDurationSec": 5.5,
+      "minDurationSec": 2.2,
+      "maxDurationSec": 14,
+      "defaultSfx": "pop-light",
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "kicker",
+        "rows",
+        "staggerSec",
+        "position",
+        "accent"
+      ],
+      "hasPoster": false
+    },
+    {
+      "id": "step-checklist",
+      "name": "流程步骤打勾",
+      "category": "structure",
+      "layer": "front",
+      "status": "ready",
+      "summary": "教程与 SOP 清单卡片，按时长节奏逐项点亮并完成打勾确认，适合实操演示和行动清单。",
+      "triggers": [
+        "实操步骤",
+        "核对清单",
+        "教程流程",
+        "行动指南"
+      ],
+      "tags": [
+        "步骤",
+        "打勾",
+        "教程"
+      ],
+      "defaultDurationSec": 5.5,
+      "minDurationSec": 2.4,
+      "maxDurationSec": 15,
+      "defaultSfx": "click",
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "title",
+        "items",
+        "stepSec",
+        "position",
+        "accent"
+      ],
+      "hasPoster": false
+    },
+    {
+      "id": "versus-split",
+      "name": "二选一 VS 对撞卡",
+      "category": "structure",
+      "layer": "front",
+      "status": "ready",
+      "summary": "A/B 两种方案左右对撞入场并高亮胜出侧，适合新旧工作流、两种方案或避坑取舍对比。",
+      "triggers": [
+        "二选一对比",
+        "新旧方案PK",
+        "优劣对比",
+        "避坑取舍"
+      ],
+      "tags": [
+        "对比",
+        "VS",
+        "左右布局"
+      ],
+      "defaultDurationSec": 5.5,
+      "minDurationSec": 2.5,
+      "maxDurationSec": 12,
+      "defaultSfx": "impact",
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "aKicker",
+        "aTitle",
+        "aDesc",
+        "bKicker",
+        "bTitle",
+        "bDesc",
+        "winner",
+        "position"
+      ],
+      "hasPoster": true
+    },
+    {
+      "id": "blur-word-reveal",
+      "name": "虚焦逐词浮现",
+      "category": "title",
+      "layer": "front",
+      "status": "ready",
+      "summary": "词块按节拍依次从高斯虚焦与微落位中收敛浮现，带轻量毛玻璃面板，适合情绪句与钩子设问。",
+      "triggers": [
+        "走心金句",
+        "设问开场",
+        "概念点题",
+        "短句强调"
+      ],
+      "tags": [
+        "文字进场",
+        "虚焦收敛",
+        "毛玻璃"
+      ],
+      "defaultDurationSec": 3.8,
+      "minDurationSec": 1.6,
+      "maxDurationSec": 7.5,
+      "defaultSfx": "whoosh-soft",
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "text",
+        "staggerSec",
+        "position",
+        "accent",
+        "showGlass"
+      ],
+      "hasPoster": false
+    },
+    {
+      "id": "chapter-bar",
+      "name": "顶部章节导航条",
+      "category": "title",
+      "layer": "front",
+      "status": "ready",
+      "summary": "贴顶常驻的段落导航条，按时间推进高亮当前章节并展示总进度，让长口播始终有清晰结构感。",
+      "triggers": [
+        "全程章节导航",
+        "多步骤教程分段",
+        "结构化长视频"
+      ],
+      "tags": [
+        "常驻层",
+        "章节导航",
+        "进度条"
+      ],
+      "defaultDurationSec": 30,
+      "minDurationSec": 5,
+      "maxDurationSec": 600,
+      "defaultSfx": "none",
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "chapters",
+        "showProgress",
+        "accent"
+      ],
+      "hasPoster": false
+    },
+    {
+      "id": "corner-chapter-slate",
+      "name": "四角取景框撞色章节卡",
+      "category": "title",
+      "layer": "front",
+      "status": "ready",
+      "summary": "高饱和撞色渐变大卡片配四角 L 型取景器角标、左上分节编号与清焦大字标题，用于明确大章节切换与开篇定调。",
+      "triggers": [
+        "进入第一/二/三部分",
+        "章节大转折定调",
+        "核心模块切换",
+        "专题分幕打板"
+      ],
+      "tags": [
+        "章节封面",
+        "撞色打板",
+        "取景角标",
+        "清焦标题",
+        "大卡片"
+      ],
+      "defaultDurationSec": 3.4,
+      "minDurationSec": 1.8,
+      "maxDurationSec": 8,
+      "defaultSfx": "shutter",
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "partMeta",
+        "indexNum",
+        "title",
+        "subtitle",
+        "cardTone",
+        "dimBackdrop",
+        "position"
+      ],
+      "hasPoster": true
+    },
+    {
+      "id": "hud-headline",
+      "name": "HUD 信息大标题",
+      "category": "title",
+      "layer": "front",
+      "status": "ready",
+      "summary": "无臃肿圆角大框的轻量 HUD 层次标题：英文 Kicker + 发光竖线/下划线 + 粗体中文主标（支持 *高亮*）。",
+      "triggers": [
+        "段落立题",
+        "方法论引入",
+        "核心观点抛出",
+        "科技拆解开篇"
+      ],
+      "tags": [
+        "HUD",
+        "立题",
+        "无框轻量化",
+        "前景字卡"
+      ],
+      "defaultDurationSec": 4.2,
+      "minDurationSec": 2,
+      "maxDurationSec": 9,
+      "defaultSfx": "whoosh-soft",
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "kicker",
+        "title",
+        "subtitle",
+        "position",
+        "accent",
+        "fontSize"
+      ],
+      "hasPoster": true
+    },
+    {
+      "id": "monitor-timecode-bar",
+      "name": "导演监视器时间码章节条",
+      "category": "title",
+      "layer": "front",
+      "status": "ready",
+      "summary": "贴顶暗黑监视器槽条，左侧展示主题标头，中部多章节分段实时高亮与游标推进，右侧带呼吸红点 REC 与 30fps SMPTE 时间码。",
+      "triggers": [
+        "全片常驻章节导航",
+        "多段目录进度提示",
+        "方法论分步讲解",
+        "长视频结构锚定"
+      ],
+      "tags": [
+        "监视器",
+        "时间码",
+        "章节条",
+        "深色工作台",
+        "REC呼吸灯"
+      ],
+      "defaultDurationSec": 12,
+      "minDurationSec": 3,
+      "maxDurationSec": 180,
+      "defaultSfx": "tick",
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "prefix",
+        "chapters",
+        "startOffsetSec",
+        "showRec",
+        "accent"
+      ],
+      "hasPoster": true
+    },
+    {
+      "id": "punch-pill",
+      "name": "观点药丸定格",
+      "category": "title",
+      "layer": "front",
+      "status": "ready",
+      "summary": "高对比结论胶囊随弹性落定弹出，适合反转总结、设问金句或关键提醒。",
+      "triggers": [
+        "短金句",
+        "反转结论",
+        "关键提醒",
+        "CTA收束"
+      ],
+      "tags": [
+        "金句",
+        "胶囊",
+        "轻量强调"
+      ],
+      "defaultDurationSec": 3.4,
+      "minDurationSec": 1.4,
+      "maxDurationSec": 7,
+      "defaultSfx": "pop",
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "kicker",
+        "text",
+        "position",
+        "accent"
+      ],
+      "hasPoster": false
+    },
+    {
+      "id": "card-wall-whip-transition",
+      "name": "卡片墙甩镜章节转场",
+      "category": "transition",
+      "layer": "transition",
+      "status": "ready",
+      "summary": "五段式空间转场：主画面拉远入 3D 倾斜卡片墙，高速甩镜锁定亮白网格靶卡，弹出左向右柔边刷色并展开四角取景框章节打板与脉冲光环，最后虚焦冲屏溶出。",
+      "triggers": [
+        "章节切换",
+        "进入下一部分",
+        "话题大转折",
+        "工作台切分幕打板",
+        "方法论模块转场"
+      ],
+      "tags": [
+        "转场",
+        "卡片墙",
+        "甩镜",
+        "章节打板",
+        "柔边擦除",
+        "冲屏溶出"
+      ],
+      "defaultDurationSec": 2.9,
+      "minDurationSec": 1.2,
+      "maxDurationSec": 5,
+      "defaultSfx": "whoosh",
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "mode",
+        "partMeta",
+        "indexNum",
+        "title",
+        "badgeText",
+        "cardTone",
+        "panDirection",
+        "cardImages",
+        "originImage",
+        "accent"
+      ],
+      "hasPoster": true
+    },
+    {
+      "id": "kinetic-launch-transition",
+      "name": "高能斜刃破幕开干转场",
+      "category": "transition",
+      "layer": "transition",
+      "status": "ready",
+      "summary": "宽银幕压黑聚能 + 双色斜刃切屏 + 倾斜巨字印章爆出并双幕撕裂展开，专为「直接开干」等高燃进正片节点设计。",
+      "triggers": [
+        "话不多说直接开干",
+        "开场导入切正片实操",
+        "高燃节奏加速转折"
+      ],
+      "tags": [
+        "转场",
+        "斜刃破幕",
+        "宽银幕",
+        "高燃开干"
+      ],
+      "defaultDurationSec": 1.8,
+      "minDurationSec": 0.9,
+      "maxDurationSec": 3.2,
+      "defaultSfx": "impact",
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "title",
+        "subTag",
+        "accent",
+        "secondaryAccent"
+      ],
+      "hasPoster": true
+    },
+    {
+      "id": "wipe-flash-transition",
+      "name": "镜头切场转场",
+      "category": "transition",
+      "layer": "transition",
+      "status": "ready",
+      "summary": "用于章节切换与话题转换之间的短促转场：极光横扫 / 暖白闪 / 百叶切片 3 式可选。",
+      "triggers": [
+        "章节切换",
+        "话题大转折",
+        "录屏切回口播"
+      ],
+      "tags": [
+        "转场",
+        "横扫",
+        "百叶",
+        "闪白"
+      ],
+      "defaultDurationSec": 0.9,
+      "minDurationSec": 0.5,
+      "maxDurationSec": 2,
+      "defaultSfx": "whoosh",
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "style",
+        "accent"
+      ],
+      "hasPoster": false
+    }
+  ]
+}

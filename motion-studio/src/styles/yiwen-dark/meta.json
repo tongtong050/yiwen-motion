@@ -1,0 +1,80 @@
+{
+  "id": "yiwen-dark",
+  "name": "一文同学科技暗纹风",
+  "tagline": "炭墨编辑室 · 双向滚动暗纹 · 无闪烁正交浮卡",
+  "status": "ready",
+  "summary": "Ep26 已验证预设：炭墨底板搭配薄荷青/琥珀金高对比点缀，适合 AI 工具教学、实测对比与硬核口播。",
+  "stylePrompt": "【一文同学科技暗纹风执行规范】1.底板与色调：保持炭墨深色底板(#101216)与薄荷青(#2DD4BF)主强调、琥珀金/红警作数据与警示对比；非全屏及画中画段须挂载 brand-watermark-bg 让双向滚动暗纹真实可见，切忌全程遮死底板。2.人物与画中画：开场及正片保持真人口播可见；所有圆形画中画(pip-br/bl)须结合实测人脸中心(faceCx/faceCy)设置头肩放大倍率 pipZoom(1.55–1.85)并开启 @一文同学 角标，避免远景缩入小圆框。3.运动与质感：浮卡统一采用 FloatingModule 纯正交 translate3d，禁止细边框逐帧 3D 旋转闪烁；口播肢体动作卡点配合 RVM 人物前景穿透。4.录屏与转场：录屏高潮动效必须锁定开关/界面变化的精确关键帧与坐标；存在关联主题往期作品时可作背景墙或散落卡片联动。5.模板原则：若既有模板不贴合内容或当前风格提示词，直接按本提示词新建 draft 模板，不强求硬套。",
+  "signature": [
+    "炭墨深色编辑室底板(#101216) + 双向错速滚动品牌暗纹",
+    "薄荷青(#2DD4BF)主强调 + 琥珀金/暖陶橙高对比点缀（严禁廉价紫蓝霓虹）",
+    "纯正交无闪烁磨砂浮卡(FloatingModule) + RVM 人物前景背后的环绕大字",
+    "头肩放大圆形画中画 + 底部暗半透双语胶囊字幕"
+  ],
+  "referenceWorks": [
+    "第 26–29 期「一文同学」已验证成片规范（references/ep26-tech-editorial-style.md）"
+  ],
+  "avoid": [
+    "严禁廉价赛博紫蓝渐变光晕",
+    "严禁细边框逐帧 3D rotate 导致锯齿闪烁",
+    "严禁全屏原片死死遮住品牌暗纹底板或把远景半身照直接缩进小圆画中画"
+  ],
+  "assetPrompt": "Dark charcoal tech editorial studio aesthetic (#101216), sleek matte dark graphite and brushed gunmetal surfaces accented with crisp mint teal (#2DD4BF) and warm amber gold (#F5B82E) key lighting, clean studio rim light, modern precision hardware & software atmosphere, crisp high contrast, zero cheap purple-magenta cyberpunk neon, zero on-screen text.",
+  "suitableTopics": ["AI 工具教程", "实测攻略", "开发工作流", "软硬件对比"],
+  "tags": ["科技暗纹", "Ep26招牌", "正交浮卡", "深色"],
+  "sfxTone": "利落机械感 (whoosh-soft / sparkle / shutter)",
+  "densityRange": "12–16 张/分钟",
+  "recommendedEffects": [
+    "behind-kinetic-title",
+    "hud-headline",
+    "element-float-pair",
+    "window-cam-showcase",
+    "glass-icon-stage",
+    "side-vertical-rail",
+    "stat-counter",
+    "signal-rows",
+    "chapter-bar"
+  ],
+  "recommendedMotions": [
+    "push-in-focus",
+    "stagger-cascade",
+    "number-roll",
+    "mask-reveal-wipe",
+    "parallax-orbit"
+  ],
+  "compatibleEffects": ["*"],
+  "showcaseEffects": ["behind-kinetic-title", "hud-headline", "stat-counter"],
+  "tokens": {
+    "id": "yiwen-dark",
+    "name": "一文同学科技暗纹风",
+    "description": "炭墨暗纹底板、薄荷青与琥珀金点缀",
+    "bg": "#101216",
+    "surface": "#171B22",
+    "surface2": "#202630",
+    "glassBg": "rgba(18, 22, 30, 0.90)",
+    "border": "rgba(255, 255, 255, 0.13)",
+    "borderStrong": "rgba(255, 255, 255, 0.26)",
+    "ink": "#F5F7FA",
+    "sub": "#949EAE",
+    "accent": "#2DD4BF",
+    "cyan": "#2DD4BF",
+    "sky": "#38BDF8",
+    "amber": "#F5B82E",
+    "coral": "#D97757",
+    "green": "#34D399",
+    "red": "#F87171",
+    "isDark": true,
+    "watermarkColor": "rgba(255, 255, 255, 0.056)",
+    "gridColor": "rgba(255, 255, 255, 0.022)",
+    "surfaceVariant": "glass",
+    "borderRadius": 22,
+    "motionFeel": "snappy",
+    "floatingEnabled": true,
+    "floatingAmpScale": 1,
+    "captionStyle": "capsule",
+    "pipBorderStyle": "glow-ring",
+    "defaultTransition": "sweep",
+    "backdropKind": "watermark",
+    "grainOpacity": 0
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "policy-callout-card",
+  "name": "官方条款高亮补充卡",
+  "category": "quote",
+  "layer": "front",
+  "status": "ready",
+  "summary": "用于在口播未逐字念出时补充展示官方条款原文，支持内联代码高亮、关键词强调与底部范围标签。",
+  "triggers": [
+    "字幕未提及的官方原话",
+    "计费与封号条款补充说明",
+    "适用范围与路径明细"
+  ],
+  "tags": [
+    "官方原文",
+    "条款补充",
+    "代码标签",
+    "高亮卡"
+  ],
+  "defaultDurationSec": 8,
+  "minDurationSec": 2.4,
+  "maxDurationSec": 18,
+  "defaultSfx": "shutter",
+  "supportedRatios": [
+    "16:9",
+    "9:16"
+  ]
+}

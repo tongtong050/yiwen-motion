@@ -1,0 +1,17 @@
+{
+  "id": "dolly-zoom",
+  "name": "希区考克变焦",
+  "enName": "Dolly Zoom / Vertigo",
+  "category": "camera",
+  "status": "ready",
+  "tagline": "前景稳住 · 背景急速压迫拉伸",
+  "summary": "摄影机物理后拉同时镜头变焦推进（或反向），前景主体占比不变而远景透视剧烈压缩畸变，瞬间制造窒息、惊愕与危机反转感。",
+  "applicableTo": ["mg", "broll"],
+  "motionPrompt": "【希区考克变焦执行规范】1.层级拆解：必须将画面拆为「远景空间/网格透视层」与「前景主体核心层」两套独立容器。2.反向缩放比例：在 1.2s–2.2s 内，远景层按 easeInOut 从 scale(1.0) 急速拉升至 scale(1.72) 并伴随轻微暗角收紧（0.25 -> 0.72）；前景主体层反向微缩至 scale(0.86) 以维持视觉占屏平衡，切勿同步放大前景导致压迫感失效。3.视觉避忌：远景透视线严禁使用极细 1px 闪烁描边，建议加 2px–3px 实线或渐变雾效，避免文字与主体发生像素抖动。",
+  "flowPrompt": "cinematic Hitchcock dolly zoom vertigo shot, camera physically dollies backward while zooming lens inward, subject remains centered in frame while background hallway and environment dramatically stretch and compress in perspective, tense dramatic atmosphere, high contrast rim lighting, 35mm to 85mm optical compression",
+  "recipe": "远景 scale 1.0→1.72 + 前景反向 1.0→0.86 · Smooth S-Curve · 2.5s–3.5s",
+  "triggers": ["惊愕反转", "危机预警", "算力失控", "封号风险", "顿悟瞬间"],
+  "tags": ["电影感", "压迫感", "双轨通用", "透视畸变"],
+  "defaultDurationSec": 3.2,
+  "supportedRatios": ["16:9", "9:16"]
+}

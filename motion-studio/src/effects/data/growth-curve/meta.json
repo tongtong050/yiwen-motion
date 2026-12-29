@@ -1,0 +1,15 @@
+{
+  "id": "growth-curve",
+  "name": "增长趋势曲线",
+  "category": "data",
+  "layer": "front",
+  "status": "ready",
+  "summary": "SVG 平滑增长折线与渐变面积从左向右绘制，末端节点高亮，适合复利增长与趋势走势。",
+  "triggers": ["增长趋势", "复利积累", "曲线上涨", "多阶段数值走势"],
+  "tags": ["趋势图", "曲线描画", "复利"],
+  "defaultDurationSec": 5.2,
+  "minDurationSec": 2.5,
+  "maxDurationSec": 12.0,
+  "defaultSfx": "rise",
+  "supportedRatios": ["16:9", "9:16"]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "whip-pan",
+  "name": "高速甩镜",
+  "enName": "Whip Pan",
+  "category": "camera",
+  "status": "ready",
+  "tagline": "极速加速度甩出 · 速度峰值无痕切场",
+  "summary": "画面以极高初/末速度横向或纵向甩过，在运动速度峰值帧顺势切换至新场景并快速阻尼刹停，常用于话题大转折与快节奏分幕。",
+  "applicableTo": ["mg", "broll", "transition"],
+  "motionPrompt": "【高速甩镜执行规范】1.速度曲线：前段采用 Expo-In 急加速甩出（占总转场时长的 45%），后段采用 Expo-Out 极速进入并阻尼刹停（占 55%），切勿使用匀速平移导致像幻灯片滑动。2.峰值遮掩：在速度峰值帧（45%–52%）配合方向性模糊条纹/高光划痕或 whoosh 音效完成场景 A/B 无缝接力。3.避忌：连续两镜之间慎用同方向反复甩镜以免头晕。",
+  "flowPrompt": "fast energetic whip pan camera transition to the right, strong natural directional motion blur at peak speed, crisp sudden stop locking onto the next scene, dynamic commercial cinematography",
+  "recipe": "Expo-In(48%) → 速度峰值切场 → Expo-Out 刹停 · 0.6s–1.6s",
+  "triggers": ["章节切换", "话题大转折", "节奏提速", "前后方案对比切换"],
+  "tags": ["高能转场", "强节奏", "双轨通用"],
+  "defaultDurationSec": 2.2,
+  "supportedRatios": ["16:9", "9:16"]
+}

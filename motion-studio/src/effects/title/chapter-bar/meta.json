@@ -1,0 +1,15 @@
+{
+  "id": "chapter-bar",
+  "name": "顶部章节导航条",
+  "category": "title",
+  "layer": "front",
+  "status": "ready",
+  "summary": "贴顶常驻的段落导航条，按时间推进高亮当前章节并展示总进度，让长口播始终有清晰结构感。",
+  "triggers": ["全程章节导航", "多步骤教程分段", "结构化长视频"],
+  "tags": ["常驻层", "章节导航", "进度条"],
+  "defaultDurationSec": 30.0,
+  "minDurationSec": 5.0,
+  "maxDurationSec": 600.0,
+  "defaultSfx": "none",
+  "supportedRatios": ["16:9", "9:16"]
+}

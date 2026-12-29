@@ -1,0 +1,668 @@
+{
+  "version": 1,
+  "generatedAt": "deterministic-sync",
+  "total": 17,
+  "readyIds": [
+    "card-handoff-relay",
+    "dolly-zoom",
+    "parallax-orbit",
+    "push-in-focus",
+    "speaker-zoom-pulse",
+    "split-frame-reframe",
+    "whip-pan",
+    "match-cut-zoom",
+    "rack-focus",
+    "shape-morph",
+    "anticipation-overshoot",
+    "easing-curves",
+    "squash-stretch",
+    "stagger-cascade",
+    "kinetic-typography",
+    "mask-reveal-wipe",
+    "number-roll"
+  ],
+  "draftIds": [],
+  "motions": [
+    {
+      "id": "card-handoff-relay",
+      "name": "卡片同向接力",
+      "enName": "Card Handoff Relay",
+      "category": "camera",
+      "status": "ready",
+      "tagline": "卡片交叠甩切/推镜/移焦承接，告别 PPT 硬切",
+      "summary": "当相邻动效卡片首尾相接时，自动建立 0.35s–0.45s 交叠接力窗：前卡带着动态速度或散景退场的同时，后卡从同向势能或景深中丝滑承接落定，并抑制普通淡入淡出冲突。",
+      "applicableTo": [
+        "mg",
+        "transition"
+      ],
+      "motionPrompt": "【卡片同向接力执行规范】1.交叠检测：相邻内容卡间隔在 [-0.1s, 0.35s] 内且时长 >=1.1s 时自动建立交叠接力窗（bridgeNext 默认开启）。2.方向配对：支持 whip-left/right（同向甩镜+动态模糊）、match-cut（前卡放大穿出+后卡缩入接住）、rack-focus（失焦与对焦叠化），且相邻两对自动轮换不重复。3.避忌：须配合 EffectTransitionProvider 关闭组件内置干淡出。",
+      "recipe": "overlap 0.38s · whip / match-cut / rack-focus · auto-pair · 3.0s",
+      "triggers": [
+        "连续多张卡片衔接",
+        "消除 PPT 翻页停顿感",
+        "节奏加速推演",
+        "信息密集段落承接"
+      ],
+      "tags": [
+        "卡片转场",
+        "接力交叠",
+        "去PPT感"
+      ],
+      "defaultDurationSec": 3,
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "relayMode",
+        "overlapSec",
+        "cardATitle",
+        "cardBTitle"
+      ],
+      "hasPoster": false
+    },
+    {
+      "id": "dolly-zoom",
+      "name": "希区考克变焦",
+      "enName": "Dolly Zoom / Vertigo",
+      "category": "camera",
+      "status": "ready",
+      "tagline": "前景稳住 · 背景急速压迫拉伸",
+      "summary": "摄影机物理后拉同时镜头变焦推进（或反向），前景主体占比不变而远景透视剧烈压缩畸变，瞬间制造窒息、惊愕与危机反转感。",
+      "applicableTo": [
+        "mg",
+        "broll"
+      ],
+      "motionPrompt": "【希区考克变焦执行规范】1.层级拆解：必须将画面拆为「远景空间/网格透视层」与「前景主体核心层」两套独立容器。2.反向缩放比例：在 1.2s–2.2s 内，远景层按 easeInOut 从 scale(1.0) 急速拉升至 scale(1.72) 并伴随轻微暗角收紧（0.25 -> 0.72）；前景主体层反向微缩至 scale(0.86) 以维持视觉占屏平衡，切勿同步放大前景导致压迫感失效。3.视觉避忌：远景透视线严禁使用极细 1px 闪烁描边，建议加 2px–3px 实线或渐变雾效，避免文字与主体发生像素抖动。",
+      "flowPrompt": "cinematic Hitchcock dolly zoom vertigo shot, camera physically dollies backward while zooming lens inward, subject remains centered in frame while background hallway and environment dramatically stretch and compress in perspective, tense dramatic atmosphere, high contrast rim lighting, 35mm to 85mm optical compression",
+      "recipe": "远景 scale 1.0→1.72 + 前景反向 1.0→0.86 · Smooth S-Curve · 2.5s–3.5s",
+      "triggers": [
+        "惊愕反转",
+        "危机预警",
+        "算力失控",
+        "封号风险",
+        "顿悟瞬间"
+      ],
+      "tags": [
+        "电影感",
+        "压迫感",
+        "双轨通用",
+        "透视畸变"
+      ],
+      "defaultDurationSec": 3.2,
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "headline",
+        "subline",
+        "strength",
+        "direction"
+      ],
+      "hasPoster": false
+    },
+    {
+      "id": "parallax-orbit",
+      "name": "多景深视差环绕",
+      "enName": "Parallax & 2.5D Orbit",
+      "category": "camera",
+      "status": "ready",
+      "tagline": "前中后三层错速位移 · 正交防闪烁纵深",
+      "summary": "将画面拆分为远景底纹、中景主卡片与前景悬浮徽章三层，以不同视差速率进行正交平移与轻微缩放，无需复杂 3D 旋转即可呈现高级空间纵深。",
+      "applicableTo": [
+        "mg",
+        "broll"
+      ],
+      "motionPrompt": "【多景深视差环绕执行规范】1.分层速率：远景层按 0.35× 速率移动、中景主体卡按 1.0×、前景角标/芯片按 1.65× 速率移动，形成清晰前中后景差。2.防闪烁铁律（Ep26 验证）：薄边框卡片严禁使用逐帧变化的小角度 rotateX/rotateY 透视旋转（会导致锯齿闪边），统一用纯正交 translate3d(x, y, 0) + 轻微 scale 表达空间漂移。3.避忌：幅度克制，避免干扰正文字幕阅读。",
+      "flowPrompt": "smooth 2.5D parallax camera orbit around layered floating studio elements, distinct foreground midground and background depth separation, silky motorized slider movement, soft studio rim light",
+      "recipe": "远景 0.35× · 中景 1.0× · 前景 1.65× 纯正交错位 · 3.6s",
+      "triggers": [
+        "功能矩阵展示",
+        "产品特性巡礼",
+        "空间层级拆解",
+        "工具生态总览"
+      ],
+      "tags": [
+        "2.5D纵深",
+        "无闪烁",
+        "双轨通用"
+      ],
+      "defaultDurationSec": 3.6,
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "centerTitle",
+        "depthSpread",
+        "orbitSpeed"
+      ],
+      "hasPoster": false
+    },
+    {
+      "id": "push-in-focus",
+      "name": "推进聚焦",
+      "enName": "Push-In / Ken Burns",
+      "category": "camera",
+      "status": "ready",
+      "tagline": "稳态缓推 · 焦点坐标锁定特写",
+      "summary": "镜头以低加速度持续向界面关键区域或人物眼神平稳推进，配合四角暗角微收与取景锚点，自然引导观众视线聚焦核心证据。",
+      "applicableTo": [
+        "mg",
+        "broll"
+      ],
+      "motionPrompt": "【推进聚焦执行规范】1.运动曲线：采用慢起稳收或线性+轻缓收（zoom 1.00 -> 1.18~1.35，配合 transformOrigin 锁定焦点百分比坐标 focusX/focusY），全程禁止突兀急停或抖动。2.焦点保护：推进过程中须同步在焦点区域边缘亮起简洁取景框或高光脉冲（1–2 个周期），确保观众知道“镜头在看哪里”。3.避忌：静帧截图推进时长不超过 4.5s，避免沦为无聊 PPT。",
+      "flowPrompt": "smooth slow push-in dolly shot toward the focal subject, subtle shallow depth of field, clean cinematic lighting, locked focus point, steady gimbal movement, no camera shake",
+      "recipe": "zoom 1.0→1.28 · transformOrigin(focusX,focusY) · Smooth · 3.5s",
+      "triggers": [
+        "展示界面证据",
+        "条文细节聚焦",
+        "情绪沉浸递进",
+        "静帧截图活化"
+      ],
+      "tags": [
+        "稳重",
+        "取景聚焦",
+        "双轨通用"
+      ],
+      "defaultDurationSec": 3.5,
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "targetLabel",
+        "zoomEnd",
+        "focusX",
+        "focusY"
+      ],
+      "hasPoster": false
+    },
+    {
+      "id": "speaker-zoom-pulse",
+      "name": "重点脉冲缩放",
+      "enName": "Speaker Zoom Pulse",
+      "category": "camera",
+      "status": "ready",
+      "tagline": "重点句推近放大再平滑缩回",
+      "summary": "讲到核心结论、反转或金句时，以人脸坐标为锚点平滑推近至 1.18×–1.30× 特写强调，短暂停留后自然缩回原景别，兼顾视觉冲击与整段口播连贯性。",
+      "applicableTo": [
+        "mg",
+        "broll"
+      ],
+      "motionPrompt": "【重点脉冲缩放执行规范】1.锚点锁定：围绕人脸坐标 (faceCx, faceCy) 进行放大缩放，并做边界钳制严防裁头或露黑边。2.曲线配比：以 cameraPulsePeak（默认 0.42）为高潮，前半程 ExpoOut 快速推近至 1.18–1.28×，高潮区短暂停留约 0.25–0.35s 配合金句高光，后半程 SmoothInOut 平滑缩回 1.00×。3.同步约束：RVM 透明前景与底层视频必须同步套用同倍率变换，避免重影。",
+      "flowPrompt": "smooth dynamic push-in zoom pulse toward the speaker face and pull back gently to original medium framing, clean studio lighting, steady gimbal motion, no shake",
+      "recipe": "zoom 1.0→1.24→1.0 · ExpoOut+Smooth · peak 42% · 3.2s",
+      "triggers": [
+        "口播核心金句",
+        "观点反转强调",
+        "消除长全屏呆板感",
+        "人物情绪重音"
+      ],
+      "tags": [
+        "人物景别",
+        "放大缩回",
+        "脉冲强调"
+      ],
+      "defaultDurationSec": 3.2,
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "emphasisText",
+        "peakScale",
+        "pulsePeak"
+      ],
+      "hasPoster": false
+    },
+    {
+      "id": "split-frame-reframe",
+      "name": "分屏景别切镜",
+      "enName": "Split-Frame Reframe",
+      "category": "camera",
+      "status": "ready",
+      "tagline": "全屏中景 ↔ 40%人物分屏 ↔ 近景特写",
+      "summary": "打破人物只能在“全屏”和“角落小圆球”之间二选一的局限，支持平滑推拉、弹性快切或瞬间硬切景别，将人物稳妥收至左/右 40% 分屏窗为大块动效与录屏让出主舞台，再切回近景特写收束金句。",
+      "applicableTo": [
+        "mg",
+        "transition"
+      ],
+      "motionPrompt": "【分屏景别切镜执行规范】1.三态调度：fullscreen(1.00× 中景) ↔ split-left / split-right(40% 人物窗，横屏宽约 40%，竖屏高约 40%) ↔ closeup(1.18–1.28× 近景特写)。2.过渡曲线：smooth(0.40s 贝塞尔连续移动缩放)、punch(0.24s backOut 弹性快切) 或 cut(0s 瞬间硬切景别)。3.锚点防裁头：分屏与特写切换时严格绑定 (faceCx, faceCy) 锚点并保持主视频源时间连续不断档。",
+      "recipe": "fullscreen(1.0×) ↔ split-40%(1.18×) ↔ closeup(1.22×) · 3.6s",
+      "triggers": [
+        "左右双翼对比讲解",
+        "保留大人物同框看录屏",
+        "打破角落小圆球单调感",
+        "重点句景别切换"
+      ],
+      "tags": [
+        "分屏",
+        "景别切换",
+        "构图让位"
+      ],
+      "defaultDurationSec": 3.6,
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "side",
+        "cutStyle",
+        "closeupScale"
+      ],
+      "hasPoster": false
+    },
+    {
+      "id": "whip-pan",
+      "name": "高速甩镜",
+      "enName": "Whip Pan",
+      "category": "camera",
+      "status": "ready",
+      "tagline": "极速加速度甩出 · 速度峰值无痕切场",
+      "summary": "画面以极高初/末速度横向或纵向甩过，在运动速度峰值帧顺势切换至新场景并快速阻尼刹停，常用于话题大转折与快节奏分幕。",
+      "applicableTo": [
+        "mg",
+        "broll",
+        "transition"
+      ],
+      "motionPrompt": "【高速甩镜执行规范】1.速度曲线：前段采用 Expo-In 急加速甩出（占总转场时长的 45%），后段采用 Expo-Out 极速进入并阻尼刹停（占 55%），切勿使用匀速平移导致像幻灯片滑动。2.峰值遮掩：在速度峰值帧（45%–52%）配合方向性模糊条纹/高光划痕或 whoosh 音效完成场景 A/B 无缝接力。3.避忌：连续两镜之间慎用同方向反复甩镜以免头晕。",
+      "flowPrompt": "fast energetic whip pan camera transition to the right, strong natural directional motion blur at peak speed, crisp sudden stop locking onto the next scene, dynamic commercial cinematography",
+      "recipe": "Expo-In(48%) → 速度峰值切场 → Expo-Out 刹停 · 0.6s–1.6s",
+      "triggers": [
+        "章节切换",
+        "话题大转折",
+        "节奏提速",
+        "前后方案对比切换"
+      ],
+      "tags": [
+        "高能转场",
+        "强节奏",
+        "双轨通用"
+      ],
+      "defaultDurationSec": 2.2,
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "sceneATitle",
+        "sceneBTitle",
+        "axis",
+        "blurIntensity"
+      ],
+      "hasPoster": false
+    },
+    {
+      "id": "match-cut-zoom",
+      "name": "匹配剪辑穿梭",
+      "enName": "Match Cut / Seamless Zoom",
+      "category": "morph",
+      "status": "ready",
+      "tagline": "几何锚点同位放大 · 无缝穿过画面",
+      "summary": "利用前后两个场景中心相同的几何框架（取景窗、卡片框或屏幕框），将场景 A 急剧放大至充满全屏并精准对齐场景 B 的初始轮廓，实现一镜到底般的穿梭转场。",
+      "applicableTo": [
+        "mg",
+        "broll",
+        "transition"
+      ],
+      "motionPrompt": "【匹配剪辑穿梭执行规范】1.同位锚点：转场前 50% 将场景 A 中心视窗从 scale(1.0) 按 Expo-In 急剧放大至 scale(3.4)，同时在 46%–54% 处完成与场景 B 轮廓的透明度无缝交叠。2.接力减速：场景 B 从 scale(0.32) 或 scale(1.6) 顺承同一速度矢量按 Expo-Out 落定至 scale(1.0)，保持连续速度感。3.避忌：前后场景共享中心矩形/圆形几何锚点，否则会像普通淡入淡出。",
+      "flowPrompt": "seamless match cut zoom transition pushing smoothly through a centered geometric screen frame into a brand new scene with identical centered framing, continuous forward momentum, hyper-clean commercial edit",
+      "recipe": "同心锚点 scale(1→3.4) 交叠接力 → scale(0.42→1.0) · 2.4s",
+      "triggers": [
+        "进入实操演示",
+        "从概念穿入界面",
+        "一镜到底章节转场",
+        "工作流连贯推进"
+      ],
+      "tags": [
+        "一镜到底",
+        "几何对齐",
+        "双轨通用"
+      ],
+      "defaultDurationSec": 2.4,
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "portalLabel",
+        "nextLabel",
+        "zoomDepth"
+      ],
+      "hasPoster": false
+    },
+    {
+      "id": "rack-focus",
+      "name": "焦移虚实切换",
+      "enName": "Rack Focus",
+      "category": "morph",
+      "status": "ready",
+      "tagline": "前虚后实 ⇄ 前实后虚 · 电影级景深换焦",
+      "summary": "模仿电影大光圈镜头呼吸感：当视线需要从人物/表象转移到背景证据或另一张卡片时，前景平滑虚化退让（blur + 微缩），后景瞬间清晰锐利浮出。",
+      "applicableTo": [
+        "mg",
+        "broll"
+      ],
+      "motionPrompt": "【焦移虚实切换执行规范】1.对称景深曲线：焦点切换周期（0.45s–0.75s）内，失焦层 `filter: blur(0px -> 10px)`、opacity 降至 `0.42`、scale 微缩 `0.94`；合焦层反向从 `blur(10px -> 0px)`、opacity 升至 `1.0`、scale 升至 `1.04`。2.层级保护：清晰的一方 `zIndex` 必须高于虚化方，避免模糊边缘遮住锐利文字。3.避忌：全片只用于焦点转移瞬间，切勿让主体长期处于模糊态。",
+      "flowPrompt": "cinematic rack focus shot shifting shallow depth of field cleanly from foreground object to background screen/subject, creamy bokeh blur transition, anamorphic lens aesthetic, smooth pull focus",
+      "recipe": "前景 blur(0→10px) + 背景 blur(10→0px) · Smooth S-Curve · 3.0s",
+      "triggers": [
+        "表象切入本质",
+        "前后证据交替",
+        "弹出补充说明",
+        "主副视角切换"
+      ],
+      "tags": [
+        "大光圈景深",
+        "电影换焦",
+        "双轨通用"
+      ],
+      "defaultDurationSec": 3,
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "frontTitle",
+        "backTitle",
+        "maxBlurPx"
+      ],
+      "hasPoster": false
+    },
+    {
+      "id": "shape-morph",
+      "name": "形状变形",
+      "enName": "Shape Morphing",
+      "category": "morph",
+      "status": "ready",
+      "tagline": "等点数轮廓插值 · 形态流畅蜕变",
+      "summary": "同一视觉容器或图标在圆形、圆角方框、菱形、星芒等多形态之间通过等点数 SVG 轮廓插值平滑过渡，用于表达“工具升级蜕变”、“同一本质的多种形态”。",
+      "applicableTo": [
+        "mg"
+      ],
+      "motionPrompt": "【形状变形执行规范】1.等点数采样铁律：所有参与变形的 SVG 图形必须采样为完全一致的顶点数量（如 32 或 48 个按相同角度方向排列的坐标点），通过 `interpolateShapePoints` 逐点过渡，严禁直接替换不同路径点数导致撕裂闪烁。2.过渡缓动：形态切换期用 `Back-Out` 或 `Smooth S-Curve`，每段形态停留至少 0.4s 让观众看清轮廓。3.避忌：避免过于复杂的多孔镂空图形强行跨拓扑变形。",
+      "recipe": "32点等长轮廓插值 · 圆形⇄圆角框⇄菱形⇄星芒 · Back-Out · 3.4s",
+      "triggers": [
+        "产品能力蜕变",
+        "同一核心多种形态",
+        "状态升级切换",
+        "发布会极简图形"
+      ],
+      "tags": [
+        "SVG形变",
+        "发布会质感",
+        "纯MG"
+      ],
+      "defaultDurationSec": 3.4,
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "strokeWidth",
+        "fillMode"
+      ],
+      "hasPoster": false
+    },
+    {
+      "id": "anticipation-overshoot",
+      "name": "蓄力与过冲",
+      "enName": "Anticipation & Overshoot",
+      "category": "physics",
+      "status": "ready",
+      "tagline": "先退一步蓄势 · 冲过终点再轻弹回位",
+      "summary": "高张力 UI 与分栏对比的黄金运动语法：元素先向运动反方向微退 12%–15% 蓄力，随后爆发推进冲过目标点 108%–112%，最后阻尼回正定格。",
+      "applicableTo": [
+        "mg"
+      ],
+      "motionPrompt": "【蓄力与过冲执行规范】1.三段时间轴配比：前 24% 时长向反方向回退（pullBack = 0.12~0.16）；中 34% 时长爆发跃迁至 1 + overshoot（1.08~1.15）；后 42% 时长通过衰减余弦稳定回正到 1.0。2.多组件联动：蓄力阶段可配合轻微缩放（0.95 -> 1.04 -> 1.0）与落位瞬间的边框闪光，强化爆发感。3.避忌：过冲幅度不超过 15%，避免遮挡邻近安全区。",
+      "recipe": "反向蓄力(-14%) → 爆发过冲(+10%) → 阻尼回正 · 2.6s",
+      "triggers": [
+        "功能上线发布",
+        "二选一PK出场",
+        "强结论抛出",
+        "重磅按钮高亮"
+      ],
+      "tags": [
+        "高张力",
+        "三段式",
+        "纯MG"
+      ],
+      "defaultDurationSec": 2.6,
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "anticipate",
+        "launch",
+        "settle",
+        "cardTitle",
+        "pullBack",
+        "overshoot"
+      ],
+      "hasPoster": false
+    },
+    {
+      "id": "easing-curves",
+      "name": "经典缓动曲线图谱",
+      "enName": "Easing Curves (Expo / Spring / Anticipate)",
+      "category": "physics",
+      "status": "ready",
+      "tagline": "拒绝死板线性 · 四大黄金曲线定质感",
+      "summary": "运动质感的灵魂不在快慢而在加速度变化。通过实时对比 Linear、Expo-Out、Back-Spring 与 Smooth-InOut 四条贝塞尔曲线，严格规定动效入场/转场的加速与落位阻尼。",
+      "applicableTo": [
+        "mg"
+      ],
+      "motionPrompt": "【经典缓动曲线执行规范】1.严禁裸用 Linear（除非是匀速滚动背景或机械扫描线）：所有卡片/弹窗入场优先选用 Expo-Out `cubic-bezier(0.16, 1, 0.3, 1)`（极速启动、丝滑落位）；高潮强调点选 Back-Out `cubic-bezier(0.34, 1.56, 0.64, 1)` 轻微过冲；双位置镜头切换选用 `Easing.inOut(Easing.sin)`。2.时长配比：入场 0.32s–0.45s、退场 0.24s–0.32s（退场永远比入场略快）。3.避忌：禁止同一界面混用冲突的手感。",
+      "recipe": "Expo-Out (0.16,1,0.3,1) · Back-Out (0.34,1.56,0.64,1) · 入0.36s/出0.28s",
+      "triggers": [
+        "建立高级运动质感",
+        "杂志风克制入场",
+        "产品发布丝滑过渡",
+        "组件物理阻尼规范"
+      ],
+      "tags": [
+        "运动基石",
+        "贝塞尔",
+        "纯MG"
+      ],
+      "defaultDurationSec": 3.4,
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "highlightCurve",
+        "durationRatio"
+      ],
+      "hasPoster": false
+    },
+    {
+      "id": "squash-stretch",
+      "name": "挤压与伸缩",
+      "enName": "Squash & Stretch",
+      "category": "physics",
+      "status": "ready",
+      "tagline": "体积守恒弹跳 · 撞击触地高弹质感",
+      "summary": "迪士尼十二动画法则之首：物体高速下落时沿运动方向拉伸，触底瞬间横向压扁并保持面积体积守恒（scaleX * scaleY = 1），再伴随衰减弹性回正。",
+      "applicableTo": [
+        "mg"
+      ],
+      "motionPrompt": "【挤压与伸缩执行规范】1.体积守恒铁律：在任意帧必须满足 `scaleX * scaleY ≈ 1`（如触底压扁 `scaleY: 0.72` 时 `scaleX: 1.39`），禁止单轴强行压扁造成比例失真。2.支点设定：触地弹跳时必须把 `transformOrigin` 设为 `'center bottom'`，确保底部紧贴基准线不会穿模或悬空。3.适用边界：适合潮牌/强观点图标/药丸标签砸落；严禁用于大段正文文字或严肃财经表格。",
+      "recipe": "scaleX * scaleY = 1 · transformOrigin: bottom · 阻尼衰减 cos · 2.4s",
+      "triggers": [
+        "图标砸落入场",
+        "潮牌弹窗弹跳",
+        "关键结论重击",
+        "实体手感强调"
+      ],
+      "tags": [
+        "迪士尼法则",
+        "弹性物理",
+        "纯MG"
+      ],
+      "defaultDurationSec": 2.4,
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "badgeText",
+        "intensity",
+        "impactSec"
+      ],
+      "hasPoster": false
+    },
+    {
+      "id": "stagger-cascade",
+      "name": "错峰级联波浪",
+      "enName": "Stagger Cascade",
+      "category": "physics",
+      "status": "ready",
+      "tagline": "黄金 60–120ms 错峰 · 拒绝齐刷刷出现",
+      "summary": "当画面包含 3–8 个列表行、步骤节点或网格卡片时，严禁所有元素同一帧齐刷刷出现，而按黄金时差依次波浪涌现，形成如钢琴琴键般的秩序流动感。",
+      "applicableTo": [
+        "mg"
+      ],
+      "motionPrompt": "【错峰级联波浪执行规范】1.黄金时差：列表中相邻元素入场延迟设为 `staggerSec = 0.06s ~ 0.11s`（约 2–3 帧），单元素自身动画时长 0.35s–0.45s（使用 Expo-Out），确保波浪感连贯而不拖沓。2.位移方向：每个元素自带一致的微位移（如 translateY 24px -> 0 + opacity 0 -> 1）。3.避忌：元素超过 8 个时应缩短单步间隔至 0.04s，防止总入场耗时过长抢占阅读时间。",
+      "recipe": "stagger 75ms/项 · itemDur 0.38s · Expo-Out · translateY(26→0)",
+      "triggers": [
+        "多要点列举",
+        "工具清单展示",
+        "术语对照表",
+        "多卡片矩阵出场"
+      ],
+      "tags": [
+        "秩序感",
+        "列表必备",
+        "纯MG"
+      ],
+      "defaultDurationSec": 3,
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "staggerMs",
+        "layout",
+        "itemCount"
+      ],
+      "hasPoster": false
+    },
+    {
+      "id": "kinetic-typography",
+      "name": "动能排版",
+      "enName": "Kinetic Typography",
+      "category": "typography",
+      "status": "ready",
+      "tagline": "短词重音卡点 · 缩放撞击与底色反转",
+      "summary": "以词语为舞美主角，按口播重音节拍依次触发大字缩放砸落、横向轨道滑移与高对比反白高亮，适合开场钩子、金句暴击与观点反转。",
+      "applicableTo": [
+        "mg"
+      ],
+      "motionPrompt": "【动能排版执行规范】1.短词切片：严禁整段长句同时撞击，必须按语义重音切为 2–4 个短词组（每组 ≤ 6 个汉字），逐词按口播秒点踩点出现。2.动态反差：核心关键词通过「大字号对比 + 实色底块反白 + Snap-Out 瞬间缩放」制造记忆点，其余连接词克制缩小。3.安全区保护：整体字群必须居中或居上，严格避开底部字幕安全区（16:9 留 155px，9:16 留 280px）。4.严禁交给 Flow AI 生字。",
+      "recipe": "2–4 词卡点切片 · Snap-Out 缩放砸落 · 关键词反白块 · 2.8s",
+      "triggers": [
+        "黄金前7秒钩子",
+        "强观点暴击",
+        "金句强调",
+        "口播反转点"
+      ],
+      "tags": [
+        "高冲击",
+        "口播卡点",
+        "纯MG"
+      ],
+      "defaultDurationSec": 2.8,
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "word1",
+        "word2",
+        "word3",
+        "pace"
+      ],
+      "hasPoster": false
+    },
+    {
+      "id": "mask-reveal-wipe",
+      "name": "遮罩切片揭示",
+      "enName": "Mask Reveal / Track Matte",
+      "category": "typography",
+      "status": "ready",
+      "tagline": "隐藏裁切线滑出 · 极净编辑级利落感",
+      "summary": "文字或视觉模块仿佛从空气中的一条隐形轴线后面滑出（overflow: hidden + 反向位移或 clipPath 展开），没有任何多余弹跳或糊边，是高级科技与杂志风格的首选字卡进场法。",
+      "applicableTo": [
+        "mg"
+      ],
+      "motionPrompt": "【遮罩切片揭示执行规范】1.真实裁切：使用外层 `overflow: hidden` 或 `clipPath: inset(...)` 配合内层元素逆向滑入（如内层 translateY 110% -> 0%），必要时在中轴放置一条 2px 发光参考线先行扫开。2.曲线选择：使用 Expo-Out (0.16, 1, 0.3, 1) 实现零拖泥带水的利落落位。3.避忌：严禁对同一组文字同时叠加 blur 与过冲弹跳，以免破坏干净的切片几何感。",
+      "recipe": "overflow:hidden + translate 105%→0 · 中轴线先行 · Expo-Out · 2.6s",
+      "triggers": [
+        "章节标题引入",
+        "极简观点出场",
+        "引用原文揭示",
+        "杂志/科技感字卡"
+      ],
+      "tags": [
+        "高级克制",
+        "切片裁切",
+        "纯MG"
+      ],
+      "defaultDurationSec": 2.6,
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "headline",
+        "kicker",
+        "direction"
+      ],
+      "hasPoster": false
+    },
+    {
+      "id": "number-roll",
+      "name": "数字跳动与滚动计数",
+      "enName": "Number Roll / Odometer",
+      "category": "typography",
+      "status": "ready",
+      "tagline": "等宽不抖动 · 急刹计数或机械滚轮落定",
+      "summary": "展示收入、观看量、耗时倍率或额度变化时，强制使用等宽字体（tabular-nums）防止数字跳变时横向左右抖动；支持「急刹计数」和「机械滚轮槽」双模式并在落定瞬间点亮光晕。",
+      "applicableTo": [
+        "mg"
+      ],
+      "motionPrompt": "【数字跳动执行规范】1.等宽铁律：数字容器必须设置 `fontVariantNumeric: 'tabular-nums'` + `FONT_MONO` 或等宽数字字体，严禁位数变化导致整行左右晃动。2.缓动曲线：前半程高速冲高、最后 25% 显著减速对准精准小数位（严禁篡改小数或四舍五入失真）。3.落定反馈：数值达到目标值的瞬间，触发一次轻盈缩放脉冲（1.0 -> 1.06 -> 1.0）与强调色徽章亮起。4.严禁用于 Flow AI 视频生字。",
+      "recipe": "tabular-nums · Expo-Out 急刹定格 · 落定 1.06× 脉冲 · 2.8s",
+      "triggers": [
+        "数据实证",
+        "提速倍率",
+        "收入/播放量里程碑",
+        "额度消耗对比"
+      ],
+      "tags": [
+        "数据硬核",
+        "等宽防抖",
+        "纯MG"
+      ],
+      "defaultDurationSec": 2.8,
+      "supportedRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "controlKeys": [
+        "label",
+        "targetValue",
+        "decimals",
+        "prefix",
+        "suffix",
+        "mode"
+      ],
+      "hasPoster": false
+    }
+  ]
+}

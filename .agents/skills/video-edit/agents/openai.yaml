@@ -1,0 +1,6 @@
+interface:
+  display_name: "Video Edit"
+  short_description: "Remotion talking-head video editing QA"
+  default_prompt: "Use $video-edit to edit a talking-head video with Remotion overlays and strict no-overlap checks."
+policy:
+  allow_implicit_invocation: true

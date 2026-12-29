@@ -1,0 +1,29 @@
+{
+  "id": "metric-tag-cloud",
+  "name": "巨字指标环绕标签云",
+  "category": "data",
+  "layer": "front",
+  "status": "ready",
+  "summary": "中央超大滚数指标配清晰说明副标，四周由确定性随机椭圆轨道排布的发光胶囊标签云分批浮现，用于展示风格总数、能力集合与样本规模。",
+  "triggers": [
+    "上百种风格/模型数量冲击",
+    "能力集合规模展示",
+    "分类图鉴总览",
+    "大基数与子标签同时呈现"
+  ],
+  "tags": [
+    "巨字数字",
+    "标签云",
+    "发光胶囊",
+    "数据冲击",
+    "图鉴汇总"
+  ],
+  "defaultDurationSec": 4.8,
+  "minDurationSec": 2.2,
+  "maxDurationSec": 10,
+  "defaultSfx": "sparkle",
+  "supportedRatios": [
+    "16:9",
+    "9:16"
+  ]
+}

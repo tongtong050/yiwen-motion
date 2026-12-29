@@ -1,0 +1,16 @@
+{
+  "id": "behind-kinetic-title",
+  "name": "背后环绕大字",
+  "category": "behind",
+  "layer": "behind",
+  "status": "ready",
+  "summary": "左右分列环绕人物头肩的巨型动态大字，绝不遮挡人脸中心，适合开场、转折与高光总结。",
+  "triggers": ["开场钩子", "核心转折", "总结升华", "情绪重音"],
+  "tags": ["背后层", "大字", "Ep26招牌", "高光转折"],
+  "defaultDurationSec": 4.2,
+  "minDurationSec": 2.0,
+  "maxDurationSec": 8.0,
+  "defaultSfx": "impact",
+  "supportedRatios": ["16:9", "9:16"],
+  "notes": "与主口播配合时需为该时段配置 RVM 透明人像前景层；左右字自动错落避开居中人脸。"
+}

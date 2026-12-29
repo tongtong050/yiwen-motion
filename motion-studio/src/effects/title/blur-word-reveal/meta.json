@@ -1,0 +1,15 @@
+{
+  "id": "blur-word-reveal",
+  "name": "虚焦逐词浮现",
+  "category": "title",
+  "layer": "front",
+  "status": "ready",
+  "summary": "词块按节拍依次从高斯虚焦与微落位中收敛浮现，带轻量毛玻璃面板，适合情绪句与钩子设问。",
+  "triggers": ["走心金句", "设问开场", "概念点题", "短句强调"],
+  "tags": ["文字进场", "虚焦收敛", "毛玻璃"],
+  "defaultDurationSec": 3.8,
+  "minDurationSec": 1.6,
+  "maxDurationSec": 7.5,
+  "defaultSfx": "whoosh-soft",
+  "supportedRatios": ["16:9", "9:16"]
+}

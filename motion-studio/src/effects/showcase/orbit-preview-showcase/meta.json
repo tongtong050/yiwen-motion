@@ -1,0 +1,32 @@
+{
+  "id": "orbit-preview-showcase",
+  "name": "3D 环绕人物剧透轨道",
+  "category": "showcase",
+  "layer": "front",
+  "status": "ready",
+  "summary": "复刻爆款开场前 20 秒环绕人物公转卡片与星尘粒子聚散飞出特写，支持 behind/front 双层渲染配合 RVM 人像纵深穿插",
+  "triggers": [
+    "环绕剧透",
+    "开场预告",
+    "环绕卡片",
+    "orbit preview",
+    "木子开场"
+  ],
+  "tags": [
+    "yiwen-dark",
+    "3d-orbit",
+    "rvm-depth",
+    "spotlight",
+    "teaser"
+  ],
+  "defaultDurationSec": 8,
+  "minDurationSec": 3,
+  "maxDurationSec": 25,
+  "defaultSfx": "sparkle",
+  "supportedRatios": [
+    "16:9",
+    "9:16"
+  ],
+  "requiredMedia": [],
+  "notes": "在同一时段同时挂载 renderPass=behind 与 renderPass=front 两个实例（均配相同卡片列表），即可实现 RVM 真人前景穿插于后圈与前圈卡片之间的真 3D 环绕纵深。"
+}

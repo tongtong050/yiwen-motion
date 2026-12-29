@@ -1,0 +1,15 @@
+{
+  "id": "quote-evidence",
+  "name": "毛玻璃金句引用卡",
+  "category": "quote",
+  "layer": "front",
+  "status": "ready",
+  "summary": "多行引用金句逐行揭示 + 等宽出处署名行，适合引用官方原文、行业报告或个人强观点。",
+  "triggers": ["引用官方原文", "嘉宾原话", "报告结论引用", "结尾核心金句"],
+  "tags": ["引用", "毛玻璃", "出处署名"],
+  "defaultDurationSec": 4.6,
+  "minDurationSec": 2.0,
+  "maxDurationSec": 10.0,
+  "defaultSfx": "whoosh-soft",
+  "supportedRatios": ["16:9", "9:16"]
+}

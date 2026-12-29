@@ -1,0 +1,15 @@
+{
+  "id": "bar-compare",
+  "name": "前后对比柱状图",
+  "category": "data",
+  "layer": "front",
+  "status": "ready",
+  "summary": "灰柱（旧状态）对比高亮柱（新状态）+ 顶部涨幅贴纸，适合前后翻倍、耗时骤降或成本对比。",
+  "triggers": ["前后变化", "涨幅翻倍", "降本增效", "新旧指标对比"],
+  "tags": ["柱状图", "涨幅贴纸", "前后对比"],
+  "defaultDurationSec": 4.8,
+  "minDurationSec": 2.4,
+  "maxDurationSec": 10.0,
+  "defaultSfx": "pop-cluster",
+  "supportedRatios": ["16:9", "9:16"]
+}

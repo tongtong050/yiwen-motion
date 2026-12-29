@@ -1,0 +1,32 @@
+{
+  "id": "speaker-zoom-pulse",
+  "name": "重点脉冲缩放",
+  "enName": "Speaker Zoom Pulse",
+  "category": "camera",
+  "status": "ready",
+  "tagline": "重点句推近放大再平滑缩回",
+  "summary": "讲到核心结论、反转或金句时，以人脸坐标为锚点平滑推近至 1.18×–1.30× 特写强调，短暂停留后自然缩回原景别，兼顾视觉冲击与整段口播连贯性。",
+  "applicableTo": [
+    "mg",
+    "broll"
+  ],
+  "motionPrompt": "【重点脉冲缩放执行规范】1.锚点锁定：围绕人脸坐标 (faceCx, faceCy) 进行放大缩放，并做边界钳制严防裁头或露黑边。2.曲线配比：以 cameraPulsePeak（默认 0.42）为高潮，前半程 ExpoOut 快速推近至 1.18–1.28×，高潮区短暂停留约 0.25–0.35s 配合金句高光，后半程 SmoothInOut 平滑缩回 1.00×。3.同步约束：RVM 透明前景与底层视频必须同步套用同倍率变换，避免重影。",
+  "flowPrompt": "smooth dynamic push-in zoom pulse toward the speaker face and pull back gently to original medium framing, clean studio lighting, steady gimbal motion, no shake",
+  "recipe": "zoom 1.0→1.24→1.0 · ExpoOut+Smooth · peak 42% · 3.2s",
+  "triggers": [
+    "口播核心金句",
+    "观点反转强调",
+    "消除长全屏呆板感",
+    "人物情绪重音"
+  ],
+  "tags": [
+    "人物景别",
+    "放大缩回",
+    "脉冲强调"
+  ],
+  "defaultDurationSec": 3.2,
+  "supportedRatios": [
+    "16:9",
+    "9:16"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "easing-curves",
+  "name": "经典缓动曲线图谱",
+  "enName": "Easing Curves (Expo / Spring / Anticipate)",
+  "category": "physics",
+  "status": "ready",
+  "tagline": "拒绝死板线性 · 四大黄金曲线定质感",
+  "summary": "运动质感的灵魂不在快慢而在加速度变化。通过实时对比 Linear、Expo-Out、Back-Spring 与 Smooth-InOut 四条贝塞尔曲线，严格规定动效入场/转场的加速与落位阻尼。",
+  "applicableTo": ["mg"],
+  "motionPrompt": "【经典缓动曲线执行规范】1.严禁裸用 Linear（除非是匀速滚动背景或机械扫描线）：所有卡片/弹窗入场优先选用 Expo-Out `cubic-bezier(0.16, 1, 0.3, 1)`（极速启动、丝滑落位）；高潮强调点选 Back-Out `cubic-bezier(0.34, 1.56, 0.64, 1)` 轻微过冲；双位置镜头切换选用 `Easing.inOut(Easing.sin)`。2.时长配比：入场 0.32s–0.45s、退场 0.24s–0.32s（退场永远比入场略快）。3.避忌：禁止同一界面混用冲突的手感。",
+  "recipe": "Expo-Out (0.16,1,0.3,1) · Back-Out (0.34,1.56,0.64,1) · 入0.36s/出0.28s",
+  "triggers": ["建立高级运动质感", "杂志风克制入场", "产品发布丝滑过渡", "组件物理阻尼规范"],
+  "tags": ["运动基石", "贝塞尔", "纯MG"],
+  "defaultDurationSec": 3.4,
+  "supportedRatios": ["16:9", "9:16"]
+}

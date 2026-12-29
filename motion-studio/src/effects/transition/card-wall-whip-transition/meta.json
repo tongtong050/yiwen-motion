@@ -1,0 +1,31 @@
+{
+  "id": "card-wall-whip-transition",
+  "name": "卡片墙甩镜章节转场",
+  "category": "transition",
+  "layer": "transition",
+  "status": "ready",
+  "summary": "五段式空间转场：主画面拉远入 3D 倾斜卡片墙，高速甩镜锁定亮白网格靶卡，弹出左向右柔边刷色并展开四角取景框章节打板与脉冲光环，最后虚焦冲屏溶出。",
+  "triggers": [
+    "章节切换",
+    "进入下一部分",
+    "话题大转折",
+    "工作台切分幕打板",
+    "方法论模块转场"
+  ],
+  "tags": [
+    "转场",
+    "卡片墙",
+    "甩镜",
+    "章节打板",
+    "柔边擦除",
+    "冲屏溶出"
+  ],
+  "defaultDurationSec": 2.9,
+  "minDurationSec": 1.2,
+  "maxDurationSec": 5,
+  "defaultSfx": "whoosh",
+  "supportedRatios": [
+    "16:9",
+    "9:16"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "ui-metric-surge",
+  "name": "界面数值超频暴涨",
+  "category": "showcase",
+  "layer": "front",
+  "status": "ready",
+  "summary": "推镜锁定界面关键数据面板 → 发光边框锁定 → 数值从旧值超频暴涨到新值并伴随能量条冲顶与倍率贴纸砸入。",
+  "triggers": [
+    "提速倍率对比",
+    "节省额度或耗时",
+    "吞吐量暴涨",
+    "性能指标翻倍"
+  ],
+  "tags": [
+    "数值暴涨",
+    "提速省额度",
+    "界面高潮"
+  ],
+  "defaultDurationSec": 5,
+  "minDurationSec": 2.2,
+  "maxDurationSec": 10,
+  "defaultSfx": "rise",
+  "supportedRatios": [
+    "16:9",
+    "9:16"
+  ]
+}

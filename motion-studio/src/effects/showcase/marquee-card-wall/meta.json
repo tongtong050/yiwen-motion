@@ -1,0 +1,29 @@
+{
+  "id": "marquee-card-wall",
+  "name": "多行交错卡片滚动墙",
+  "category": "showcase",
+  "layer": "front",
+  "status": "ready",
+  "summary": "片头高冲击视觉矩阵：支持 4 行横向交错滚动墙与固定斜向 3D 透视网格滚动两种模式，内建矢量作品卡面、加速冲刺与残影层次，可叠加分节标题。",
+  "triggers": [
+    "片头快速建立作品集信任",
+    "多套风格/案例集中陈列",
+    "视觉能力矩阵冲击开场",
+    "动效与界面示例连续滚动展示"
+  ],
+  "tags": [
+    "卡片滚动墙",
+    "片头高能",
+    "交错跑马灯",
+    "透视网格",
+    "运动残影"
+  ],
+  "defaultDurationSec": 4.5,
+  "minDurationSec": 2,
+  "maxDurationSec": 12,
+  "defaultSfx": "whoosh-soft",
+  "supportedRatios": [
+    "16:9",
+    "9:16"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "signal-rows",
+  "name": "信号要点行",
+  "category": "structure",
+  "layer": "front",
+  "status": "ready",
+  "summary": "无笨重边框的左发光细线信号条，按台词节奏逐条错峰滑入，取代千篇一律的圆角列表大框。",
+  "triggers": ["并列要点", "三点感悟", "核心原因拆解", "轻量列举"],
+  "tags": ["HUD", "逐条揭示", "无框轻量化"],
+  "defaultDurationSec": 5.5,
+  "minDurationSec": 2.2,
+  "maxDurationSec": 14.0,
+  "defaultSfx": "pop-light",
+  "supportedRatios": ["16:9", "9:16"]
+}

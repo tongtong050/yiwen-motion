@@ -1,0 +1,27 @@
+{
+  "id": "ui-limit-break",
+  "name": "界面滑块爆框超限",
+  "category": "showcase",
+  "layer": "front",
+  "status": "ready",
+  "summary": "复刻对标开场爆款节奏：推镜聚焦滑块/等级条 → 光标拉满蓄力发红微震 → 电光冲破边框冲出屏幕 + 突破上限标语卡 + 斜向扫光。",
+  "triggers": [
+    "推理等级拉满",
+    "性能突破上限",
+    "插件能力解锁",
+    "体验直接上台阶"
+  ],
+  "tags": [
+    "开场钩子",
+    "爆框超限",
+    "界面高潮"
+  ],
+  "defaultDurationSec": 7,
+  "minDurationSec": 3,
+  "maxDurationSec": 12,
+  "defaultSfx": "impact",
+  "supportedRatios": [
+    "16:9",
+    "9:16"
+  ]
+}

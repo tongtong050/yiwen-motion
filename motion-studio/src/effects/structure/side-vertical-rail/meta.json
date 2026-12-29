@@ -1,0 +1,15 @@
+{
+  "id": "side-vertical-rail",
+  "name": "右侧竖向刻度进度尺",
+  "category": "structure",
+  "layer": "front",
+  "status": "ready",
+  "summary": "Ep26 同款轻量竖向步骤刻度尺，伴随讲解进度实时点亮当前节点并带动荧光进度条。",
+  "triggers": ["多步骤讲解定位", "配合录屏展示进度", "教程大纲侧边条"],
+  "tags": ["Ep26招牌", "刻度尺", "进度指示"],
+  "defaultDurationSec": 8.0,
+  "minDurationSec": 3.0,
+  "maxDurationSec": 30.0,
+  "defaultSfx": "click",
+  "supportedRatios": ["16:9", "9:16"]
+}

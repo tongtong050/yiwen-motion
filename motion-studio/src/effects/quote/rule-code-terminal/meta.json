@@ -1,0 +1,28 @@
+{
+  "id": "rule-code-terminal",
+  "name": "暗色代码规则终端打字卡",
+  "category": "quote",
+  "layer": "front",
+  "status": "ready",
+  "summary": "macOS 暗色代码终端窗口 + 逐行打字机输出 + 带行号与高亮注释，适合展示全局规则代码与一键自查提示词。",
+  "triggers": [
+    "写进全局规则",
+    "提示词模板展示",
+    "配置代码复制保存",
+    "终端指令说明"
+  ],
+  "tags": [
+    "终端代码",
+    "打字机",
+    "全局规则",
+    "提示词卡片"
+  ],
+  "defaultDurationSec": 8,
+  "minDurationSec": 2.8,
+  "maxDurationSec": 18,
+  "defaultSfx": "type",
+  "supportedRatios": [
+    "16:9",
+    "9:16"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "hand-burst-commands",
+  "name": "摊手命令 3D 爆散（背后穿插）",
+  "category": "behind",
+  "layer": "behind",
+  "status": "ready",
+  "summary": "配合真人摊手动作，从中心掌心向四周及人物背后抛射散落高危命令卡片，伴随冲击波与斜向红叉警示。",
+  "triggers": [
+    "双手摊开强调别用某命令",
+    "多条高危配置集中散落",
+    "动作卡点震撼爆发"
+  ],
+  "tags": [
+    "背后层",
+    "动作卡点",
+    "命令散落",
+    "冲击波"
+  ],
+  "defaultDurationSec": 5.6,
+  "minDurationSec": 2.4,
+  "maxDurationSec": 12,
+  "defaultSfx": "impact",
+  "supportedRatios": [
+    "16:9",
+    "9:16"
+  ]
+}

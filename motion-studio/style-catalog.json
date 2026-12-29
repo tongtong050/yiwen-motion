@@ -1,0 +1,876 @@
+{
+  "version": 1,
+  "generatedAt": "deterministic-sync",
+  "total": 8,
+  "readyIds": [
+    "brutalist-kinetic",
+    "darkroom-archive-deck",
+    "editorial-paper",
+    "finance-gold",
+    "keynote-clean",
+    "midnight-collage",
+    "vox-clipping",
+    "yiwen-dark"
+  ],
+  "draftIds": [],
+  "styles": [
+    {
+      "id": "brutalist-kinetic",
+      "name": "粗野动能高对比风",
+      "tagline": "电橙硬边 · 10px 实色硬影 · 零柔光强冲击",
+      "status": "ready",
+      "summary": "纯正新粗野主义（Neo-Brutalism）高对比碰撞：硬黑底板、3.5–4px 电橙粗实线边框与 10px 零模糊偏移硬影，搭配跑马灯准星与强弹射节奏，适合观点短视频、强反转与快节奏钩子。",
+      "stylePrompt": "【粗野动能高对比风执行规范】1.视觉与材质：硬黑(#111111)配高饱和电橙(#FF5A1F)/明黄(#FFE600)强撞色，所有卡片必须保留粗实线边框(3.5–4px)与 8–10px 零模糊实色偏移投影(surfaceVariant: brutalist)，严禁柔光阴影、圆角毛玻璃或温吞渐变。2.排版与大字：强观点用短词巨字冲击与硬边反白块，每屏只砸一个核心，文字精炼有力。3.运动与音效：零拖泥带水的强弹射与 slamScale 过冲砸落节奏，关闭温和悬浮漂浮(floatingEnabled: false)，搭配重击(impact/pop)音效与快闪切场。4.人物与画中画：保持人物清晰可见，画中画用硬黑边+电橙实影(hard-black)紧凑裁切头肩。5.模板原则：严禁让局部模板覆写掉 brutalist 的粗边与硬影。",
+      "signature": [
+        "3.5–4px 高饱和电橙(#FF5A1F)粗实线边框 + 10px 零模糊偏移硬影",
+        "硬黑底(#111111) + 大字跑马灯标语 + 四角硬核准星框",
+        "纯直角/极小圆角(2–4px)实色反白标签与字幕块",
+        "零温和漂浮，强弹射/砸落(slamScale)高对比节奏"
+      ],
+      "referenceWorks": [
+        "新粗野主义视觉海报（Neo-Brutalism / Swiss Punk）",
+        "高密度强观点动能排版短视频"
+      ],
+      "avoid": [
+        "严禁 1px 细边框、大圆角、柔和弥散阴影与毛玻璃模糊",
+        "严禁缓慢飘动或低对比灰蒙配色",
+        "不要与泛泛的潮流插画混为一谈，核心是粗野排版与硬影对比"
+      ],
+      "assetPrompt": "Neo-brutalist high-contrast graphic motion aesthetic, matte jet black background (#111111), bold electric orange (#FF5A1F) and stark white geometric blocks, thick 4px solid borders with crisp hard offset drop shadows (zero blur), oversized bold industrial typography energy, raw poster print punch, zero soft gradients, zero glassmorphism, zero on-screen text.",
+      "suitableTopics": [
+        "强观点口播",
+        "行业吐槽反转",
+        "快节奏短视频",
+        "爆款开场钩子"
+      ],
+      "tags": [
+        "新粗野主义",
+        "高对比",
+        "硬影粗边",
+        "强弹射",
+        "深色"
+      ],
+      "sfxTone": "强冲击打击感 (impact / pop / whoosh)",
+      "densityRange": "14–20 张/分钟",
+      "recommendedEffects": [
+        "behind-kinetic-title",
+        "versus-split",
+        "punch-pill",
+        "blur-word-reveal",
+        "stat-counter",
+        "bar-compare",
+        "wipe-flash-transition"
+      ],
+      "recommendedMotions": [
+        "kinetic-typography",
+        "squash-stretch",
+        "whip-pan",
+        "anticipation-overshoot",
+        "dolly-zoom"
+      ],
+      "compatibleEffects": [
+        "behind-kinetic-title",
+        "hud-headline",
+        "blur-word-reveal",
+        "punch-pill",
+        "chapter-bar",
+        "stat-counter",
+        "bar-compare",
+        "versus-split",
+        "signal-rows",
+        "step-checklist",
+        "quote-evidence",
+        "wipe-flash-transition"
+      ],
+      "showcaseEffects": [
+        "behind-kinetic-title",
+        "versus-split",
+        "punch-pill"
+      ],
+      "tokens": {
+        "id": "brutalist-kinetic",
+        "name": "粗野动能高对比风",
+        "description": "电橙撞色、4px 粗边框与 10px 零模糊硬影",
+        "bg": "#111111",
+        "surface": "#181818",
+        "surface2": "#242424",
+        "glassBg": "rgba(20, 20, 20, 0.98)",
+        "border": "#424242",
+        "borderStrong": "#FF5A1F",
+        "ink": "#FFFFFF",
+        "sub": "#BDBDBD",
+        "accent": "#FF5A1F",
+        "cyan": "#00F5D4",
+        "sky": "#38BDF8",
+        "amber": "#FFE600",
+        "coral": "#FF5A1F",
+        "green": "#22C55E",
+        "red": "#FF2E54",
+        "isDark": true,
+        "watermarkColor": "rgba(255, 255, 255, 0.06)",
+        "gridColor": "rgba(255, 90, 31, 0.08)",
+        "surfaceVariant": "brutalist",
+        "borderRadius": 2,
+        "motionFeel": "punchy",
+        "floatingEnabled": false,
+        "floatingAmpScale": 0,
+        "captionStyle": "brutalist-block",
+        "pipBorderStyle": "hard-black",
+        "defaultTransition": "blinds",
+        "backdropKind": "brutalist",
+        "grainOpacity": 0.03
+      },
+      "hasPoster": true
+    },
+    {
+      "id": "darkroom-archive-deck",
+      "name": "冲印暗房底片档案风",
+      "tagline": "安全灯暗红 · 35mm 胶片齿孔 · 接触印样标号",
+      "status": "ready",
+      "summary": "还原真实胶片冲印暗房美学：极暗胶片黑搭配安全灯暗红微光、左右 35mm 齿孔胶片轨与接触印样编号框架，暖银纸白承载高可读文字，适合深度揭秘、案例复盘、幕后拆解与摄影/创作方法论。",
+      "stylePrompt": "【冲印暗房底片档案风执行规范】1.底板与色调：极暗暗房黑(#0C0809)为底，安全灯红(#EF4444/#DC2626)作为主照明与核心编号强调，正文用高可读显影银纸白(#F5EFEA)，仅用胶片琥珀(#D97706)作极小曝光刻度；彻底区别于华尔街黑金，严禁大面积琥珀金网格。2.暗房标志元素：画面保留左右 35mm 胶片齿孔轨、SAFELIGHT 状态红点、ISO/EXP 接触印样编号与四角放大机校准标。3.版式与卡片：卡片采用暗房显影面板材质(surfaceVariant: darkroom)，章节切换优先用撞色打板或胶片快门切场。4.人物与画中画：真人口播画中画用安全灯红细框(film-frame)裁切头肩。5.运动质感：利落克制的快门/显影步进节奏，关键帧同步亮灯。",
+      "signature": [
+        "安全灯暗红(#EF4444)微光晕染 + 极暗暗房底(#0C0809)",
+        "左右 35mm 胶片齿孔暗轨 + 接触印样 EXP/ISO 曝光编号",
+        "显影银纸白(#F5EFEA)高可读正文 + 红点录制/安全灯指示",
+        "四角放大机校准 L 标 + 轻胶片颗粒(0.03)"
+      ],
+      "referenceWorks": [
+        "传统银盐暗房接触印样（Silver Gelatin Contact Sheet）",
+        "调查纪录片底片档案室视觉系统"
+      ],
+      "avoid": [
+        "严禁复用华尔街黑金的大面积琥珀金网格与交易终端外观",
+        "严禁赛博霓虹青紫渐变与纯装饰性发光糊框",
+        "不要把大段正文全刷成纯红导致文字糊眼不可读"
+      ],
+      "assetPrompt": "Analog photography darkroom contact sheet aesthetic, deep obsidian charcoal black background illuminated by moody crimson red safelight ambient glow, 35mm film strip sprocket borders, monochrome silver gelatin archival prints with red grease-pencil crop marks, subtle authentic film grain, crisp warm ivory typography contrast, zero gold financial grids, zero cyberpunk purple neon.",
+      "suitableTopics": [
+        "幕后拆解",
+        "深度复盘",
+        "设计方法论",
+        "案例解剖",
+        "创作工作流"
+      ],
+      "tags": [
+        "冲印暗房",
+        "安全灯红",
+        "35mm胶片",
+        "接触印样",
+        "深色"
+      ],
+      "sfxTone": "机械快门与胶片卷片声 (shutter / click / tick / whoosh-soft)",
+      "densityRange": "10–14 张/分钟",
+      "recommendedEffects": [
+        "numbered-dual-track",
+        "corner-chapter-slate",
+        "monitor-timecode-bar",
+        "card-wall-whip-transition",
+        "quote-evidence",
+        "metric-tag-cloud",
+        "bilingual-glossary-list",
+        "window-cam-showcase"
+      ],
+      "recommendedMotions": [
+        "whip-pan",
+        "stagger-cascade",
+        "push-in-focus",
+        "match-cut-zoom",
+        "rack-focus"
+      ],
+      "compatibleEffects": [
+        "*"
+      ],
+      "showcaseEffects": [
+        "corner-chapter-slate",
+        "numbered-dual-track",
+        "quote-evidence"
+      ],
+      "tokens": {
+        "id": "darkroom-archive-deck",
+        "name": "冲印暗房底片档案风",
+        "description": "安全灯暗红微光、35mm 胶片齿孔轨与接触印样编号美学",
+        "bg": "#0C0809",
+        "surface": "#161012",
+        "surface2": "#21171A",
+        "glassBg": "rgba(18, 12, 14, 0.94)",
+        "border": "rgba(239, 68, 68, 0.24)",
+        "borderStrong": "rgba(239, 68, 68, 0.52)",
+        "ink": "#F5EFEA",
+        "sub": "#A89A9D",
+        "accent": "#EF4444",
+        "cyan": "#D6C5B3",
+        "sky": "#94A3B8",
+        "amber": "#D97706",
+        "coral": "#EF4444",
+        "green": "#34D399",
+        "red": "#DC2626",
+        "isDark": true,
+        "watermarkColor": "rgba(239, 68, 68, 0.05)",
+        "gridColor": "rgba(239, 68, 68, 0.055)",
+        "surfaceVariant": "darkroom",
+        "borderRadius": 6,
+        "motionFeel": "crisp",
+        "floatingEnabled": false,
+        "floatingAmpScale": 0,
+        "captionStyle": "darkroom-strip",
+        "pipBorderStyle": "film-frame",
+        "defaultTransition": "flash",
+        "backdropKind": "darkroom",
+        "grainOpacity": 0.03
+      },
+      "hasPoster": true
+    },
+    {
+      "id": "editorial-paper",
+      "name": "极简杂志纸感风",
+      "tagline": "暖米纸纹 · 衬线排印 · 墨绿克制留白",
+      "status": "ready",
+      "summary": "暖米白档案纸质感配合衬线大字级差、墨绿(#166534)与赭红克制点缀及大呼吸留白，适合书评、深度观点、方法论与人物故事。",
+      "stylePrompt": "【极简杂志纸感风执行规范】1.底板与材质：暖米白档案纸纹浅色底板(#F5F1E8)配细线编辑双边距框与轻柔微粒，卡片采用极细实线纸边(surfaceVariant: paper)与克制投影，主强调严格使用墨绿(#166534)与赭红(#B91C1C)低饱和色；严禁赛博霓虹、重黑毛玻璃与高饱和渐变。2.版式与字阶：主标题与金句引文强制启用衬线体(fontDisplay: FONT_SERIF)与正文无衬线形成优雅杂志级差，保留大呼吸留白，引文与数据标注出处并留足阅读时间。3.运动质感：缓动柔和顺滑、轻呼吸漂浮(floatingAmpScale: 0.45)，禁止高频震屏与炫技颗粒爆发。4.人物与画中画：真人口播自然贯通，画中画用细墨线框(ink-frame)裁切自然头肩。5.模板原则：遇到长文推导或纸感图解而现有卡片过重时，按杂志编辑感新建轻量 draft 模板。",
+      "signature": [
+        "暖米白档案纸底(#F5F1E8) + 细线杂志编辑双边距框",
+        "衬线大标题/引文(Source Han Serif / Songti)与无衬线正文的经典排印级差",
+        "低饱和森林墨绿(#166534)主强调 + 赭红(#B91C1C)克制点缀",
+        "大面积呼吸留白、微粒纸质感与柔和慢呼吸漂浮"
+      ],
+      "referenceWorks": [
+        "Kinfolk / Monocle 极简纸质杂志版式",
+        "人文长文与深度书评编辑部视频"
+      ],
+      "avoid": [
+        "严禁在杂志风里全程用粗黑无衬线体盖掉衬线排印气质",
+        "严禁高饱和赛博荧光色、重暗黑毛玻璃或粗野硬偏移黑影",
+        "底板禁止写死单期期号（使用通用 FOLIO 标头）"
+      ],
+      "assetPrompt": "Minimalist high-end print magazine editorial aesthetic, warm cream cotton archival paper texture (#F5F1E8), restrained deep forest green (#166534) and muted terracotta red (#B91C1C) accents, quiet natural window sunlight casting gentle soft shadows, generous Kinfolk-inspired negative space, tactile matte paper fibers, zero neon, zero glossy plastic, zero on-screen text.",
+      "suitableTopics": [
+        "深度观点",
+        "方法论拆解",
+        "人物故事",
+        "书评与长文"
+      ],
+      "tags": [
+        "杂志纸感",
+        "衬线排印",
+        "墨绿",
+        "浅色",
+        "克制高级"
+      ],
+      "sfxTone": "温和纸感 (whoosh-soft / pop-light / chime)",
+      "densityRange": "8–12 张/分钟",
+      "recommendedEffects": [
+        "quote-evidence",
+        "blur-word-reveal",
+        "hud-headline",
+        "signal-rows",
+        "growth-curve",
+        "step-checklist",
+        "chapter-bar"
+      ],
+      "recommendedMotions": [
+        "easing-curves",
+        "mask-reveal-wipe",
+        "rack-focus",
+        "push-in-focus"
+      ],
+      "compatibleEffects": [
+        "behind-kinetic-title",
+        "hud-headline",
+        "blur-word-reveal",
+        "punch-pill",
+        "chapter-bar",
+        "stat-counter",
+        "ring-metric",
+        "bar-compare",
+        "growth-curve",
+        "versus-split",
+        "signal-rows",
+        "step-checklist",
+        "side-vertical-rail",
+        "window-cam-showcase",
+        "quote-evidence",
+        "wipe-flash-transition"
+      ],
+      "showcaseEffects": [
+        "hud-headline",
+        "quote-evidence",
+        "growth-curve"
+      ],
+      "tokens": {
+        "id": "editorial-paper",
+        "name": "极简杂志纸感风",
+        "description": "暖米白纸纹底、衬线大字级差与森林墨绿点缀",
+        "bg": "#F5F1E8",
+        "surface": "#FFFDF8",
+        "surface2": "#EAE3D3",
+        "glassBg": "rgba(255, 253, 248, 0.96)",
+        "border": "rgba(28, 25, 23, 0.14)",
+        "borderStrong": "rgba(28, 25, 23, 0.30)",
+        "ink": "#1C1917",
+        "sub": "#6B6257",
+        "accent": "#166534",
+        "cyan": "#0F766E",
+        "sky": "#0369A1",
+        "amber": "#B45309",
+        "coral": "#B91C1C",
+        "green": "#166534",
+        "red": "#B91C1C",
+        "isDark": false,
+        "watermarkColor": "rgba(28, 25, 23, 0.045)",
+        "gridColor": "rgba(28, 25, 23, 0.04)",
+        "surfaceVariant": "paper",
+        "borderRadius": 8,
+        "fontDisplay": "\"Source Han Serif SC\", \"Noto Serif SC\", \"Songti SC\", Georgia, serif",
+        "motionFeel": "smooth",
+        "floatingEnabled": true,
+        "floatingAmpScale": 0.45,
+        "captionStyle": "paper-bar",
+        "pipBorderStyle": "ink-frame",
+        "defaultTransition": "flash",
+        "backdropKind": "paper",
+        "grainOpacity": 0.045
+      },
+      "hasPoster": true
+    },
+    {
+      "id": "finance-gold",
+      "name": "华尔街财经黑金风",
+      "tagline": "双级标尺网格 · 实时行情条 · 琥珀金涨跌数据",
+      "status": "ready",
+      "summary": "深黑金融交易终端双级标尺网格与顶部实时行情滚条，主曲线采用琥珀金配合翡翠绿/警示红涨跌徽章与等宽数字，适合商业分析、独立开发变现复盘与财报数据解读。",
+      "stylePrompt": "【华尔街财经黑金风执行规范】1.底板与色调：深黑(#090B0E)双级标尺金融网格配顶部行情滚条，主曲线与核心数字必须用琥珀金(#F5B82E)打主调，翡翠绿(#22C55E)与警示红(#EF4444)严格表达涨跌与盈亏，严禁用天蓝/冷紫主色稀释黑金交易终端质感。2.数据与口径：所有金额、比例、增速与时间单位严格对齐一手口径并支持小数精度(如 23.4W+)，数字强制等宽(tabular-nums)且附带清晰数据来源行；禁止花哨娱乐化贴纸。3.结构与图表：优先用 D3 增长曲线、柱状对比、占比圆环与双栏 PK 呈现因果。4.人物与画中画：保持真人口播，画中画用细金边(gold-frame)裁切头肩并主动避让图表坐标轴。5.模板原则：数据类卡片默认 accent: 'auto' 跟随琥珀金主色，缺失商业估值模型时按黑金终端风新建 draft 模板。",
+      "signature": [
+        "深黑双级标尺坐标网格(40px/200px) + 顶部实时行情滚条",
+        "琥珀金(#F5B82E)主曲线与主指标 + 翡翠绿/警示红涨跌徽章",
+        "全数字等宽对齐(tabular-nums) + 清晰坐标轴刻度与数据来源行",
+        "细金边金融终端面板(surfaceVariant: terminal) + 缓慢扫描线"
+      ],
+      "referenceWorks": [
+        "Bloomberg Terminal 机构交易终端暗色美学",
+        "海外硬核商业与财经复盘频道数据叙事"
+      ],
+      "avoid": [
+        "严禁主图表曲线退化成天蓝色普通 SaaS 后台看板",
+        "严禁娱乐化贴纸、荧光粉紫渐变或无坐标轴的装饰假曲线",
+        "严禁数据口径模糊或非等宽数字导致滚数左右抖动"
+      ],
+      "assetPrompt": "Wall Street luxury financial terminal dark aesthetic, deep obsidian black background with precision fine amber-gold measurement grid lines, warm amber gold (#F5B82E) illuminated metallic highlights with emerald green (#22C55E) and signal red (#EF4444) market accents, glass trading floor architectural depth, institutional authority, crisp studio contrast, zero cartoon elements, zero purple cyberpunk neon, zero on-screen text.",
+      "suitableTopics": [
+        "商业变现",
+        "财经与财报",
+        "增长复盘",
+        "数据排行榜"
+      ],
+      "tags": [
+        "财经黑金",
+        "数据终端",
+        "行情滚条",
+        "深色",
+        "高专业度"
+      ],
+      "sfxTone": "精密提示音 (ding / click / rise)",
+      "densityRange": "11–15 张/分钟",
+      "recommendedEffects": [
+        "growth-curve",
+        "stat-counter",
+        "bar-compare",
+        "ring-metric",
+        "versus-split",
+        "signal-rows",
+        "chapter-bar"
+      ],
+      "recommendedMotions": [
+        "number-roll",
+        "stagger-cascade",
+        "push-in-focus",
+        "mask-reveal-wipe",
+        "easing-curves"
+      ],
+      "compatibleEffects": [
+        "behind-kinetic-title",
+        "hud-headline",
+        "blur-word-reveal",
+        "punch-pill",
+        "chapter-bar",
+        "stat-counter",
+        "ring-metric",
+        "bar-compare",
+        "growth-curve",
+        "versus-split",
+        "element-float-pair",
+        "signal-rows",
+        "step-checklist",
+        "side-vertical-rail",
+        "window-cam-showcase",
+        "quote-evidence",
+        "wipe-flash-transition"
+      ],
+      "showcaseEffects": [
+        "stat-counter",
+        "growth-curve",
+        "bar-compare"
+      ],
+      "tokens": {
+        "id": "finance-gold",
+        "name": "华尔街财经黑金风",
+        "description": "深黑精密标尺网格、行情滚条与琥珀金/绿红涨跌终端",
+        "bg": "#090B0E",
+        "surface": "#11141B",
+        "surface2": "#181D27",
+        "glassBg": "rgba(15, 19, 27, 0.94)",
+        "border": "rgba(245, 184, 46, 0.20)",
+        "borderStrong": "rgba(245, 184, 46, 0.45)",
+        "ink": "#F8FAFC",
+        "sub": "#8E99AD",
+        "accent": "#F5B82E",
+        "cyan": "#2DD4BF",
+        "sky": "#38BDF8",
+        "amber": "#F5B82E",
+        "coral": "#FB923C",
+        "green": "#22C55E",
+        "red": "#EF4444",
+        "isDark": true,
+        "watermarkColor": "rgba(245, 184, 46, 0.045)",
+        "gridColor": "rgba(245, 184, 46, 0.05)",
+        "surfaceVariant": "terminal",
+        "borderRadius": 10,
+        "motionFeel": "crisp",
+        "floatingEnabled": true,
+        "floatingAmpScale": 0.55,
+        "captionStyle": "terminal-bar",
+        "pipBorderStyle": "gold-frame",
+        "defaultTransition": "sweep",
+        "backdropKind": "finance",
+        "grainOpacity": 0.015
+      },
+      "hasPoster": true
+    },
+    {
+      "id": "keynote-clean",
+      "name": "发布会极净光影风",
+      "tagline": "银白流动柔光 · 通透磨砂玻璃 · 一屏一焦点",
+      "status": "ready",
+      "summary": "苹果发布会式的无网格极净银白底板与柔和彩色环境光晕，衬托大圆角半透明磨砂玻璃卡片(backdrop-filter: blur)，适合新品发布、产品评测与体验展示。",
+      "stylePrompt": "【发布会极净光影风执行规范】1.底板与材质：无网格银白极净浅底(#F4F6FB)叠加流动低饱和蓝/青环境光晕，卡片使用大圆角半透明细腻磨砂玻璃(rgba(255,255,255,0.68) + blur 22px + 白色顶边高光，surfaceVariant: clean)，严禁重暗黑赛博、硬黑粗边框、死板背景网格或廉价荧光闪烁。2.主色与聚焦：主强调统一极净科技蓝(#0284C7)，坚持高留白与“一屏一视觉焦点”，重点产品特性与实操界面通过 3D 玻璃图标或大运镜展示窗呈现。3.运动与音效：清透空气感缓动与轻盈入场，配清脆细腻提示音。4.人物与画中画：保持人物清晰可见，画中画采用银白细环(silver-ring)裁切自然头肩。5.模板原则：数据与图表卡默认 accent: 'auto' 跟随极净科技蓝，卡片文字过密时拆分新建极简大字 draft 模板。",
+      "signature": [
+        "无网格银白极净底板 + 流动柔和环境彩色光晕",
+        "大圆角(28px)半透明磨砂玻璃卡片(backdrop-filter: blur 22px + 白色内顶边高光)",
+        "极净科技蓝(#0284C7)主强调 + 深石板墨(#0F172A)高对比排版",
+        "高呼吸留白、圆润胶囊字幕与清透空气感缓动"
+      ],
+      "referenceWorks": [
+        "Apple Keynote / WWDC 新品特性展示 Bento 视觉",
+        "极简白底工业设计产品评测片"
+      ],
+      "avoid": [
+        "严禁退化成不透明惨白纯卡片（必须透出背景柔光晕体现真实毛玻璃）",
+        "严禁背景叠加生硬工程网格线、噪点颗粒或粗黑硬影边框",
+        "严禁单屏塞满密集文字，坚持一屏一核心指标/特性"
+      ],
+      "assetPrompt": "Apple Keynote minimalist studio product photography aesthetic, ultra-clean bright silver-white studio backdrop with soft diffused pastel sky-blue and subtle mint ambient light caustics, frosted translucent glass sculptural materials with crisp white specular rim highlights, generous negative space, crisp soft global illumination, zero dark cyberpunk, zero harsh black outlines, zero grids, zero on-screen text.",
+      "suitableTopics": [
+        "新品发布",
+        "软件评测",
+        "设计系统展示",
+        "体验对比"
+      ],
+      "tags": [
+        "发布会",
+        "极简白",
+        "真磨砂玻璃",
+        "浅色"
+      ],
+      "sfxTone": "清透空气感 (pop-light / sparkle / whoosh-soft)",
+      "densityRange": "10–14 张/分钟",
+      "recommendedEffects": [
+        "ring-metric",
+        "hud-headline",
+        "stat-counter",
+        "versus-split",
+        "window-cam-showcase",
+        "glass-icon-stage",
+        "blur-word-reveal"
+      ],
+      "recommendedMotions": [
+        "shape-morph",
+        "easing-curves",
+        "parallax-orbit",
+        "rack-focus",
+        "match-cut-zoom"
+      ],
+      "compatibleEffects": [
+        "behind-kinetic-title",
+        "hud-headline",
+        "blur-word-reveal",
+        "punch-pill",
+        "chapter-bar",
+        "stat-counter",
+        "ring-metric",
+        "bar-compare",
+        "growth-curve",
+        "versus-split",
+        "element-float-pair",
+        "signal-rows",
+        "step-checklist",
+        "window-cam-showcase",
+        "glass-icon-stage",
+        "quote-evidence",
+        "wipe-flash-transition"
+      ],
+      "showcaseEffects": [
+        "blur-word-reveal",
+        "ring-metric",
+        "versus-split"
+      ],
+      "tokens": {
+        "id": "keynote-clean",
+        "name": "发布会极净光影风",
+        "description": "无网格银白流动柔光与真通透大圆角磨砂玻璃",
+        "bg": "#F4F6FB",
+        "surface": "#FFFFFF",
+        "surface2": "#E9EEF8",
+        "glassBg": "rgba(255, 255, 255, 0.68)",
+        "border": "rgba(15, 23, 42, 0.08)",
+        "borderStrong": "rgba(15, 23, 42, 0.14)",
+        "ink": "#0F172A",
+        "sub": "#64748B",
+        "accent": "#0284C7",
+        "cyan": "#0D9488",
+        "sky": "#0284C7",
+        "amber": "#D97706",
+        "coral": "#E11D48",
+        "green": "#16A34A",
+        "red": "#DC2626",
+        "isDark": false,
+        "watermarkColor": "rgba(15, 23, 42, 0.03)",
+        "gridColor": "rgba(15, 23, 42, 0.03)",
+        "surfaceVariant": "clean",
+        "borderRadius": 28,
+        "motionFeel": "smooth",
+        "floatingEnabled": true,
+        "floatingAmpScale": 0.65,
+        "captionStyle": "clean-glass",
+        "pipBorderStyle": "silver-ring",
+        "defaultTransition": "sweep",
+        "backdropKind": "keynote",
+        "grainOpacity": 0
+      },
+      "hasPoster": true
+    },
+    {
+      "id": "midnight-collage",
+      "name": "暗夜纸艺拼贴叙事风",
+      "tagline": "深海拼布夜幕 · 厚白模切贴纸 · 2.5D 撕纸视差",
+      "status": "ready",
+      "summary": "以深海军蓝拼布/牛仔纹理为夜幕舞台，主体人物与道具采用油画写实插画加 6–10px 纸白模切描边，配撕纸毛边前景层与黄铜金/酒红点缀，适合历史事件回溯、商业传奇故事、人物命运与沉浸式比喻叙事。",
+      "stylePrompt": "【暗夜纸艺拼贴叙事风执行规范】1.底板与色调：深海军蓝(#111B2E)拼接布纹与暗缝线海图夜幕打底，占画面约 70%；冰蓝白作为亮面反差，黄铜金(#C9963B)与暗酒红(#9F2B2E)作焦点点缀；严禁扁平科技蓝、霓虹紫光与纯黑纯白硬块。2.贴纸与材质：人物与关键道具必须呈现油画写实质感叠加 6–10px 暖纸白(#EFECE6)模切描边与轻投影(surfaceVariant: collage)，前景配撕纸纤维毛边层营造 2.5D 剧场景深。3.运动与两层帧率：舞台镜头 30fps 平滑微推拉，前景贴纸与海浪波纹强制 12fps 一拍二步进，营造手工定格纸艺触感。4.人物与画中画：真人口播画中画采用厚纸白模切边(cutout-white)融入暗夜拼贴舞台。5.AI 素材协同：本风格高度依赖手绘拼贴素材，叙事镜头优先按 assetPrompt 通过 Flow 生成模切插画素材再由 Remotion 分层视差驱动。",
+      "signature": [
+        "深海军蓝拼布/牛仔布纹理夜幕 + 暗缝线与罗盘海图线",
+        "油画写实感人物/物件 + 6–10px 纸白(#EFECE6)模切描边贴纸",
+        "撕纸纤维白边层叠前景（海浪/山峦/人群）",
+        "夜蓝底 + 黄铜金/暗酒红克制点缀 + 12fps 一拍二 2.5D 视差"
+      ],
+      "referenceWorks": [
+        "泰坦尼克暗夜纸艺拼贴叙事样片（用户提供参考图）",
+        "手工定格拼贴剧场（2.5D Paper Cutout Diorama）"
+      ],
+      "avoid": [
+        "不要当成标准 Vox 调查桌面风（两者根基不同，Vox 为真实档案与报刊桌面）",
+        "严禁扁平矢量 SaaS 卡片、磨砂毛玻璃或高饱和赛博霓虹光",
+        "严禁所有前景贴纸 60fps 丝滑乱飘导致塑料网页感"
+      ],
+      "assetPrompt": "Tactile 2.5D editorial paper-cutout diorama illustration, deep midnight navy patchwork denim and textured canvas sky backdrop with faint stitched nautical chart lines, painterly vintage realistic figures and props each framed with a crisp 8px warm off-white die-cut paper sticker border and soft drop shadow, layered torn-paper foreground waves with fibrous white edges, palette of deep indigo navy, glacier ice blue, antique brass gold, and muted crimson red, dramatic storytelling depth, zero neon glow, zero on-screen text.",
+      "suitableTopics": [
+        "历史事件回溯",
+        "商业传奇故事",
+        "人物传记",
+        "深度比喻叙事",
+        "危机/灾难复盘"
+      ],
+      "tags": [
+        "纸艺拼贴",
+        "模切白边",
+        "2.5D视差",
+        "故事叙事",
+        "深色",
+        "Vox系拼贴"
+      ],
+      "sfxTone": "纸张翻动与低沉剧场感 (whoosh-soft / hit-soft / chime)",
+      "densityRange": "8–12 张/分钟",
+      "recommendedEffects": [
+        "depth-scatter-cards",
+        "quote-evidence",
+        "stat-counter",
+        "blur-word-reveal",
+        "hud-headline",
+        "chapter-bar"
+      ],
+      "recommendedMotions": [
+        "parallax-orbit",
+        "push-in-focus",
+        "dolly-zoom",
+        "rack-focus",
+        "easing-curves"
+      ],
+      "compatibleEffects": [
+        "*"
+      ],
+      "showcaseEffects": [
+        "hud-headline",
+        "depth-scatter-cards",
+        "quote-evidence"
+      ],
+      "tokens": {
+        "id": "midnight-collage",
+        "name": "暗夜纸艺拼贴叙事风",
+        "description": "深海拼布夜幕、纸白模切描边贴纸与 2.5D 撕纸视差",
+        "bg": "#111B2E",
+        "surface": "#16243B",
+        "surface2": "#1D304D",
+        "glassBg": "rgba(17, 27, 46, 0.94)",
+        "border": "rgba(239, 236, 230, 0.24)",
+        "borderStrong": "#EFECE6",
+        "ink": "#F4EFE6",
+        "sub": "#AEBCD0",
+        "accent": "#C9963B",
+        "cyan": "#89B7CE",
+        "sky": "#9DC6DA",
+        "amber": "#C9963B",
+        "coral": "#9F2B2E",
+        "green": "#4D9A78",
+        "red": "#B4373A",
+        "isDark": true,
+        "watermarkColor": "rgba(239, 236, 230, 0.05)",
+        "gridColor": "rgba(239, 236, 230, 0.06)",
+        "surfaceVariant": "collage",
+        "borderRadius": 6,
+        "fontDisplay": "\"Source Han Serif SC\", \"Noto Serif SC\", \"Songti SC\", Georgia, serif",
+        "motionFeel": "smooth",
+        "floatingEnabled": false,
+        "floatingAmpScale": 0,
+        "captionStyle": "collage-cutout",
+        "pipBorderStyle": "cutout-white",
+        "defaultTransition": "sweep",
+        "backdropKind": "collage",
+        "grainOpacity": 0.025
+      },
+      "hasPoster": true
+    },
+    {
+      "id": "vox-clipping",
+      "name": "Vox 调查桌面拼贴风",
+      "tagline": "静态暖纸桌面 · 荧光笔扫读 · 红圈红线连证",
+      "status": "ready",
+      "summary": "严格对标 Vox Missing Chapter 与 Vox Borders 实测语法：静态旧纸桌面、真实报刊剪报与 45° 灰度网点照片、橄榄荧光黄扫读高亮、手绘不闭合红圈与线索红线，相机平滑推进而元素 12fps 一拍二步进。",
+      "stylePrompt": "【Vox 调查桌面拼贴风执行规范】1.底板与三色体系：旧档案暖纸桌面(#E4DCCF)配近黑(#171716)、纸白(#EEEDED/#F4EFE4)与线索红(#B65255/#93403C)为主体三色；橄榄荧光黄(#DACF08)仅用作 multiply 扫读划重点，严禁大面积铺 Logo 黄，严禁黄黑警示条与新粗野粗黑偏移硬影。2.真实档案质感：照片统一 45° 灰度网点加白边与半透明胶带，剪报用宋体排版与克制弱投影(blur 10–14)，纸纹必须静止(无逐帧颗粒抖动)。3.两层帧率与运动：相机层平滑缓动推进/拉出锁定要读的句子，元素层(荧光笔、红圈、红线、13字/秒黑底打字标签、斜滑入照片)强制 12fps 一拍二；普通档案照随切点直接出现，不花哨弹跳。4.人物与画中画：真人口播画中画用冲印白边轻投影框(tape-frame)自然裁切。5.素材边界：必须以真实原文、截图、档案与数据为画面主角，纯概念无真实材料时不硬套本风。",
+      "signature": [
+        "静态暖旧档案纸桌面(#E4DCCF)，无逐帧噪点与工地警示条",
+        "黑(#171716) / 纸白(#EEEDED) / 线索红(#B65255) 三色主体系",
+        "橄榄荧光黄(#DACF08) 随口播逐词扫读高亮 + 手绘不闭合红圈与下垂红线",
+        "45° 灰度网点冲印照片 + 纸白冲印边 + 半透明胶带 + Borders 黑底打字标签",
+        "两层帧率：相机平滑推拉 + 元素 12fps 一拍二步进"
+      ],
+      "referenceWorks": [
+        "Vox Missing Chapter (2022)",
+        "Vox Borders (2018)",
+        "库内一手实测语法卡 references/动画语法/y2_vox.md"
+      ],
+      "avoid": [
+        "严禁新粗野粗黑边框 + 8px 硬边偏移实色投影",
+        "严禁黄黑工地警示斜纹条与大面积铺高饱和 Vox Logo 黄",
+        "严禁逐帧噪点闪烁、无意义撕纸转场或每张图 60fps 弹性蹦跳"
+      ],
+      "assetPrompt": "Editorial investigative journalism tabletop desk, static warm archival newsprint paper background (#E4DCCF), authentic monochrome 45-degree halftone printed photographs with crisp white borders held by translucent masking tape, slightly aged newspaper clippings with serif typography, olive-yellow highlighter swipe (#DACF08) over key phrases, hand-drawn muted crimson red marker circle and connecting string (#B65255), soft subtle natural paper drop shadow, matte editorial print texture, no glossy 3D, no neon, no thick black comic borders.",
+      "suitableTopics": [
+        "热点真相拆解",
+        "证据链调查",
+        "政策/原文解读",
+        "行业历史溯源",
+        "财报与数据核查"
+      ],
+      "tags": [
+        "Vox调查桌面",
+        "荧光笔扫读",
+        "红圈红线",
+        "真实档案",
+        "一拍二",
+        "浅色"
+      ],
+      "sfxTone": "快门、铅笔划纸与打字机 (shutter / type / hit-soft)",
+      "densityRange": "12–16 张/分钟",
+      "recommendedEffects": [
+        "vox-evidence-desk",
+        "quote-evidence",
+        "bar-compare",
+        "stat-counter",
+        "window-cam-showcase",
+        "ui-spotlight-callout",
+        "versus-split"
+      ],
+      "recommendedMotions": [
+        "push-in-focus",
+        "mask-reveal-wipe",
+        "whip-pan",
+        "number-roll",
+        "kinetic-typography"
+      ],
+      "compatibleEffects": [
+        "vox-evidence-desk",
+        "behind-kinetic-title",
+        "hud-headline",
+        "blur-word-reveal",
+        "punch-pill",
+        "chapter-bar",
+        "stat-counter",
+        "ring-metric",
+        "bar-compare",
+        "growth-curve",
+        "versus-split",
+        "signal-rows",
+        "step-checklist",
+        "window-cam-showcase",
+        "ui-spotlight-callout",
+        "quote-evidence",
+        "wipe-flash-transition"
+      ],
+      "showcaseEffects": [
+        "hud-headline",
+        "vox-evidence-desk",
+        "quote-evidence"
+      ],
+      "tokens": {
+        "id": "vox-clipping",
+        "name": "Vox 调查桌面拼贴风",
+        "description": "静态暖旧档案桌面、线索红圈与橄榄荧光扫读",
+        "bg": "#E4DCCF",
+        "surface": "#F4EFE4",
+        "surface2": "#D8CEBE",
+        "glassBg": "rgba(244, 239, 228, 0.96)",
+        "border": "rgba(23, 23, 22, 0.16)",
+        "borderStrong": "rgba(23, 23, 22, 0.34)",
+        "ink": "#171716",
+        "sub": "#4A463F",
+        "accent": "#B65255",
+        "cyan": "#2E6F7E",
+        "sky": "#2B5B78",
+        "amber": "#DACF08",
+        "coral": "#B65255",
+        "green": "#2E6B4F",
+        "red": "#93403C",
+        "isDark": false,
+        "watermarkColor": "rgba(23, 23, 22, 0.045)",
+        "gridColor": "rgba(23, 23, 22, 0.04)",
+        "surfaceVariant": "clipping",
+        "borderRadius": 2,
+        "fontDisplay": "\"Source Han Serif SC\", \"Noto Serif SC\", \"Songti SC\", Georgia, serif",
+        "motionFeel": "crisp",
+        "floatingEnabled": false,
+        "floatingAmpScale": 0,
+        "captionStyle": "marker-strip",
+        "pipBorderStyle": "tape-frame",
+        "defaultTransition": "flash",
+        "backdropKind": "clipping",
+        "grainOpacity": 0
+      },
+      "hasPoster": true
+    },
+    {
+      "id": "yiwen-dark",
+      "name": "一文同学科技暗纹风",
+      "tagline": "炭墨编辑室 · 双向滚动暗纹 · 无闪烁正交浮卡",
+      "status": "ready",
+      "summary": "Ep26 已验证预设：炭墨底板搭配薄荷青/琥珀金高对比点缀，适合 AI 工具教学、实测对比与硬核口播。",
+      "stylePrompt": "【一文同学科技暗纹风执行规范】1.底板与色调：保持炭墨深色底板(#101216)与薄荷青(#2DD4BF)主强调、琥珀金/红警作数据与警示对比；非全屏及画中画段须挂载 brand-watermark-bg 让双向滚动暗纹真实可见，切忌全程遮死底板。2.人物与画中画：开场及正片保持真人口播可见；所有圆形画中画(pip-br/bl)须结合实测人脸中心(faceCx/faceCy)设置头肩放大倍率 pipZoom(1.55–1.85)并开启 @一文同学 角标，避免远景缩入小圆框。3.运动与质感：浮卡统一采用 FloatingModule 纯正交 translate3d，禁止细边框逐帧 3D 旋转闪烁；口播肢体动作卡点配合 RVM 人物前景穿透。4.录屏与转场：录屏高潮动效必须锁定开关/界面变化的精确关键帧与坐标；存在关联主题往期作品时可作背景墙或散落卡片联动。5.模板原则：若既有模板不贴合内容或当前风格提示词，直接按本提示词新建 draft 模板，不强求硬套。",
+      "signature": [
+        "炭墨深色编辑室底板(#101216) + 双向错速滚动品牌暗纹",
+        "薄荷青(#2DD4BF)主强调 + 琥珀金/暖陶橙高对比点缀（严禁廉价紫蓝霓虹）",
+        "纯正交无闪烁磨砂浮卡(FloatingModule) + RVM 人物前景背后的环绕大字",
+        "头肩放大圆形画中画 + 底部暗半透双语胶囊字幕"
+      ],
+      "referenceWorks": [
+        "第 26–29 期「一文同学」已验证成片规范（references/ep26-tech-editorial-style.md）"
+      ],
+      "avoid": [
+        "严禁廉价赛博紫蓝渐变光晕",
+        "严禁细边框逐帧 3D rotate 导致锯齿闪烁",
+        "严禁全屏原片死死遮住品牌暗纹底板或把远景半身照直接缩进小圆画中画"
+      ],
+      "assetPrompt": "Dark charcoal tech editorial studio aesthetic (#101216), sleek matte dark graphite and brushed gunmetal surfaces accented with crisp mint teal (#2DD4BF) and warm amber gold (#F5B82E) key lighting, clean studio rim light, modern precision hardware & software atmosphere, crisp high contrast, zero cheap purple-magenta cyberpunk neon, zero on-screen text.",
+      "suitableTopics": [
+        "AI 工具教程",
+        "实测攻略",
+        "开发工作流",
+        "软硬件对比"
+      ],
+      "tags": [
+        "科技暗纹",
+        "Ep26招牌",
+        "正交浮卡",
+        "深色"
+      ],
+      "sfxTone": "利落机械感 (whoosh-soft / sparkle / shutter)",
+      "densityRange": "12–16 张/分钟",
+      "recommendedEffects": [
+        "behind-kinetic-title",
+        "hud-headline",
+        "element-float-pair",
+        "window-cam-showcase",
+        "glass-icon-stage",
+        "side-vertical-rail",
+        "stat-counter",
+        "signal-rows",
+        "chapter-bar"
+      ],
+      "recommendedMotions": [
+        "push-in-focus",
+        "stagger-cascade",
+        "number-roll",
+        "mask-reveal-wipe",
+        "parallax-orbit"
+      ],
+      "compatibleEffects": [
+        "*"
+      ],
+      "showcaseEffects": [
+        "behind-kinetic-title",
+        "hud-headline",
+        "stat-counter"
+      ],
+      "tokens": {
+        "id": "yiwen-dark",
+        "name": "一文同学科技暗纹风",
+        "description": "炭墨暗纹底板、薄荷青与琥珀金点缀",
+        "bg": "#101216",
+        "surface": "#171B22",
+        "surface2": "#202630",
+        "glassBg": "rgba(18, 22, 30, 0.90)",
+        "border": "rgba(255, 255, 255, 0.13)",
+        "borderStrong": "rgba(255, 255, 255, 0.26)",
+        "ink": "#F5F7FA",
+        "sub": "#949EAE",
+        "accent": "#2DD4BF",
+        "cyan": "#2DD4BF",
+        "sky": "#38BDF8",
+        "amber": "#F5B82E",
+        "coral": "#D97757",
+        "green": "#34D399",
+        "red": "#F87171",
+        "isDark": true,
+        "watermarkColor": "rgba(255, 255, 255, 0.056)",
+        "gridColor": "rgba(255, 255, 255, 0.022)",
+        "surfaceVariant": "glass",
+        "borderRadius": 22,
+        "motionFeel": "snappy",
+        "floatingEnabled": true,
+        "floatingAmpScale": 1,
+        "captionStyle": "capsule",
+        "pipBorderStyle": "glow-ring",
+        "defaultTransition": "sweep",
+        "backdropKind": "watermark",
+        "grainOpacity": 0
+      },
+      "hasPoster": true
+    }
+  ]
+}

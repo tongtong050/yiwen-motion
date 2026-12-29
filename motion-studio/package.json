@@ -1,0 +1,45 @@
+{
+  "name": "motion-studio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "sync:effects": "node scripts/sync-effects.mjs",
+    "check:effects": "node scripts/sync-effects.mjs --check",
+    "sync:styles": "node scripts/sync-styles.mjs",
+    "check:styles": "node scripts/sync-styles.mjs --check",
+    "sync:motions": "node scripts/sync-motions.mjs",
+    "check:motions": "node scripts/sync-motions.mjs --check",
+    "sync:all": "node scripts/sync-effects.mjs && node scripts/sync-styles.mjs && node scripts/sync-motions.mjs",
+    "lint:project": "node scripts/lint-project.mjs",
+    "capture:poster": "node scripts/capture-poster.mjs",
+    "capture:style-poster": "node scripts/capture-style-poster.mjs",
+    "dev": "node scripts/sync-effects.mjs && node scripts/sync-styles.mjs && node scripts/sync-motions.mjs && vite",
+    "build": "node scripts/sync-effects.mjs && node scripts/sync-styles.mjs && node scripts/sync-motions.mjs && tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "open": "node scripts/open.mjs"
+  },
+  "dependencies": {
+    "@remotion/media": "4.0.503",
+    "@remotion/player": "4.0.503",
+    "d3-scale": "^4.0.3",
+    "d3-shape": "^3.2.1",
+    "lucide-react": "^0.475.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.503",
+    "zustand": "^5.0.3"
+  },
+  "devDependencies": {
+    "@remotion/cli": "4.0.503",
+    "@types/d3-scale": "^4.0.9",
+    "@types/d3-shape": "^3.2.0",
+    "@types/node": "^22.12.0",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tsx": "^4.19.0",
+    "typescript": "~5.9.0",
+    "vite": "^6.2.0"
+  }
+}

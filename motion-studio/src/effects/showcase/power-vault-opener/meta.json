@@ -1,0 +1,30 @@
+{
+  "id": "power-vault-opener",
+  "name": "第三库黑金算力仪表盘开头",
+  "category": "showcase",
+  "layer": "front",
+  "status": "ready",
+  "summary": "半圆算力能量仪表指针急速拉满并锁定 $50+ 刀估值，同时三枚算力芯片胶囊亮出并爆光放大第一枚 Colab A100 显卡",
+  "triggers": [
+    "第三库开头",
+    "算力仪表盘",
+    "Colab A100",
+    "power vault"
+  ],
+  "tags": [
+    "yiwen-dark",
+    "opener",
+    "part3",
+    "gauge"
+  ],
+  "defaultDurationSec": 13,
+  "minDurationSec": 6,
+  "maxDurationSec": 20,
+  "defaultSfx": "rise",
+  "supportedRatios": [
+    "16:9",
+    "9:16"
+  ],
+  "requiredMedia": [],
+  "notes": "与前两库彻底区隔，专用于第三库压轴算力与大礼包 186.8-199.8s。"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "isometric-grid-scroll",
+  "name": "斜向 3D 俯视网格滚动",
+  "category": "showcase",
+  "layer": "front",
+  "status": "ready",
+  "summary": "固定大斜角 3D 俯视平面内的多行高对比 UI 动效展示矩阵，卡片沿倾斜网格轴线高速冲刺滑入并交错巡航，适合高频动效模块、界面合集与转场技能展示。",
+  "triggers": [
+    "斜向 3D 透视界面合集",
+    "动效能力模块墙展示",
+    "运镜与动态图形集锦",
+    "片头高能斜角滑屏开场"
+  ],
+  "tags": [
+    "3D俯视",
+    "斜向网格",
+    "UI合集",
+    "交叉滑动",
+    "片头高能"
+  ],
+  "defaultDurationSec": 4.5,
+  "minDurationSec": 2,
+  "maxDurationSec": 12,
+  "defaultSfx": "whoosh-soft",
+  "supportedRatios": [
+    "16:9",
+    "9:16"
+  ]
+}

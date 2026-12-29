@@ -1,0 +1,15 @@
+{
+  "id": "brand-watermark-bg",
+  "name": "动态品牌暗纹底板",
+  "category": "behind",
+  "layer": "behind",
+  "status": "ready",
+  "summary": "Ep26 同款奇偶行反向错速滚动的品牌暗纹底板，叠加轻微环境聚光与 64px 细网格。",
+  "triggers": ["无口播纯动效底", "RVM人物全屏底板", "品牌视觉基调"],
+  "tags": ["底板", "品牌暗纹", "Ep26招牌", "无缝滚动"],
+  "defaultDurationSec": 8.0,
+  "minDurationSec": 2.0,
+  "maxDurationSec": 60.0,
+  "defaultSfx": "none",
+  "supportedRatios": ["16:9", "9:16"]
+}

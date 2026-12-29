@@ -1,0 +1,15 @@
+{
+  "id": "hud-headline",
+  "name": "HUD 信息大标题",
+  "category": "title",
+  "layer": "front",
+  "status": "ready",
+  "summary": "无臃肿圆角大框的轻量 HUD 层次标题：英文 Kicker + 发光竖线/下划线 + 粗体中文主标（支持 *高亮*）。",
+  "triggers": ["段落立题", "方法论引入", "核心观点抛出", "科技拆解开篇"],
+  "tags": ["HUD", "立题", "无框轻量化", "前景字卡"],
+  "defaultDurationSec": 4.2,
+  "minDurationSec": 2.0,
+  "maxDurationSec": 9.0,
+  "defaultSfx": "whoosh-soft",
+  "supportedRatios": ["16:9", "9:16"]
+}

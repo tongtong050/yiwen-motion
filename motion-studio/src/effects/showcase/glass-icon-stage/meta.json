@@ -1,0 +1,15 @@
+{
+  "id": "glass-icon-stage",
+  "name": "3D 玻璃双图标破框跃出",
+  "category": "showcase",
+  "layer": "front",
+  "status": "ready",
+  "summary": "Ep26 DualIconStageC 同款：透视桌面托台 + 两枚 3D 磨砂玻璃图标跃出 + 模拟光标依次点击扩散涟漪。",
+  "triggers": ["软件双入口对比", "安装/汉化快捷方式强调", "应用图标特写"],
+  "tags": ["Ep26招牌", "3D玻璃图标", "光标点击"],
+  "defaultDurationSec": 6.0,
+  "minDurationSec": 3.0,
+  "maxDurationSec": 12.0,
+  "defaultSfx": "sparkle",
+  "supportedRatios": ["16:9", "9:16"]
+}

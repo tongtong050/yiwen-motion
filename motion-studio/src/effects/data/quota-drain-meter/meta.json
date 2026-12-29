@@ -1,0 +1,28 @@
+{
+  "id": "quota-drain-meter",
+  "name": "4× 额度漏水极速燃耗仪",
+  "category": "data",
+  "layer": "front",
+  "status": "ready",
+  "summary": "带脉冲倍率警报徽章的实时额度燃耗对比仪，直观展现 1× 稳健消耗与 4× 断崖式见底的反差。",
+  "triggers": [
+    "额度按4倍扣除",
+    "十几分钟见底",
+    "算力或额度漏水警告",
+    "速率对比警示"
+  ],
+  "tags": [
+    "燃耗仪",
+    "进度条对比",
+    "警报倍率",
+    "数据可视化"
+  ],
+  "defaultDurationSec": 5.5,
+  "minDurationSec": 2.4,
+  "maxDurationSec": 12,
+  "defaultSfx": "glitch",
+  "supportedRatios": [
+    "16:9",
+    "9:16"
+  ]
+}

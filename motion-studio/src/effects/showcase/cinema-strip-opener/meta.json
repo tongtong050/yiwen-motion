@@ -1,0 +1,30 @@
+{
+  "id": "cinema-strip-opener",
+  "name": "第二库电影胶片三轨展开开头",
+  "category": "showcase",
+  "layer": "front",
+  "status": "ready",
+  "summary": "宽银幕电影胶片轨道结构：先亮每月稳值10刀，再跟随口播依次展开激活封面、视频、配乐三条水平创作轨",
+  "triggers": [
+    "全能创作间",
+    "第二库开头",
+    "三合一工作流",
+    "cinema strip"
+  ],
+  "tags": [
+    "yiwen-dark",
+    "opener",
+    "part2",
+    "creative-suite"
+  ],
+  "defaultDurationSec": 18.8,
+  "minDurationSec": 8,
+  "maxDurationSec": 25,
+  "defaultSfx": "whoosh",
+  "supportedRatios": [
+    "16:9",
+    "9:16"
+  ],
+  "requiredMedia": [],
+  "notes": "与第一库竖卡彻底区隔，专用于第二库全能创作间 126.0-144.8s。"
+}
